@@ -46,6 +46,38 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
+    "title": "DeepMind’s New AI Just Changed The AI Race",
+    "translated_title": "딥마인드의 새로운 AI, AI 경쟁의 판도를 바꾸다",
+    "link": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+    "date": "2026-11-27",
+    "summary": [
+      "딥마인드가 AI 경쟁에 새로운 국면을 가져올 만한 AI를 발표했습니다.",
+      "관련 보안 보고서와 추가 정보 링크가 제공됩니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "The Best Flash Deal of the Sale: Protofactor Monsters (Hardest to Copy)",
+    "translated_title": "세일 최고의 플래시 딜: 프로토팩터 몬스터 (카피하기 가장 어려운)",
+    "link": "https://www.youtube.com/shorts/zerrlPq-qWY",
+    "date": "2026-11-27",
+    "summary": [
+      "유니티 에셋 스토어 플래시 딜이 오전 8시 PT부터 최대 95% 할인됩니다.",
+      "이번 세일 최고의 딜은 PROTOFACTOR의 'Monster Full Pack Vol. 1'입니다.",
+      "AI가 대체하기 어려운 독창적인 에셋을 소개합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "translated_title": "Trainium3를 활용한 LTX-2.5 동영상 생성",
     "link": "https://huggingface.co/blog/video-trainium3",
@@ -59,6 +91,54 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Today's Unity Flash Deals + Friday's Monster, Spell & Sci-Fi Packs (Up to 95% Off)",
+    "translated_title": "오늘의 유니티 깜짝 할인 + 금요일 몬스터, 마법 & SF 팩 (최대 95% 할인)",
+    "link": "https://www.youtube.com/shorts/0hPhbPa2mVU",
+    "date": "2026-11-26",
+    "summary": [
+      "현재 유니티 에셋 스토어에서 최대 95% 할인 중인 깜짝 세일 목록입니다.",
+      "금요일 오전 8시 PT까지 진행되는 'Game VFX Mega Pack' 및 'POLYGON Sci-Fi City Pack'과 금요일 오전 8시 PT부터 시작되는 몬스터, 마법, SF 팩 번들 할인을 소개합니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "$3 VFX Mega Pack + Tomorrow's Unity Flash Deals",
+    "translated_title": "3달러 VFX 메가팩 + 유니티 내일 특가 딜",
+    "link": "https://www.youtube.com/shorts/TsK4Wooh660",
+    "date": "2026-11-26",
+    "summary": [
+      "유니티 에셋 스토어 블랙 프라이데이 세일: VFX Graph Mega Pack Vol. 4 3달러 (정가 60달러)",
+      "목요일 오전 8시 PT부터 게임 VFX Mega Pack (URP), POLYGON Sci-Fi City 특가 딜 시작",
+      "모든 블랙 프라이데이 딜 영상: https://youtu.be/ufIBmzQ_Bpw"
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Black Friday Game Dev Deals I'm Actually Buying (Up to 95% Off)",
+    "translated_title": "제가 실제로 구매할 블랙 프라이데이 게임 개발 딜 (최대 95% 할인)",
+    "link": "https://www.youtube.com/watch?v=ufIBmzQ_Bpw",
+    "date": "2026-11-26",
+    "summary": [
+      "유니티 에셋 스토어에서 진행하는 블랙 프라이데이 플래시 세일 정보를 총정리했습니다.",
+      "매일 오전 8시 PT(태평양 표준시)에 새로운 할인 상품이 공개되며, 최대 95%까지 할인됩니다.",
+      "RTX 5080 PC 딜 및 RTX 5090 그래픽카드 가격에 대한 정보도 포함합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -108,6 +188,22 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
+    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+    "translated_title": "Claude AI의 가장 큰 수학적 돌파구에 문제가 있다.",
+    "link": "https://www.youtube.com/watch?v=hwWlEuI359w",
+    "date": "2026-11-25",
+    "summary": [
+      "Claude AI가 수학 분야에서 중대한 돌파구를 달성했다고 발표했으나, 해당 내용에 대한 검증 과정에서 문제가 발견되었습니다.",
+      "본 영상에서는 해당 문제점과 함께 관련 논문 및 추가 정보를 제공합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Where scientists draw the line on AI agents",
     "translated_title": "과학자들이 AI 에이전트의 한계를 어디에 긋는가",
     "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
@@ -137,22 +233,6 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-    "translated_title": "Claude AI의 가장 큰 수학적 돌파구에 문제가 있다.",
-    "link": "https://www.youtube.com/watch?v=hwWlEuI359w",
-    "date": "2026-11-25",
-    "summary": [
-      "Claude AI가 수학 분야에서 중대한 돌파구를 달성했다고 발표했으나, 해당 내용에 대한 검증 과정에서 문제가 발견되었습니다.",
-      "본 영상에서는 해당 문제점과 함께 관련 논문 및 추가 정보를 제공합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research",
-      "News"
-    ],
-    "source": "Two Minute Papers"
   },
   {
     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -352,6 +432,23 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
+    "title": "Claude AI Solved The Secret Of Black Holes",
+    "translated_title": "클로드 AI, 블랙홀의 비밀을 풀다",
+    "link": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+    "date": "2026-11-23",
+    "summary": [
+      "클로드 AI가 블랙홀 물리학에 대한 새로운 연구 논문을 발표했습니다.",
+      "이 논문은 블랙홀의 특성과 거동에 대한 기존 이해를 확장할 수 있습니다.",
+      "연구 결과는 람다 GPU 클라우드와 관련 논문 링크를 통해 확인할 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Nvidia reinstates Jensen Huang as CEO weeks after his resignation",
     "translated_title": "엔비디아, 젠슨 황 CEO 복귀 결정",
     "link": "https://www.gamedeveloper.com/business/nvidia-reinstates-jensen-huang-as-ceo",
@@ -400,6 +497,23 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "AI for Game Dev + Black Friday: What’s Actually Worth It?",
+    "translated_title": "게임 개발을 위한 AI와 블랙프라이데이: 실제로 가치 있는 것은?",
+    "link": "https://www.youtube.com/watch?v=KO4iGGuWumQ",
+    "date": "2026-11-23",
+    "summary": [
+      "Unity 에셋 스토어 블랙프라이데이 세일 정보를 제공합니다.",
+      "Five-Headed Hydra, Ship of Theseus, Infinity PBR 등 게임 개발에 유용한 에셋 및 툴을 소개합니다.",
+      "AI 구매 의도 연구를 언급하며 게임 개발 분야에서의 AI 활용 가능성을 시사합니다."
+    ],
+    "tags": [
+      "AI",
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "translated_title": "에이전트와 형식 검증을 통한 더 빠른 양자 알고리즘 찾기",
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -429,40 +543,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Claude AI Solved The Secret Of Black Holes",
-    "translated_title": "클로드 AI, 블랙홀의 비밀을 풀다",
-    "link": "https://www.youtube.com/watch?v=1jPdehG3Hms",
-    "date": "2026-11-23",
-    "summary": [
-      "클로드 AI가 블랙홀 물리학에 대한 새로운 연구 논문을 발표했습니다.",
-      "이 논문은 블랙홀의 특성과 거동에 대한 기존 이해를 확장할 수 있습니다.",
-      "연구 결과는 람다 GPU 클라우드와 관련 논문 링크를 통해 확인할 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "Research"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "AI for Game Dev + Black Friday: What’s Actually Worth It?",
-    "translated_title": "게임 개발을 위한 AI와 블랙프라이데이: 실제로 가치 있는 것은?",
-    "link": "https://www.youtube.com/watch?v=KO4iGGuWumQ",
-    "date": "2026-11-23",
-    "summary": [
-      "Unity 에셋 스토어 블랙프라이데이 세일 정보를 제공합니다.",
-      "Five-Headed Hydra, Ship of Theseus, Infinity PBR 등 게임 개발에 유용한 에셋 및 툴을 소개합니다.",
-      "AI 구매 의도 연구를 언급하며 게임 개발 분야에서의 AI 활용 가능성을 시사합니다."
-    ],
-    "tags": [
-      "AI",
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "Can AI Playtest Your Game? | The Game Dev Show",
@@ -4563,80 +4643,5 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Innersloth co-founder warns devs: 'there are some very bad deals out there'",
-    "translated_title": "어몽 어스 개발사 공동 창업자, 개발자들에게 경고: '매우 좋지 않은 거래들이 많다'",
-    "link": "https://www.gamedeveloper.com/business/outersloth-co-founder-warns-devs-there-are-some-very-bad-deals-out-there-",
-    "date": "2026-10-20",
-    "summary": [
-      "어몽 어스 개발사 공동 창업자가 업계 내 '매우 좋지 않은' 게임 거래들에 대해 경고했습니다.",
-      "개발자들이 부당한 조건의 거래를 피해야 한다고 강조했습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Griffin Gaming Partners, Entertainment 360 jointly unveil production company Hitpoint Entertainment",
-    "translated_title": "그리핀 게이밍 파트너스, 엔터테인먼트 360, 합작 프로덕션 회사 '힛포인트 엔터테인먼트' 공개",
-    "link": "https://www.gamedeveloper.com/business/griffin-gaming-partners-entertainment-360-jointly-unveil-production-company-hitpoint-entertainment",
-    "date": "2026-10-20",
-    "summary": [
-      "게임 업계 펀드와 할리우드 에이전시가 게임 IP를 TV 및 영화로 각색하기 위해 협력합니다.",
-      "이를 위해 '힛포인트 엔터테인먼트'라는 새로운 프로덕션 회사를 공동 설립했습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
-    "translated_title": "FairStress: LLM 의사결정의 공정성에 대한 심층 평가",
-    "link": "https://huggingface.co/blog/allenai/fairstress",
-    "date": "2026-10-20",
-    "summary": [
-      "LLM(거대 언어 모델)의 의사결정 과정에서 공정성을 더 깊이 평가하는 방법론.",
-      "FairStress는 LLM의 편향성을 측정하고 완화하는 데 초점을 맞춥니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "NVIDIA Cosmos3-H-Dreams: Bringing Clinical Surgery to Life Through Generative Simulation",
-    "translated_title": "NVIDIA Cosmos3-H-Dreams: 생성적 시뮬레이션으로 임상 수술을 생생하게 구현하다",
-    "link": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
-    "date": "2026-10-20",
-    "summary": [
-      "NVIDIA Cosmos3-H-Dreams는 생성적 시뮬레이션 기술을 활용합니다.",
-      "이 기술은 임상 수술 환경을 현실감 있게 재현하는 데 사용됩니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model",
-    "translated_title": "ALTK-Evolve: 학습된 기억력으로 프론티어 모델 없이 고객 서비스 작업에서 τ²-벤치마크 리더보드를 석권하다",
-    "link": "https://huggingface.co/blog/ibm-research/altk-evolve-bc",
-    "date": "2026-10-20",
-    "summary": [
-      "ALTK-Evolve는 학습된 기억력 기능을 활용합니다.",
-      "고객 서비스 작업에서 τ²-벤치마크의 선두를 차지했습니다.",
-      "프론티어 모델 없이도 뛰어난 성능을 달성했습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
   }
 ];
