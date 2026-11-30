@@ -30,6 +30,22 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "What Happens to 3D Artists Now That AI Can Make Game Art?",
+    "translated_title": "AI가 게임 아트를 만들 수 있게 되면서 3D 아티스트들은 어떻게 될까?",
+    "link": "https://www.youtube.com/watch?v=ydEbiE9UJLQ",
+    "date": "2026-11-29",
+    "summary": [
+      "AI의 게임 아트 제작 능력 향상으로 3D 아티스트의 역할 변화에 대한 논의가 진행 중입니다.",
+      "본문은 AI 시대에 3D 아티스트들이 어떻게 적응하고 발전해 나갈지에 대한 인사이트를 제공합니다."
+    ],
+    "tags": [
+      "Unity",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
     "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
     "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads 사용자 확보를 위한 단계별 가이드",
     "link": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
@@ -401,37 +417,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "Tearing through reality: The tech behind Hyper Visor on XREAL AURA",
-    "translated_title": "현실을 찢다: XREAL AURA의 하이퍼 바이저 기술",
-    "link": "https://unity.com/blog/hyper-visor-xreal-aura-physics-scenes",
-    "date": "2026-11-23",
-    "summary": [
-      "XREAL AURA의 하이퍼 바이저는 여러 Unity 물리 씬과 하나의 에너지 스트림을 사용합니다.",
-      "이를 통해 게임플레이, 메뉴, 일시 정지를 통합합니다.",
-      "Owlchemy Labs가 기술을 설명합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Real-time 3D with Unity Industry: What to vibe code with Unity CLI and when to rely on the foundational infrastructure",
-    "translated_title": "Unity 산업에서 실시간 3D: Unity CLI와 함께 코딩할 때와 기반 인프라에 의존해야 할 때",
-    "link": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-    "date": "2026-11-23",
-    "summary": [
-      "AI는 프로토타이핑 및 UI 개발에 도움을 줄 수 있습니다.",
-      "CAD, 보안, 확장성을 위해서는 관리형 Unity 인프라 구매를 고려해야 합니다."
-    ],
-    "tags": [
-      "AI",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "Claude AI Solved The Secret Of Black Holes",
     "translated_title": "클로드 AI, 블랙홀의 비밀을 풀다",
     "link": "https://www.youtube.com/watch?v=1jPdehG3Hms",
@@ -497,6 +482,52 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "translated_title": "에이전트와 형식 검증을 통한 더 빠른 양자 알고리즘 찾기",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "date": "2026-11-23",
+    "summary": [
+      "양자 알고리즘 성능 향상을 위해 에이전트 팀과 형식 검증 기술 활용",
+      "핵융합 및 화학 분야의 양자 알고리즘 개선에 초점"
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Tearing through reality: The tech behind Hyper Visor on XREAL AURA",
+    "translated_title": "현실을 찢다: XREAL AURA의 하이퍼 바이저 기술",
+    "link": "https://unity.com/blog/hyper-visor-xreal-aura-physics-scenes",
+    "date": "2026-11-23",
+    "summary": [
+      "XREAL AURA의 하이퍼 바이저는 여러 Unity 물리 씬과 하나의 에너지 스트림을 사용합니다.",
+      "이를 통해 게임플레이, 메뉴, 일시 정지를 통합합니다.",
+      "Owlchemy Labs가 기술을 설명합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Real-time 3D with Unity Industry: What to vibe code with Unity CLI and when to rely on the foundational infrastructure",
+    "translated_title": "Unity 산업에서 실시간 3D: Unity CLI와 함께 코딩할 때와 기반 인프라에 의존해야 할 때",
+    "link": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
+    "date": "2026-11-23",
+    "summary": [
+      "AI는 프로토타이핑 및 UI 개발에 도움을 줄 수 있습니다.",
+      "CAD, 보안, 확장성을 위해서는 관리형 Unity 인프라 구매를 고려해야 합니다."
+    ],
+    "tags": [
+      "AI",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "AI for Game Dev + Black Friday: What’s Actually Worth It?",
     "translated_title": "게임 개발을 위한 AI와 블랙프라이데이: 실제로 가치 있는 것은?",
     "link": "https://www.youtube.com/watch?v=KO4iGGuWumQ",
@@ -512,21 +543,6 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Jason Weimann (GameDev)"
-  },
-  {
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "translated_title": "에이전트와 형식 검증을 통한 더 빠른 양자 알고리즘 찾기",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "date": "2026-11-23",
-    "summary": [
-      "양자 알고리즘 성능 향상을 위해 에이전트 팀과 형식 검증 기술 활용",
-      "핵융합 및 화학 분야의 양자 알고리즘 개선에 초점"
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Access Asset Store and AI Generators using the Unity CLI",
@@ -4628,20 +4644,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Fuse Games CEO breaks down codev framework for Star Wars: Galactic Racer",
-    "translated_title": "Fuse Games CEO, 스타워즈: 갈락틱 레이서의 코드브(Codev) 프레임워크 분석",
-    "link": "https://www.gamedeveloper.com/production/fuse-games-ceo-breaks-down-codev-framework-for-star-wars-galactic-racer",
-    "date": "2026-10-20",
-    "summary": [
-      "분산 개발 효율 극대화를 위한 모델 소개",
-      "코드브 프레임워크의 핵심 내용 설명"
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
   }
 ];
