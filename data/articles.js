@@ -30,6 +30,204 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Building responsive VR storytelling in Eddie and I",
+    "translated_title": "Eddie and I: 반응형 VR 스토리텔링 구축하기",
+    "link": "https://unity.com/blog/eddie-and-i-unity-vr-storytelling",
+    "date": "2026-12-01",
+    "summary": [
+      "Eddie and I 팀은 Unity와 전신 구현, 제스처 인식을 활용했습니다.",
+      "플레이어의 자유를 제한하지 않는 VR 스토리텔링을 구현했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
+    "translated_title": "Thief와 System Shock을 탄생시킨 DromEd, ShockEd 엔진의 역사",
+    "link": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+    "date": "2026-12-01",
+    "summary": [
+      "Looking Glass Studios의 DromEd 및 ShockEd 엔진 역사 소개",
+      "디자이너이자 프로그래머인 Marc LeBlanc이 설명"
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
+    "translated_title": "보이지 않는 것을 시뮬레이션하다: Outsight는 Unity를 사용하여 설치 전 LiDAR 센서 배치를 검증합니다.",
+    "link": "https://unity.com/blog/outsight-unity-lidar-simulation",
+    "date": "2026-11-30",
+    "summary": [
+      "Outsight는 Unity를 활용해 가상 공항에서 LiDAR 센서 배치 테스트를 진행합니다.",
+      "설치 전에 센서 배치를 시뮬레이션하여 효율성을 높입니다.",
+      "SHIFT Simulator의 작동 방식도 소개됩니다."
+    ],
+    "tags": [
+      "News",
+      "AI",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+    "translated_title": "텐센트 소유 Yager, 수년간의 험난한 프로젝트 끝에 파산 신청",
+    "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+    "date": "2026-11-30",
+    "summary": [
+      "텐센트가 대주주로 있는 Yager 스튜디오가 파산 신청을 했습니다.",
+      "이는 수년간의 불안정한 프로젝트를 진행해 온 결과입니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+    "translated_title": "Rockstar 직원들, 노조 인정 투표 부결에 대한 심경 밝혀",
+    "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+    "date": "2026-11-30",
+    "summary": [
+      "Rockstar 직원들은 노조 인정 투표에서 '반대'를 표했습니다.",
+      "이들은 IWGB의 고용주에 대한 발언에 불만을 표현했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "translated_title": "Hugging Face 오픈소스 현황: 2026년 가을",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "date": "2026-11-30",
+    "summary": [
+      "Hugging Face의 2026년 가을 오픈소스 생태계 현황을 다룹니다.",
+      "주요 업데이트 및 트렌드에 대한 정보를 제공할 것으로 예상됩니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "translated_title": "Olmicro 소개: 작고 효율적인 하이브리드 모델, 오픈 소스로 개발",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-11-30",
+    "summary": [
+      "Olmicro는 작고 효율적인 하이브리드 모델입니다.",
+      "모든 모델은 오픈 소스로 개발되었습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "translated_title": "Granite Docling V2: 컴팩트한 비전-언어 모델을 활용한 엔드-투-엔드 문서 변환",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "date": "2026-11-30",
+    "summary": [
+      "Granite Docling V2는 소형 비전-언어 모델을 사용하여 문서 변환을 자동화합니다.",
+      "이 모델은 이미지에서 텍스트를 추출하고 그 의미를 이해하여 다양한 문서 형식으로 변환하는 데 사용될 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "translated_title": "AutoFA: 표적화된 AI 개선을 향하여",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30",
+    "summary": [
+      "AutoFA는 AI 모델의 표적화된 개선을 위한 방법론입니다.",
+      "이를 통해 특정 목표에 맞춰 AI 성능을 향상시킬 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Edge AI in wonderland",
+    "translated_title": "이상한 나라의 엣지 AI",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30",
+    "summary": [
+      "엣지 AI 기술의 흥미로운 가능성을 탐구합니다.",
+      "AI가 현실 세계에 적용되는 혁신적인 사례를 소개합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "translated_title": "Netomi, 기업을 위한 에이전트 웹 시대 개막",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "date": "2026-11-30",
+    "summary": [
+      "Netomi의 에이전트 디지털 경험 스튜디오는 OpenAI의 최첨단 AI를 활용합니다.",
+      "고객 경험에 맞춰 브랜드의 디지털 세계를 동적으로 구축합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "translated_title": "미래는 사람이 통제해야 합니다",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "date": "2026-11-30",
+    "summary": [
+      "OpenAI가 AI 안전 기준에 대한 시작점을 제안했습니다.",
+      "이를 통해 AI가 발전해도 사람이 계속 통제할 수 있도록 돕고자 합니다."
+    ],
+    "tags": [
+      "News",
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "translated_title": "Smart Biz iT, 닷(dot)으로 중소기업을 위한 사이버 코치 구축",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "date": "2026-11-30",
+    "summary": [
+      "Shawn Thornton 대표, 닷(dot)을 활용해 업무 및 후속 조치 관리, 문제점 파악",
+      "소규모 팀의 고객 서비스와 SecuriNav 개발 지원"
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "What Happens to 3D Artists Now That AI Can Make Game Art?",
     "translated_title": "AI가 게임 아트를 만들 수 있게 되면서 3D 아티스트들은 어떻게 될까?",
     "link": "https://www.youtube.com/watch?v=ydEbiE9UJLQ",
@@ -47,17 +245,17 @@ const allArticlesData = [
   },
   {
     "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
-    "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads 사용자 확보를 위한 단계별 가이드",
-    "link": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
+    "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads를 활용한 사용자 확보 단계별 가이드",
+    "link": "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
     "date": "2026-11-27",
     "summary": [
-      "Unity Ads를 활용한 사용자 확보(UA)의 단계별 가이드",
-      "캠페인 설정, 플레이 가능한 광고 제작, ROAS 분석 방법 제공",
-      "무료 영상 시리즈 및 전자책으로 제공"
+      "Unity Ads로 사용자 확보(UA)를 위한 단계별 가이드",
+      "캠페인 설정, 플레이어블 광고 제작, ROAS 분석 방법 소개",
+      "무료 비디오 시리즈 및 전자책 제공"
     ],
     "tags": [
-      "Tutorial",
-      "Unity"
+      "Unity",
+      "Tutorial"
     ],
     "source": "Unity Blog RSS Feed"
   },
@@ -92,6 +290,22 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
+    "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads 사용자 확보를 위한 단계별 가이드",
+    "link": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
+    "date": "2026-11-27",
+    "summary": [
+      "Unity Ads를 활용한 사용자 확보(UA)의 단계별 가이드",
+      "캠페인 설정, 플레이 가능한 광고 제작, ROAS 분석 방법 제공",
+      "무료 영상 시리즈 및 전자책으로 제공"
+    ],
+    "tags": [
+      "Tutorial",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -266,6 +480,21 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
+    "title": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
+    "translated_title": "의견: GTA 6와 월드 오브 워크래프트: 영원함이 보여주는 '평범함의 시대'",
+    "link": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment",
+    "date": "2026-11-24",
+    "summary": [
+      "GTA 6와 월드 오브 워크래프트: 영원함 같은 올해의 대작들이 평범함과 지루함 역시 매력적일 수 있음을 보여준다.",
+      "단순한 일상과 잠시의 휴식도 게임 플레이에서 중요한 역할을 할 수 있다.",
+      "이는 '던전 앤 드래곤'과 같은 극적인 요소만큼이나 중요한 게임 경험으로 자리 잡고 있다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
     "title": "Is your data telling you the whole story?",
     "translated_title": "데이터가 온전한 이야기를 들려주고 있나요?",
     "link": "https://unity.com/blog/data-fragmentation-ua-monetization-unity-vector",
@@ -294,21 +523,6 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
-    "translated_title": "의견: GTA 6와 월드 오브 워크래프트: 영원함이 보여주는 '평범함의 시대'",
-    "link": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment",
-    "date": "2026-11-24",
-    "summary": [
-      "GTA 6와 월드 오브 워크래프트: 영원함 같은 올해의 대작들이 평범함과 지루함 역시 매력적일 수 있음을 보여준다.",
-      "단순한 일상과 잠시의 휴식도 게임 플레이에서 중요한 역할을 할 수 있다.",
-      "이는 '던전 앤 드래곤'과 같은 극적인 요소만큼이나 중요한 게임 경험으로 자리 잡고 있다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
   },
   {
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -4426,222 +4640,6 @@ const allArticlesData = [
     "tags": [
       "AI",
       "Tutorial"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "What FDE means at OpenAI",
-    "translated_title": "OpenAI에서 FDE가 의미하는 것",
-    "link": "https://openai.com/index/forward-deployed-engineering-means",
-    "date": "2026-10-22",
-    "summary": [
-      "FDE는 'Forward Deployed Engineering'의 약자입니다.",
-      "이는 OpenAI 내에서 엔지니어링의 한 형태를 의미합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
-    "translated_title": "OlmoEarth v1.3: 지구 전체를 위한 최첨단 임베딩",
-    "link": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
-    "date": "2026-10-22",
-    "summary": [
-      "OlmoEarth v1.3은 전 지구를 아우르는 최신 임베딩 기술을 제공합니다.",
-      "이 기술은 지구 전체에 대한 상세하고 정확한 정보를 담고 있습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-    "translated_title": "우버, 전 직원에게 ChatGPT Work 도입",
-    "link": "https://openai.com/index/uber-chatgpt-work-rollout",
-    "date": "2026-10-22",
-    "summary": [
-      "우버가 3만 명 이상의 직원에게 ChatGPT Work를 확대 적용합니다.",
-      "업무 효율성 향상을 위해 리서치, 데이터 분석, 프레젠테이션 작성 등에 활용됩니다.",
-      "복잡한 워크플로우 완수를 지원합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Rethinking the funnel: where mobile gaming really fits in the marketing mix",
-    "translated_title": "퍼널 재고: 모바일 게임 마케팅 믹스에서 진정한 위치",
-    "link": "https://unity.com/blog/mobile-gaming-advertising-full-funnel-strategy-for-marketers",
-    "date": "2026-10-21",
-    "summary": [
-      "업계 리더들이 마케팅 퍼널을 재고하는 이유를 알아보세요.",
-      "모바일 게임 광고가 브랜드 인지도부터 전환까지 전체 퍼널에서 어떻게 성과를 내는지 살펴보세요."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-    "translated_title": "NVIDIA Kumo: 별도 학습 없이 관계형 데이터에서 지도 학습보다 뛰어난 성능",
-    "link": "https://huggingface.co/blog/nvidia/kumo-relational",
-    "date": "2026-10-21",
-    "summary": [
-      "NVIDIA Kumo는 관계형 데이터에서 별도의 학습 없이 지도 학습보다 우수한 성능을 보여줍니다.",
-      "별도의 훈련 과정이 필요 없어 효율적입니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "EA closes Mass Effect, Dragon Age creator BioWare after 30 years of game development",
-    "translated_title": "EA, Mass Effect 및 Dragon Age 개발사 BioWare 30년 만에 폐쇄",
-    "link": "https://www.gamedeveloper.com/business/ea-closes-mass-effect-dragon-age-creator-bioware-after-30-years-of-game-development",
-    "date": "2026-10-21",
-    "summary": [
-      "EA가 400명의 직원을 해고했습니다.",
-      "이 중 50명은 BioWare 소속이었습니다.",
-      "BioWare는 30년 동안 게임을 개발해 왔습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-    "translated_title": "SLM 어휘 전문화로 실제 애플리케이션에서 추론 비용 77% 절감하는 방법",
-    "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-    "date": "2026-10-21",
-    "summary": [
-      "SLM(소형 언어 모델)의 어휘를 특정 작업에 맞게 전문화하면 추론 비용을 크게 절감할 수 있습니다.",
-      "어휘를 최적화하면 특히 실제 애플리케이션에서 77%까지 비용을 줄일 수 있는 잠재력이 있습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "How AT&T is rethinking in-house legal work with OpenAI",
-    "translated_title": "AT&T, OpenAI와 협력하여 사내 법률 업무 혁신 방안 모색",
-    "link": "https://openai.com/index/att-legal",
-    "date": "2026-10-21",
-    "summary": [
-      "AT&T는 OpenAI와 협력하여 법률 지식 접근성을 높이고 있습니다.",
-      "LegalEdge 팀은 법률 업무 인입(intake) 과정을 재고하고 법률적 판단력 확장을 모색 중입니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Broad access through consistent standards",
-    "translated_title": "일관된 표준을 통한 광범위한 접근성 확보",
-    "link": "https://openai.com/index/broad-access-through-consistent-standards",
-    "date": "2026-10-21",
-    "summary": [
-      "OpenAI는 배포 파트너와 협력하여 일관된 안전 장치를 유지합니다.",
-      "책임감 있는 접근을 지원하고 사용 정책에 대한 기대치를 명확히 합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-    "translated_title": "TorchNeuron 프로파일링 (1부): AWS Trainium에서의 시스템 레벨 프로파일링",
-    "link": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-    "date": "2026-10-21",
-    "summary": [
-      "AWS Trainium에서의 TorchNeuron 시스템 레벨 프로파일링을 다룹니다.",
-      "이번 글은 TorchNeuron 성능 분석의 시작이며, 특히 Trainium 하드웨어에 집중합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster",
-    "translated_title": "Granite Speech 5.0: 더 정확하고 빠르게 전사, 번역, 속기",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-speech-5",
-    "date": "2026-10-21",
-    "summary": [
-      "Granite Speech 5.0은 기존보다 정확하고 빠른 음성 전사, 번역, 속기 기능을 제공합니다.",
-      "새로운 버전은 음성 데이터를 효과적으로 처리하여 사용자 경험을 향상시킵니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "OpenAI models are coming to Google Cloud",
-    "translated_title": "OpenAI 모델, Google Cloud에서 사용 가능",
-    "link": "https://openai.com/index/openai-models-google-cloud",
-    "date": "2026-10-21",
-    "summary": [
-      "OpenAI와 Google Cloud가 제휴를 맺었습니다.",
-      "Gemini 모델 가든에 OpenAI의 최신 모델과 Codex 워크플로우가 추가됩니다.",
-      "Google Cloud Marketplace를 통해 접근 가능합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-    "translated_title": "지구를 패치하다: 중요 취약점 발견 시 전 지구적 대응 조율",
-    "link": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-    "date": "2026-10-21",
-    "summary": [
-      "오픈소스의 중요 취약점 해결을 위한 보안 연구원, 개발자, 사고 대응팀 연결",
-      "전 지구적 차원의 협력을 통한 취약점 관리 및 대응 강화"
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-    "translated_title": "ChatGPT 광고, 10만 광고주 돌파 및 26개국으로 확대",
-    "link": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-    "date": "2026-10-21",
-    "summary": [
-      "ChatGPT 광고가 26개국으로 확장되었습니다.",
-      "10만 명 이상의 광고주가 ChatGPT를 활용했습니다.",
-      "광고를 통해 잠재 고객의 구매 결정 과정에 도달할 수 있습니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
     ],
     "source": "OpenAI News"
   }
