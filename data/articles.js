@@ -30,6 +30,144 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "How to use Unity Spark: A beginner’s guide",
+    "translated_title": "Unity Spark 사용법: 초보자 가이드",
+    "link": "https://unity.com/blog/how-to-use-unity-spark",
+    "date": "2026-12-02",
+    "summary": [
+      "Unity Spark의 기본 화면 구성 요소 설명",
+      "빈 시작 씬에서 첫 플레이 가능한 게임까지 만드는 과정 안내"
+    ],
+    "tags": [
+      "Tutorial",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "How a web manager (and his corgi) built a game with Unity Spark",
+    "translated_title": "코딩 경험 없는 웹 매니저와 그의 코기가 Unity Spark로 게임을 만든 방법",
+    "link": "https://unity.com/blog/how-a-web-manager-built-a-video-game-with-unity-spark",
+    "date": "2026-12-02",
+    "summary": [
+      "코딩 경험이 없는 웹 매니저가 Unity Spark를 사용하여 이틀 만에 게임 'Corgi Caretaker'를 개발했습니다.",
+      "게임 메카닉 설계부터 플레이 테스트까지 개발 과정 전반에 대한 내용입니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "DeepMind Just Showed Us What AI Was Made For",
+    "translated_title": "딥마인드가 AI의 존재 이유를 보여주다",
+    "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+    "date": "2026-12-02",
+    "summary": [
+      "딥마인드에서 발표한 WeatherNext 3 논문",
+      "AI의 본질적인 목적을 보여주는 연구 결과"
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
+    "translated_title": "언데드 랩스, 스타워즈: 갤럭시 레이서 퍼블리셔 시크릿 모드와 협력하여 스테이트 오브 디케이 3 출시",
+    "link": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
+    "date": "2026-12-02",
+    "summary": [
+      "스테이트 오브 디케이 3의 퍼블리셔가 시크릿 모드로 변경되었습니다.",
+      "이전 Xbox Game Studios 타이틀이었던 스테이트 오브 디케이 3는 시크릿 모드가 퍼블리싱합니다.",
+      "3월에 얼리 액세스 출시될 예정입니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
+    "translated_title": "MindsEye 개발사 Build a Rocket Boy, 유튜버를 기밀 정보 유출 혐의로 고소한 것으로 알려져",
+    "link": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+    "date": "2026-12-02",
+    "summary": [
+      "MindsEye 개발 스튜디오가 기밀 정보를 유출한 혐의로 유튜버를 상대로 소송을 제기했습니다.",
+      "해당 유튜버는 게임 개발 관련 정보를 퍼뜨린 것으로 알려졌습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "translated_title": "MolmoWeb 2 소개: 강화학습으로 발전하는 오픈 비주얼 웹 에이전트",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "date": "2026-12-02",
+    "summary": [
+      "MolmoWeb 2는 강화학습을 활용하여 오픈 비주얼 웹 에이전트의 성능을 향상시킵니다.",
+      "이 연구는 웹 에이전트의 시각적 이해 및 상호작용 능력을 강화하는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "translated_title": "EVA-Bench의 다국어 지원: 영어 점수로는 알 수 없는 것들",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "summary": [
+      "EVA-Bench가 다국어를 지원하게 되었습니다.",
+      "영어 점수만으로는 모델의 전체적인 성능을 제대로 평가할 수 없습니다.",
+      "다국어 성능 평가의 중요성을 강조합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "translated_title": "프론티어 추론 모델의 수요",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-02",
+    "summary": [
+      "OpenAI 경제 연구팀이 비즈니스 분야에서 프론티어 추론 모델 사용 증가를 조사했습니다.",
+      "사용량은 직무 및 역량에 따라 다르게 나타났습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "translated_title": "ChatGPT에서 더 많은 사람들에게 닷(Dots)을 제공합니다",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-02",
+    "summary": [
+      "ChatGPT Plus 사용자라면 전 세계 어디서든 닷(Dots) 기능을 이용할 수 있습니다.",
+      "일상 업무 처리, 앱 연동, 가정 및 직장에서의 도움을 주는 능동적인 어시스턴트를 경험해 보세요."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "Building responsive VR storytelling in Eddie and I",
     "translated_title": "Eddie and I: 반응형 VR 스토리텔링 구축하기",
     "link": "https://unity.com/blog/eddie-and-i-unity-vr-storytelling",
@@ -43,6 +181,110 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+    "translated_title": "보도: 엑스박스, 아케인 리옹 인수 최종 조율 중",
+    "link": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+    "date": "2026-12-01",
+    "summary": [
+      "아케인 리옹 매각 관련 보도",
+      "인수 후 '마블 블레이드' 출시 예정",
+      "'마블 블레이드'는 Xbox Game Pass 출시"
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Blizzard establishes a team dedicated to managing older titles",
+    "translated_title": "블리자드, 기존 게임 관리 전담팀 신설",
+    "link": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+    "date": "2026-12-01",
+    "summary": [
+      "블리자드가 기존 게임 관리를 위한 전담팀을 설립했습니다.",
+      "회사는 과거 게임들에 대한 관리에도 집중하고 있습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
+    "translated_title": "그랜드 테프트 오토 VI 사운드트랙, 빌보드 핫 100 1위 달성... 게임 산업 최초",
+    "link": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+    "date": "2026-12-01",
+    "summary": [
+      "GTA VI 사운드트랙이 빌보드 핫 100 차트 1위에 올랐습니다.",
+      "이는 비디오 게임 앨범으로서는 역사상 최초의 기록입니다.",
+      "인기 아티스트들의 신곡들로 구성된 사운드트랙이 이러한 성과를 이루었습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "translated_title": "설정을 통한 엔지니어링 활용: VAKRA가 CUGA에게 배운 점",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01",
+    "summary": [
+      "VAKRA 시스템은 설정을 통해 엔지니어링을 효율적으로 관리하는 방법을 보여줍니다.",
+      "CUGA는 VAKRA의 접근 방식을 통해 엔지니어링 프로세스를 개선할 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "translated_title": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "date": "2026-12-01",
+    "summary": [
+      "OpenAI와 AWS가 파트너십을 확장합니다.",
+      "기업의 사이버 방어 강화 및 AI 프로덕션 도입 지원을 목표로 합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "translated_title": "CellGemma: 세포 반응 예측으로 암 연구 가속화 지원",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "date": "2026-12-01",
+    "summary": [
+      "CellGemma는 세포 반응을 예측하는 AI 모델입니다.",
+      "이를 통해 암 연구의 속도를 높이는 데 기여합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "translated_title": "Google Antigravity를 이용한 정확한 과학 데이터 큐레이션 및 인용 검증",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "date": "2026-12-01",
+    "summary": [
+      "Google Antigravity는 과학 논문을 데이터셋으로 전환하고 검증된 원고를 생성합니다.",
+      "이를 통해 정확한 과학 데이터 큐레이션 및 인용 검증이 가능해집니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
@@ -77,36 +319,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
-    "translated_title": "텐센트 소유 Yager, 수년간의 험난한 프로젝트 끝에 파산 신청",
-    "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
-    "date": "2026-11-30",
-    "summary": [
-      "텐센트가 대주주로 있는 Yager 스튜디오가 파산 신청을 했습니다.",
-      "이는 수년간의 불안정한 프로젝트를 진행해 온 결과입니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-    "translated_title": "Rockstar 직원들, 노조 인정 투표 부결에 대한 심경 밝혀",
-    "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-    "date": "2026-11-30",
-    "summary": [
-      "Rockstar 직원들은 노조 인정 투표에서 '반대'를 표했습니다.",
-      "이들은 IWGB의 고용주에 대한 발언에 불만을 표현했습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "translated_title": "Hugging Face 오픈소스 현황: 2026년 가을",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -122,21 +334,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "translated_title": "Olmicro 소개: 작고 효율적인 하이브리드 모델, 오픈 소스로 개발",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "date": "2026-11-30",
-    "summary": [
-      "Olmicro는 작고 효율적인 하이브리드 모델입니다.",
-      "모든 모델은 오픈 소스로 개발되었습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "translated_title": "Granite Docling V2: 컴팩트한 비전-언어 모델을 활용한 엔드-투-엔드 문서 변환",
     "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -144,36 +341,6 @@ const allArticlesData = [
     "summary": [
       "Granite Docling V2는 소형 비전-언어 모델을 사용하여 문서 변환을 자동화합니다.",
       "이 모델은 이미지에서 텍스트를 추출하고 그 의미를 이해하여 다양한 문서 형식으로 변환하는 데 사용될 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "translated_title": "AutoFA: 표적화된 AI 개선을 향하여",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "date": "2026-11-30",
-    "summary": [
-      "AutoFA는 AI 모델의 표적화된 개선을 위한 방법론입니다.",
-      "이를 통해 특정 목표에 맞춰 AI 성능을 향상시킬 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Edge AI in wonderland",
-    "translated_title": "이상한 나라의 엣지 AI",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "date": "2026-11-30",
-    "summary": [
-      "엣지 AI 기술의 흥미로운 가능성을 탐구합니다.",
-      "AI가 현실 세계에 적용되는 혁신적인 사례를 소개합니다."
     ],
     "tags": [
       "AI",
@@ -211,6 +378,81 @@ const allArticlesData = [
       "Research"
     ],
     "source": "OpenAI News"
+  },
+  {
+    "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+    "translated_title": "텐센트 소유 Yager, 수년간의 험난한 프로젝트 끝에 파산 신청",
+    "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+    "date": "2026-11-30",
+    "summary": [
+      "텐센트가 대주주로 있는 Yager 스튜디오가 파산 신청을 했습니다.",
+      "이는 수년간의 불안정한 프로젝트를 진행해 온 결과입니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+    "translated_title": "Rockstar 직원들, 노조 인정 투표 부결에 대한 심경 밝혀",
+    "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+    "date": "2026-11-30",
+    "summary": [
+      "Rockstar 직원들은 노조 인정 투표에서 '반대'를 표했습니다.",
+      "이들은 IWGB의 고용주에 대한 발언에 불만을 표현했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "translated_title": "Olmicro 소개: 작고 효율적인 하이브리드 모델, 오픈 소스로 개발",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-11-30",
+    "summary": [
+      "Olmicro는 작고 효율적인 하이브리드 모델입니다.",
+      "모든 모델은 오픈 소스로 개발되었습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "translated_title": "AutoFA: 표적화된 AI 개선을 향하여",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30",
+    "summary": [
+      "AutoFA는 AI 모델의 표적화된 개선을 위한 방법론입니다.",
+      "이를 통해 특정 목표에 맞춰 AI 성능을 향상시킬 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Edge AI in wonderland",
+    "translated_title": "이상한 나라의 엣지 AI",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30",
+    "summary": [
+      "엣지 AI 기술의 흥미로운 가능성을 탐구합니다.",
+      "AI가 현실 세계에 적용되는 혁신적인 사례를 소개합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
   },
   {
     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -4394,252 +4636,6 @@ const allArticlesData = [
     "tags": [
       "AI",
       "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "ChatGPT’s expanding world of work",
-    "translated_title": "ChatGPT의 확장되는 업무 세계",
-    "link": "https://openai.com/index/chatgpt-expanding-world-of-work",
-    "date": "2026-10-26",
-    "summary": [
-      "100개국 165가지 업무 활동에 대한 OpenAI Signals 데이터 분석",
-      "ChatGPT의 업무 활용 방식 및 시간 경과에 따른 변화 탐구"
-    ],
-    "tags": [
-      "AI",
-      "Research",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Fanatics and OpenAI streamline the fan experience",
-    "translated_title": "Fanatics와 OpenAI, 팬 경험 간소화하는 방법",
-    "link": "https://openai.com/index/fanatics-streamline-fan-experience",
-    "date": "2026-10-26",
-    "summary": [
-      "Fanatics는 OpenAI의 'Shop the Look' 기능을 활용하여 팬들이 게임 당일 의상을 완성하도록 돕습니다.",
-      "MLB 제품 약 30,000개를 대상으로 한 테스트 결과, 참여율이 10% 증가했습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Does Your Model Run on AWS Trainium? Look It Up",
-    "translated_title": "AWS Trainium에서 모델을 실행 중이신가요? 확인해보세요",
-    "link": "https://huggingface.co/blog/torch-neuronx-model-support",
-    "date": "2026-10-23",
-    "summary": [
-      "AWS Trainium 칩에서 모델을 실행하는지 확인하는 방법을 알려줍니다.",
-      "모델의 AWS Trainium 지원 여부를 파악하는 것이 중요합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "GameMaker's GMRT runtime will soon be free for all developers",
-    "translated_title": "GameMaker의 GMRT 런타임, 2027년부터 모든 개발자에게 무료 제공 예정",
-    "link": "https://www.gamedeveloper.com/programming/gamemaker-s-gmrt-runtime-will-soon-be-free-for-all-commercial-devs",
-    "date": "2026-10-23",
-    "summary": [
-      "GameMaker의 GMRT 런타임이 2027년부터 무료로 제공됩니다.",
-      "모든 개발자가 GMRT 런타임을 자유롭게 사용할 수 있습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-    "translated_title": "LitPivot: 문헌 환경 내 동적 맥락화를 통한 연구 아이디어 개발",
-    "link": "https://huggingface.co/blog/allenai/litpivot",
-    "date": "2026-10-23",
-    "summary": [
-      "LitPivot은 문헌 내에서 아이디어를 동적으로 연결하고 맥락화하여 연구를 발전시키는 방법론입니다.",
-      "이 접근법은 연구자가 기존 문헌을 탐색하며 새로운 연구 질문과 아이디어를 발견하도록 돕습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-    "translated_title": "ChatGPT 사용자 10억 명 이상을 위한 온라인 스토리지의 신속한 확장 (2부)",
-    "link": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "date": "2026-10-23",
-    "summary": [
-      "OpenAI는 안정적인 멀티 테넌시, 글로벌 캐싱, Azure Cosmos DB를 활용하여 Habitat을 확장했습니다.",
-      "이를 통해 ChatGPT의 읽기 성능을 12배 향상시켰습니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Securing our frontier model training environment",
-    "translated_title": "오픈AI의 최첨단 모델 훈련 환경 보안 강화 방법",
-    "link": "https://openai.com/index/securing-our-frontier-model-training-environment",
-    "date": "2026-10-23",
-    "summary": [
-      "오픈AI가 최첨단 모델 훈련 및 평가 환경의 보안을 강화했음을 설명합니다.",
-      "강화된 조치에는 오프라인 환경 구축과 고성능 컴퓨팅을 활용한 레드팀 테스트가 포함됩니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-    "translated_title": "OpenAI와 폴란드 NASK, AI 안전 및 보안 강화 위해 협력",
-    "link": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-    "date": "2026-10-23",
-    "summary": [
-      "OpenAI와 폴란드 NASK가 AI 안전 및 보안 분야에서 파트너십을 맺었습니다.",
-      "양측은 AI 안전, 보안 및 기술 연구를 공동으로 진행하여 보호 조치를 강화할 예정입니다.",
-      "이번 협력은 보다 복원력 있는 디지털 생태계 구축을 지원합니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-    "translated_title": "데이터베이스 채점을 RL 보상으로 전환: ThinkingBox로 사후 훈련 에이전트 만들기",
-    "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-    "date": "2026-10-22",
-    "summary": [
-      "데이터베이스 채점을 강화 학습(RL) 보상으로 활용하는 방법을 설명합니다.",
-      "ThinkingBox를 사용하여 훈련된 에이전트를 사후 훈련시키는 기법을 소개합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Beyond tree cover: mapping the world’s forest types",
-    "translated_title": "나무 덮개를 넘어: 전 세계 산림 유형 지도 제작",
-    "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-    "date": "2026-10-22",
-    "summary": [
-      "지구상의 모든 10미터 토지를 고유한 산림 유형으로 분류하는 세계 지도입니다.",
-      "이 지도는 기존의 나무 덮개 정보 이상의 상세한 산림 분류를 제공합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Ensemble forecasting with IBM Granite time-series models",
-    "translated_title": "IBM Granite 시계열 모델을 이용한 앙상블 예측",
-    "link": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-    "date": "2026-10-22",
-    "summary": [
-      "IBM Granite 시계열 모델을 활용하여 앙상블 예측 기법을 소개합니다.",
-      "앙상블 예측의 원리와 IBM Granite 모델의 적용 방법을 설명합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Meeting you where you work: Inside 200M+ Unity CLI events",
-    "translated_title": "여러분의 작업 공간에서 만나세요: 2억 개 이상의 Unity CLI 이벤트 분석",
-    "link": "https://unity.com/blog/unity-cli-usage-data-ai-coding-agents",
-    "date": "2026-10-22",
-    "summary": [
-      "Unity CLI 사용량 데이터 2억 개 이벤트 분석 결과, 98%가 AI 코딩 에이전트 및 자동화에서 발생했습니다.",
-      "주요 명령어, 에이전트, 사용처를 확인할 수 있습니다."
-    ],
-    "tags": [
-      "Unity",
-      "AI",
-      "News"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Skipping domain reload: faster iteration using the MethodReload feature",
-    "translated_title": "도메인 리로드 건너뛰기: MethodReload 기능으로 더 빠른 반복 작업",
-    "link": "https://unity.com/blog/skipping-domain-reload-faster-iteration-using-the-methodreload-feature",
-    "date": "2026-10-22",
-    "summary": [
-      "MethodReload를 사용하여 Unity 반복 시간을 단축하는 방법을 배웁니다.",
-      "MethodReload의 제한 사항을 알아보고 기존 핫 리로드 도구와 비교합니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Opinion: Why words matter when we prioritize 'core teams' in game development",
-    "translated_title": "의견: 게임 개발에서 '핵심 팀'을 우선시할 때 단어의 중요성",
-    "link": "https://www.gamedeveloper.com/production/opinion-why-prioritizing-success-of-core-teams-risks-devaluing-other-devs",
-    "date": "2026-10-22",
-    "summary": [
-      "게임 개발 방식은 우리가 사용하는 언어에 의해 형성됩니다.",
-      "어떤 용어를 선택하느냐에 따라 개발 프로세스가 달라질 수 있습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "VR pioneer Owlchemy Labs jumps to XR for its next release",
-    "translated_title": "VR 선구자 Owlchemy Labs, 차기작으로 XR 시장 진출",
-    "link": "https://www.gamedeveloper.com/extended-reality/vr-pioneer-owlchemy-labs-pivots-to-xr-for-its-next-release",
-    "date": "2026-10-22",
-    "summary": [
-      "Owlchemy Labs의 신작 'Hyper Visor'가 출시됩니다.",
-      "이 게임은 HTC의 XREAL Aura 헤드셋의 론칭 타이틀로 선정되었습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Build more responsive apps with the Decisions API",
-    "translated_title": "결정 API로 더 반응적인 앱 구축하기",
-    "link": "https://openai.com/index/decisions-api",
-    "date": "2026-10-22",
-    "summary": [
-      "모든 애플리케이션을 위한 빠르고 집중적이며 저렴한 결정.",
-      "앱의 반응성을 향상시키는 데 도움이 됩니다."
-    ],
-    "tags": [
-      "AI",
-      "Tutorial"
     ],
     "source": "OpenAI News"
   }
