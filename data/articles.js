@@ -30,6 +30,210 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
+    "translated_title": "유니티와 구글 플레이, 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 출시",
+    "link": "https://unity.com/blog/google-play-unity-program",
+    "date": "2026-12-03",
+    "summary": [
+      "유니티와 구글 플레이가 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 프로그램을 제공합니다.",
+      "해당 교육은 유니티 인증 연수생(Unity Certified Associate) 과정을 지원합니다.",
+      "지원 마감일은 2026년 12월 13일입니다."
+    ],
+    "tags": [
+      "Unity",
+      "News",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "What happens when AI can test your machine software?",
+    "translated_title": "AI가 기계 소프트웨어를 테스트할 수 있다면 어떻게 될까요?",
+    "link": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
+    "date": "2026-12-03",
+    "summary": [
+      "AI가 PLC 코드를 수정합니다.",
+      "Unity 기반 디지털 트윈이 실제 기계 없이 모델링된 물리 법칙에 대해 코드를 테스트합니다.",
+      "neexo가 이 두 가지를 결합하는 방법을 보여줍니다."
+    ],
+    "tags": [
+      "Unity",
+      "Research",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
+    "translated_title": "그릭 2: 스톰 연합 - 솔로, 로컬, 온라인 협동 플레이 디자인",
+    "link": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+    "date": "2026-12-03",
+    "summary": [
+      "Navegante는 Unity와 Photon Fusion을 활용하여 게임을 개발했습니다.",
+      "솔로, 로컬, 온라인 협동 플레이를 지원합니다.",
+      "공유 시스템과 최적화된 성능에 중점을 두었습니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Claude’s New Discovery Is Not What You Think",
+    "translated_title": "클로드의 새로운 발견, 당신이 생각하는 것이 아닙니다",
+    "link": "https://www.youtube.com/watch?v=rQktQuQajV0",
+    "date": "2026-12-03",
+    "summary": [
+      "새로운 논문은 양자 알고리즘 분야의 발전을 다룹니다.",
+      "주요 내용은 양자 계산에서 래티스 기반 암호화 및 알고리즘에 대한 것입니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "Activision acquires Methodical Games to develop next Halo title",
+    "translated_title": "액티비전, 향후 헬로 게임 개발 위해 메소디컬 게임즈 인수",
+    "link": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+    "date": "2026-12-03",
+    "summary": [
+      "액티비전이 메소디컬 게임즈를 인수했습니다.",
+      "메소디컬 게임즈는 향후 헬로 게임 개발을 주도할 예정입니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Activision QA testers win a victory with a ratified union contract",
+    "translated_title": "액티비전 QA 테스터, 노조 계약 비준으로 승리 거둬",
+    "link": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+    "date": "2026-12-03",
+    "summary": [
+      "액티비전 QA 테스터들이 3년 계약을 통해 임금 및 근무 조건 개선을 이뤄냈습니다.",
+      "이번 계약은 다른 게임 스튜디오들에게도 메시지를 전달하길 기대하고 있습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Xbox outlines new developer initiatives, including an overhauled review process",
+    "translated_title": "Xbox, 새로운 개발자 지원 정책 공개 (개선된 검토 프로세스 포함)",
+    "link": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+    "date": "2026-12-03",
+    "summary": [
+      "Xbox, 개발자 지원 정책 개편으로 기술 및 운영 개선 약속",
+      "새로운 검토 프로세스를 통해 개발 파이프라인 효율성 증대"
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Google unveils new AI game dev tool called Pillowfort",
+    "translated_title": "구글, AI 기반 게임 개발 툴 '필로우포트' 공개",
+    "link": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+    "date": "2026-12-03",
+    "summary": [
+      "구글이 새로운 AI 기반 실험적 게임 제작 툴 '필로우포트'를 선보였습니다.",
+      "이 툴을 통해 개발자들은 몇 분 안에 2D 또는 3D 게임을 만들 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "translated_title": "Molmo 3: 오픈 비전-언어 모델에 3D 이해 및 기반 능력 부여",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-03",
+    "summary": [
+      "Molmo 3은 3D 이해 및 기반 능력을 오픈 비전-언어 모델에 통합합니다.",
+      "이를 통해 모델은 시각 정보와 언어 간의 더욱 깊은 연관성을 학습할 수 있습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "translated_title": "VisionPsy2: 온디바이스 VLMs의 10억 미만 매개변수 영역 개척",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-03",
+    "summary": [
+      "VisionPsy2는 10억 미만 매개변수를 가진 온디바이스 VLM(시각-언어 모델) 연구를 진행합니다.",
+      "이는 소형화된 VLM의 성능 한계를 탐구하는 연구입니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "How we measure alignment",
+    "translated_title": "AI 정렬 측정 방법",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "date": "2026-12-03",
+    "summary": [
+      "정적 평가(static evals)를 통해 AI 정렬을 측정합니다.",
+      "훈련 및 배포 중 모니터링과 적대적 감사(adversarial auditing)도 사용됩니다.",
+      "각 방법의 장단점을 설명합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "translated_title": "Intuit와 OpenAI, 복잡한 워크플로우 보안을 위한 NightFalcon 구축",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "date": "2026-12-03",
+    "summary": [
+      "Intuit의 비즈니스 맥락과 OpenAI의 사이버 역량을 결합하여 NightFalcon 개발",
+      "조사 자동화 및 개선 지침 제공",
+      "복잡한 워크플로우의 보안 강화 목적"
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "translated_title": "필스베리, 집단 법률 지식 접근 방식 재고",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "date": "2026-12-03",
+    "summary": [
+      "AI를 활용하여 변호사가 과거 판례를 쉽게 참고하도록 지원합니다.",
+      "법률적 판단은 여전히 변호사의 고유 권한으로 유지합니다.",
+      "AI를 통해 축적된 법률 지식의 효율적인 활용 방안을 모색합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "How to use Unity Spark: A beginner’s guide",
     "translated_title": "Unity Spark 사용법: 초보자 가이드",
     "link": "https://unity.com/blog/how-to-use-unity-spark",
@@ -92,6 +296,68 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "translated_title": "EVA-Bench의 다국어 지원: 영어 점수로는 알 수 없는 것들",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "summary": [
+      "EVA-Bench가 다국어를 지원하게 되었습니다.",
+      "영어 점수만으로는 모델의 전체적인 성능을 제대로 평가할 수 없습니다.",
+      "다국어 성능 평가의 중요성을 강조합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "translated_title": "Voice Code Bench, 오픈 ASR 리더보드 합류",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-02",
+    "summary": [
+      "Voice Code Bench가 오픈 ASR(Automatic Speech Recognition) 리더보드에 이름을 올렸습니다.",
+      "이는 음성 인식 기술 분야에서의 중요성과 기여를 나타냅니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "translated_title": "프론티어 추론 모델의 수요",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-02",
+    "summary": [
+      "OpenAI 경제 연구팀이 비즈니스 분야에서 프론티어 추론 모델 사용 증가를 조사했습니다.",
+      "사용량은 직무 및 역량에 따라 다르게 나타났습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "translated_title": "Leave a Nest CIO, 점 하나로 놓칠 뻔한 오래된 슬라이드 발견하다",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "date": "2026-12-02",
+    "summary": [
+      "Leave a Nest CIO인 George Yoshida가 발표 전날, 점 하나로 오래된 슬라이드를 발견했습니다.",
+      "그의 점(dot)은 슬랙(Slack)에서 IT 요청을 처리하는 데에도 도움이 됩니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
     "translated_title": "MindsEye 개발사 Build a Rocket Boy, 유튜버를 기밀 정보 유출 혐의로 고소한 것으로 알려져",
     "link": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
@@ -122,37 +388,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "translated_title": "EVA-Bench의 다국어 지원: 영어 점수로는 알 수 없는 것들",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "date": "2026-12-02",
-    "summary": [
-      "EVA-Bench가 다국어를 지원하게 되었습니다.",
-      "영어 점수만으로는 모델의 전체적인 성능을 제대로 평가할 수 없습니다.",
-      "다국어 성능 평가의 중요성을 강조합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "translated_title": "프론티어 추론 모델의 수요",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "date": "2026-12-02",
-    "summary": [
-      "OpenAI 경제 연구팀이 비즈니스 분야에서 프론티어 추론 모델 사용 증가를 조사했습니다.",
-      "사용량은 직무 및 역량에 따라 다르게 나타났습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "Bringing dots to more people in ChatGPT",
     "translated_title": "ChatGPT에서 더 많은 사람들에게 닷(Dots)을 제공합니다",
     "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -166,6 +401,51 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "translated_title": "설정을 통한 엔지니어링 활용: VAKRA가 CUGA에게 배운 점",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01",
+    "summary": [
+      "VAKRA 시스템은 설정을 통해 엔지니어링을 효율적으로 관리하는 방법을 보여줍니다.",
+      "CUGA는 VAKRA의 접근 방식을 통해 엔지니어링 프로세스를 개선할 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "translated_title": "CellGemma: 세포 반응 예측으로 암 연구 가속화 지원",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "date": "2026-12-01",
+    "summary": [
+      "CellGemma는 세포 반응을 예측하는 AI 모델입니다.",
+      "이를 통해 암 연구의 속도를 높이는 데 기여합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "translated_title": "Google Antigravity를 이용한 정확한 과학 데이터 큐레이션 및 인용 검증",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "date": "2026-12-01",
+    "summary": [
+      "Google Antigravity는 과학 논문을 데이터셋으로 전환하고 검증된 원고를 생성합니다.",
+      "이를 통해 정확한 과학 데이터 큐레이션 및 인용 검증이 가능해집니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Building responsive VR storytelling in Eddie and I",
@@ -227,21 +507,6 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "translated_title": "설정을 통한 엔지니어링 활용: VAKRA가 CUGA에게 배운 점",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "date": "2026-12-01",
-    "summary": [
-      "VAKRA 시스템은 설정을 통해 엔지니어링을 효율적으로 관리하는 방법을 보여줍니다.",
-      "CUGA는 VAKRA의 접근 방식을 통해 엔지니어링 프로세스를 개선할 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "GameDev"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "translated_title": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
     "link": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -255,36 +520,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "translated_title": "CellGemma: 세포 반응 예측으로 암 연구 가속화 지원",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "date": "2026-12-01",
-    "summary": [
-      "CellGemma는 세포 반응을 예측하는 AI 모델입니다.",
-      "이를 통해 암 연구의 속도를 높이는 데 기여합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "translated_title": "Google Antigravity를 이용한 정확한 과학 데이터 큐레이션 및 인용 검증",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "date": "2026-12-01",
-    "summary": [
-      "Google Antigravity는 과학 논문을 데이터셋으로 전환하고 검증된 원고를 생성합니다.",
-      "이를 통해 정확한 과학 데이터 큐레이션 및 인용 검증이 가능해집니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
@@ -486,22 +721,6 @@ const allArticlesData = [
     "source": "Jason Weimann (GameDev)"
   },
   {
-    "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
-    "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads를 활용한 사용자 확보 단계별 가이드",
-    "link": "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
-    "date": "2026-11-27",
-    "summary": [
-      "Unity Ads로 사용자 확보(UA)를 위한 단계별 가이드",
-      "캠페인 설정, 플레이어블 광고 제작, ROAS 분석 방법 소개",
-      "무료 비디오 시리즈 및 전자책 제공"
-    ],
-    "tags": [
-      "Unity",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "DeepMind’s New AI Just Changed The AI Race",
     "translated_title": "딥마인드의 새로운 AI, AI 경쟁의 판도를 바꾸다",
     "link": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
@@ -532,6 +751,22 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
+    "translated_title": "첫 캠페인부터 ROAS까지: Unity Ads를 활용한 사용자 확보 단계별 가이드",
+    "link": "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
+    "date": "2026-11-27",
+    "summary": [
+      "Unity Ads로 사용자 확보(UA)를 위한 단계별 가이드",
+      "캠페인 설정, 플레이어블 광고 제작, ROAS 분석 방법 소개",
+      "무료 비디오 시리즈 및 전자책 제공"
+    ],
+    "tags": [
+      "Unity",
+      "Tutorial"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
@@ -4410,233 +4645,5 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Can we trust LLMs to judge whether a research idea is novel?",
-    "translated_title": "연구 아이디어의 참신성을 LLM이 판단할 수 있을까?",
-    "link": "https://huggingface.co/blog/allenai/novelty-bench",
-    "date": "2026-10-27",
-    "summary": [
-      "LLM이 연구 아이디어의 독창성을 평가하는 데 신뢰할 수 있는지 의문을 제기합니다.",
-      "LLM의 현재 능력과 한계를 탐구하여 이 역할에 적합한지 평가합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "translated_title": "Retell, OpenAI 모델 활용해 월 1억 통화 지원",
-    "link": "https://openai.com/index/retell-ai",
-    "date": "2026-10-27",
-    "summary": [
-      "Retell은 OpenAI의 GPT-6 Astra 모델로 음성 에이전트 벤치마크에서 최고 성능을 달성했습니다.",
-      "Codex 모델을 통해 직원당 연간 160만 달러의 매출 달성률을 기록했습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-    "translated_title": "OpenAI, Oracle과의 파트너십 확장하여 ChatGPT에 앱 통합",
-    "link": "https://openai.com/index/oracle-apps-in-chatgpt",
-    "date": "2026-10-27",
-    "summary": [
-      "OpenAI와 Oracle이 파트너십을 확장합니다.",
-      "비즈니스 앱과 AI 에이전트가 ChatGPT에 통합될 예정입니다.",
-      "이를 통해 새로운 Oracle 서비스도 지원됩니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How bosses and enemies decide what to do in video games",
-    "translated_title": "게임 속 보스와 적의 행동 방식",
-    "link": "https://unity.com/blog/how-enemy-ai-works-video-games",
-    "date": "2026-10-27",
-    "summary": [
-      "게임 속 적 AI의 기본 원리 (상태, 감지, 예측 가능한 공격, 보스 페이즈)",
-      "디자이너들이 적을 공정하고 재미있게 만드는 방법"
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "AI",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Jump, match, build, or explore? How to find your core game loop",
-    "translated_title": "점프, 매치, 건설, 탐험? 핵심 게임 루프 찾기",
-    "link": "https://unity.com/blog/find-your-core-game-loop",
-    "date": "2026-10-27",
-    "summary": [
-      "플레이어가 반복하는 핵심 게임 루프를 찾는 방법을 배우세요.",
-      "장르를 활용하여 게임의 나머지 부분을 구성하는 방법을 알아보세요."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Crossy Road creator Matt Hall named Atari's EVP of Mobile",
-    "translated_title": "크로시 로드 개발자 맷 홀, 아타리 모바일 사업 총괄 부사장으로 임명",
-    "link": "https://www.gamedeveloper.com/mobile/crossy-road-creator-matt-hall-named-atari-s-evp-of-mobile",
-    "date": "2026-10-27",
-    "summary": [
-      "크로시 로드 개발자로 유명한 맷 홀이 아타리의 모바일 사업을 이끌게 되었습니다.",
-      "모바일 게임 업계의 선구자인 맷 홀이 아타리의 모바일 전략을 총괄할 예정입니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Epic is updating its EULA to allow AI training on outputs from Unreal Engine and MetaHuman",
-    "translated_title": "에픽, 언리얼 엔진 및 메타휴먼 출력으로 AI 학습 허용하도록 EULA 업데이트",
-    "link": "https://www.gamedeveloper.com/programming/epic-is-updating-the-eula-to-allow-ai-training-on-outputs-from-unreal-engine-and-metahuman",
-    "date": "2026-10-27",
-    "summary": [
-      "에픽 CEO 팀 스위니에 따르면 EULA 업데이트로 언리얼 엔진/메타휴먼 출력물로 AI 학습 가능.",
-      "개발자는 개별 게임에 대해 AI 학습 제한 가능."
-    ],
-    "tags": [
-      "GameDev",
-      "AI",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Changing acquired studios' core identity consistently leads to doom, says Nightdive Studios CEO",
-    "translated_title": "인수 스튜디오의 핵심 정체성 변경은 종종 파멸을 부른다: 나이트다이브 스튜디오 CEO",
-    "link": "https://www.gamedeveloper.com/business/night-dive-studios-ceo-says-atari-is-demonstrating-right-way-to-do-acquisitions",
-    "date": "2026-10-27",
-    "summary": [
-      "대형 퍼블리셔들이 회사를 인수할 때, 그들의 강점을 살릴 수 있도록 내버려 두는 것이 중요하다.",
-      "인수된 스튜디오의 핵심 정체성을 바꾸려는 시도는 부정적인 결과를 초래하는 경향이 있다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "How Check Point accelerates vulnerability research with Daybreak",
-    "translated_title": "체크포인트, Daybreak로 취약점 연구 가속화하는 방법",
-    "link": "https://openai.com/index/check-point-daybreak",
-    "date": "2026-10-27",
-    "summary": [
-      "OpenAI Daybreak를 활용하여 새로운 보안 위협에 대한 연구를 가속화합니다.",
-      "취약점 정보를 고객 방어로 더 빠르게 전환합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-    "translated_title": "Greptile, GPT-6 Astra로 코드 검토를 넘어 버그 탐지",
-    "link": "https://openai.com/index/greptile-code-review-codex-astra",
-    "date": "2026-10-26",
-    "summary": [
-      "Greptile은 GPT-6 Astra를 사용하여 사용자 워크플로우를 테스트합니다.",
-      "Daybreak로 보안을 강화하고 Codex로 재작업을 줄입니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Working with academic communities to build scientific understanding",
-    "translated_title": "학계 커뮤니티와 협력하여 과학적 이해를 구축하다",
-    "link": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-    "date": "2026-10-26",
-    "summary": [
-      "OpenAI가 케케야 추측, 지수 시간 가설, 양자 색역학 모델 결과를 공유했습니다.",
-      "연구자들이 결과를 검증하고 이를 기반으로 발전시킬 수 있는 방법을 안내합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Xbox reportedly turned down a $500 million deal from Netflix to adapt its video game properties",
-    "translated_title": "Xbox, 넷플릭스의 5억 달러 제안 거절 보도",
-    "link": "https://www.gamedeveloper.com/business/xbox-reportedly-turned-down-a-500-million-deal-from-netflix-for-adapting-gaming-properties",
-    "date": "2026-10-26",
-    "summary": [
-      "넷플릭스가 Xbox 게임 IP 각색을 위해 5억 달러를 제안했다.",
-      "Xbox는 더 높은 금액을 기대하며 제안을 거절한 것으로 알려졌다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Xbox's first-ever COO is out after just three months",
-    "translated_title": "Xbox 첫 COO, 3개월 만에 사임",
-    "link": "https://www.gamedeveloper.com/console/xbox-coo-helen-chiang-leaves-role-shortly-after-its-creation",
-    "date": "2026-10-26",
-    "summary": [
-      "Xbox의 첫 COO가 임용 3개월 만에 직책에서 물러납니다.",
-      "이 직책은 Xbox CEO가 Xbox의 파편화를 줄이기 위해 필요하다고 언급한 바 있습니다.",
-      "별다른 홍보 없이 조용히 사임했습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Obituary: Voice actor Eric Bauza has passed away at 46",
-    "translated_title": "성우 에릭 바우자, 46세로 별세",
-    "link": "https://www.gamedeveloper.com/audio/obituary-voice-actor-eric-bauza-has-passed-away-at-46",
-    "date": "2026-10-26",
-    "summary": [
-      "벅스 버니, 대피 덕 등 인기 캐릭터 목소리의 주인공 에릭 바우자가 별세했습니다.",
-      "향년 46세입니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "translated_title": "GPT-6.1 Sol, CodeRabbit의 복잡한 코드베이스 보안 강화 지원",
-    "link": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "date": "2026-10-26",
-    "summary": [
-      "CodeRabbit은 GPT-6.1 Sol을 활용하여 복잡한 코드베이스의 보안 위험을 분석합니다.",
-      "보안 에이전트는 개발자가 발견된 문제점과 제안된 수정 사항을 검토하도록 돕습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
   }
 ];
