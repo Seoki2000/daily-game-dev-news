@@ -30,6 +30,131 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Games made with Unity: November 2026 in review",
+    "translated_title": "2026년 11월 유니티 게임 리뷰",
+    "link": "https://unity.com/blog/games-made-with-unity-november-2026-releases",
+    "date": "2026-12-04",
+    "summary": [
+      "2026년 11월에 출시된 유니티 기반 게임들을 소개합니다.",
+      "유니티 커뮤니티의 최신 창작물들을 만나보세요."
+    ],
+    "tags": [
+      "News",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation",
+    "translated_title": "데이터가 핵심: 에너지 및 해양 분야 리더들이 말하는 실시간 3D 시뮬레이션의 AI 기반 기회",
+    "link": "https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai",
+    "date": "2026-12-04",
+    "summary": [
+      "Unity Industry 도구를 활용한 AI 기반 실시간 3D 개발 소개",
+      "선도적인 에너지 기업들이 산업 데이터에서 최대 가치를 창출하는 방법 논의",
+      "AI가 에너지 및 해양 산업의 기회를 어떻게 혁신하는지에 대한 리더들의 인사이트 제공"
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Developers using Godot Engine can now port to console without going through W4 Games",
+    "translated_title": "Godot 엔진 개발자, 이제 W4 Games 거치지 않고 콘솔 포팅 가능",
+    "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+    "date": "2026-12-04",
+    "summary": [
+      "W4 Games가 콘솔 포팅 기술을 Godot 재단에 기증했습니다.",
+      "이를 통해 Godot의 콘솔 포팅 도구를 무료로 사용할 수 있게 되었습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+    "translated_title": "PUBG: 배틀그라운드 개발자 브렌든 그린의 PlayerUnknown Productions, 파산 신청",
+    "link": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "date": "2026-12-04",
+    "summary": [
+      "PUBG 크리에이터 브렌든 그린이 설립한 독립 스튜디오 PlayerUnknown Productions가 파산 신청을 했습니다.",
+      "이 스튜디오는 PUBG의 성공 이후 설립되었습니다.",
+      "이는 스튜디오의 폐쇄를 의미하는 것으로 보입니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "translated_title": "Ash: 엣지 디바이스를 위한 선도적인 물리 AI 모델",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "date": "2026-12-04",
+    "summary": [
+      "Ash는 엣지 디바이스에 최적화된 물리 AI 모델입니다.",
+      "이 모델은 물리 기반 AI 분야를 선도하고 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "translated_title": "Qwen 4 온디바이스 최첨단 인텔리전스 공개",
+    "link": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04",
+    "summary": [
+      "Qwen 4, 최첨단 인공지능 모델 공개",
+      "디바이스에서 직접 구동 가능한 지능 기술 소개"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "translated_title": "캘리포니아 공무원을 위한 AI 접근성 확대",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-04",
+    "summary": [
+      "캘리포니아 주정부 및 지방 공공 기관은 ChatGPT Enterprise를 월 사용자당 플랫폼 수수료 없이 이용할 수 있습니다.",
+      "ChatGPT Enterprise 사용량에 대해 50% 할인을 제공합니다.",
+      "견적 요청 방법을 안내합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "translated_title": "Sierra, Codex로 3개월치 작업을 2일 만에 완료",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "date": "2026-12-04",
+    "summary": [
+      "Sierra는 Codex를 활용하여 사내 AI 플랫폼을 구축했습니다.",
+      "이 플랫폼은 직원들의 질문 답변, 회의 준비, 코드 배포 등 다양한 업무를 지원합니다.",
+      "Codex 덕분에 3개월 분량의 업무를 단 2일 만에 처리했습니다."
+    ],
+    "tags": [
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
     "translated_title": "유니티와 구글 플레이, 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 출시",
     "link": "https://unity.com/blog/google-play-unity-program",
@@ -139,22 +264,6 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
-    "title": "Google unveils new AI game dev tool called Pillowfort",
-    "translated_title": "구글, AI 기반 게임 개발 툴 '필로우포트' 공개",
-    "link": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-    "date": "2026-12-03",
-    "summary": [
-      "구글이 새로운 AI 기반 실험적 게임 제작 툴 '필로우포트'를 선보였습니다.",
-      "이 툴을 통해 개발자들은 몇 분 안에 2D 또는 3D 게임을 만들 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "translated_title": "Molmo 3: 오픈 비전-언어 모델에 3D 이해 및 기반 능력 부여",
     "link": "https://huggingface.co/blog/allenai/molmo3",
@@ -234,6 +343,54 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
+    "title": "Google unveils new AI game dev tool called Pillowfort",
+    "translated_title": "구글, AI 기반 게임 개발 툴 '필로우포트' 공개",
+    "link": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+    "date": "2026-12-03",
+    "summary": [
+      "구글이 새로운 AI 기반 실험적 게임 제작 툴 '필로우포트'를 선보였습니다.",
+      "이 툴을 통해 개발자들은 몇 분 안에 2D 또는 3D 게임을 만들 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "DeepMind Just Showed Us What AI Was Made For",
+    "translated_title": "딥마인드가 AI의 존재 이유를 보여주다",
+    "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+    "date": "2026-12-02",
+    "summary": [
+      "딥마인드에서 발표한 WeatherNext 3 논문",
+      "AI의 본질적인 목적을 보여주는 연구 결과"
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "translated_title": "EVA-Bench의 다국어 지원: 영어 점수로는 알 수 없는 것들",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "summary": [
+      "EVA-Bench가 다국어를 지원하게 되었습니다.",
+      "영어 점수만으로는 모델의 전체적인 성능을 제대로 평가할 수 없습니다.",
+      "다국어 성능 평가의 중요성을 강조합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "How to use Unity Spark: A beginner’s guide",
     "translated_title": "Unity Spark 사용법: 초보자 가이드",
     "link": "https://unity.com/blog/how-to-use-unity-spark",
@@ -265,22 +422,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "DeepMind Just Showed Us What AI Was Made For",
-    "translated_title": "딥마인드가 AI의 존재 이유를 보여주다",
-    "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-    "date": "2026-12-02",
-    "summary": [
-      "딥마인드에서 발표한 WeatherNext 3 논문",
-      "AI의 본질적인 목적을 보여주는 연구 결과"
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
     "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
     "translated_title": "언데드 랩스, 스타워즈: 갤럭시 레이서 퍼블리셔 시크릿 모드와 협력하여 스테이트 오브 디케이 3 출시",
     "link": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
@@ -294,22 +435,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "translated_title": "EVA-Bench의 다국어 지원: 영어 점수로는 알 수 없는 것들",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "date": "2026-12-02",
-    "summary": [
-      "EVA-Bench가 다국어를 지원하게 되었습니다.",
-      "영어 점수만으로는 모델의 전체적인 성능을 제대로 평가할 수 없습니다.",
-      "다국어 성능 평가의 중요성을 강조합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
   },
   {
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -403,21 +528,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "translated_title": "설정을 통한 엔지니어링 활용: VAKRA가 CUGA에게 배운 점",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "date": "2026-12-01",
-    "summary": [
-      "VAKRA 시스템은 설정을 통해 엔지니어링을 효율적으로 관리하는 방법을 보여줍니다.",
-      "CUGA는 VAKRA의 접근 방식을 통해 엔지니어링 프로세스를 개선할 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "GameDev"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "translated_title": "CellGemma: 세포 반응 예측으로 암 연구 가속화 지원",
     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -446,6 +556,21 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "translated_title": "설정을 통한 엔지니어링 활용: VAKRA가 CUGA에게 배운 점",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01",
+    "summary": [
+      "VAKRA 시스템은 설정을 통해 엔지니어링을 효율적으로 관리하는 방법을 보여줍니다.",
+      "CUGA는 VAKRA의 접근 방식을 통해 엔지니어링 프로세스를 개선할 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev"
+    ],
+    "source": "Hugging Face - Blog"
   },
   {
     "title": "Building responsive VR storytelling in Eddie and I",
@@ -4520,130 +4645,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Legora is building the agentic operating system for legal work",
-    "translated_title": "레고라, 법률 업무를 위한 에이전트 운영체제 구축",
-    "link": "https://openai.com/index/legora",
-    "date": "2026-10-28",
-    "summary": [
-      "레고라는 OpenAI 모델, ChatGPT, Codex를 활용하여 법률 워크플로우를 가속화합니다.",
-      "계약 분석을 확장하고 변호사들이 더 높은 가치의 업무에 집중할 수 있도록 합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Genie 4: A new generation of world simulation",
-    "translated_title": "Genie 4: 새로운 차원의 월드 시뮬레이션",
-    "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-    "date": "2026-10-27",
-    "summary": [
-      "Genie 4는 실시간 시뮬레이션에 전례 없는 현실감을 제공하는 새로운 월드 모델입니다.",
-      "차세대 월드 시뮬레이션 기술을 선보입니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "How does terrain work in video games?",
-    "translated_title": "비디오 게임 지형은 어떻게 작동할까요?",
-    "link": "https://unity.com/blog/video-game-terrain-guide",
-    "date": "2026-10-27",
-    "summary": [
-      "타일, 높이맵, 복셀, 노이즈를 이용한 게임 지형 생성 원리 설명",
-      "초보자를 위한 게임 지형 디자인 방법 안내"
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Frame rate explained: What is fps in video games?",
-    "translated_title": "프레임 속도(FPS) 설명: 비디오 게임에서의 FPS란 무엇일까?",
-    "link": "https://unity.com/blog/frame-rate-in-video-games-explained",
-    "date": "2026-10-27",
-    "summary": [
-      "FPS(초당 프레임 수)의 의미를 학습합니다.",
-      "30, 60, 120 FPS가 흔한 이유와 안정성과 속도 비교를 알아봅니다.",
-      "게임에 적합한 프레임 속도 선택 방법을 안내합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "10 things you need to know before building your first video game",
-    "translated_title": "첫 게임 개발 전 꼭 알아야 할 10가지",
-    "link": "https://unity.com/blog/things-to-know-before-starting-your-first-game",
-    "date": "2026-10-27",
-    "summary": [
-      "게임 개발 입문자를 위한 설계 결정 사항 소개",
-      "핵심 루프, 스케일, 물리, 카메라, 조작, 플레이 테스트 등 주요 요소 설명"
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "Tutorial"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Rockstar Games workers to vote on unionization right as Grand Theft Auto VI launches",
-    "translated_title": "GTA 6 출시 직전, 락스타 게임즈 직원들 노조 결성 투표 진행",
-    "link": "https://www.gamedeveloper.com/business/rockstar-workers-to-vote-on-unionization-ahead-of-grand-theft-auto-vi-release",
-    "date": "2026-10-27",
-    "summary": [
-      "락스타 게임즈 직원들이 노조 결성을 위한 투표를 진행합니다.",
-      "투표는 IWGB 락스타 게임 노동조합 인정을 위한 것으로 2주간 진행됩니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Warhorse Studios hit by an undetailed cybersecurity incident",
-    "translated_title": "Warhorse Studios, 상세 불명의 사이버 보안 사고 발생",
-    "link": "https://www.gamedeveloper.com/programming/warhorse-studios-hit-by-an-undetailed-cybersecurity-incident",
-    "date": "2026-10-27",
-    "summary": [
-      "Warhorse Studios가 '심각한' 사이버 보안 공격을 받았다고 밝혔습니다.",
-      "현재 공격의 전체 영향을 파악하기 위한 조치를 취하고 있습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Build specialized multimodal models with LFM3",
-    "translated_title": "LFM3를 활용한 특화 멀티모달 모델 구축",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm3",
-    "date": "2026-10-27",
-    "summary": [
-      "LFM3를 사용하여 특정 목적에 맞는 멀티모달 모델을 만들 수 있습니다.",
-      "본문에서는 이러한 특화 모델 구축 방법에 대한 내용을 다룹니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
   }
 ];
