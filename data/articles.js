@@ -30,6 +30,57 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Can I Build an MMO in One Day With AI?",
+    "translated_title": "AI로 하루 만에 MMORPG를 만들 수 있을까?",
+    "link": "https://www.youtube.com/watch?v=gT7ngiQfvZk",
+    "date": "2026-12-06",
+    "summary": [
+      "AI를 활용하여 단 하루 만에 MMORPG를 처음부터 구축하는 실험입니다.",
+      "첫 번째 테스트는 두 명의 플레이어가 같은 세계에 접속하여 서로를 볼 수 있는지 확인하는 것입니다.",
+      "라이브 방송을 통해 실험 진행 상황을 공유하고 시청자의 아이디어를 반영할 예정입니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Building a Sci-Fi Action MMO With AI — Live Game Dev",
+    "translated_title": "AI를 활용한 SF 액션 MMO 빌드하기 — 라이브 게임 개발",
+    "link": "https://www.youtube.com/watch?v=VkUdg2kam5w",
+    "date": "2026-12-05",
+    "summary": [
+      "AI를 활용하여 SF 액션 MMO 프로토타입을 실시간으로 개발합니다.",
+      "라이브 코딩, 멀티플레이어 전투 테스트, 문제 해결 과정을 시청하고 참여하세요.",
+      "기존 빌드를 직접 테스트해 볼 기회도 제공됩니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "translated_title": "OpenAI와 Anthropic의 최신 암호화 기술 발전에 대한 공동 성명",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05",
+    "summary": [
+      "OpenAI와 Anthropic이 온라인에서 사용되는 일부 암호화 기술의 취약점을 발견했습니다.",
+      "NIST의 양자 내성 암호 표준 채택을 가속화할 것을 지지합니다.",
+      "새로운 표준은 이러한 취약점의 영향을 받지 않습니다."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "Games made with Unity: November 2026 in review",
     "translated_title": "2026년 11월 유니티 게임 리뷰",
     "link": "https://unity.com/blog/games-made-with-unity-november-2026-releases",
@@ -4598,52 +4649,5 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-    "translated_title": "NVIDIA Nemotron 3.5 및 Granary v2: 프롬프트 및 적응 가능한 지능형 다국어 음성 인식",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "date": "2026-10-28",
-    "summary": [
-      "NVIDIA Nemotron 3.5와 Granary v2는 프롬프트와 적응을 통해 강력한 다국어 음성 인식 기능을 제공합니다.",
-      "새로운 기술은 사용자가 음성 인식 모델을 보다 유연하게 제어하고 특정 요구사항에 맞게 조정할 수 있도록 합니다."
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "translated_title": "OpenAI와 ServiceNow, 엔터프라이즈 워크플로우 전반에 걸쳐 파트너십 확장",
-    "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "date": "2026-10-28",
-    "summary": [
-      "OpenAI와 ServiceNow가 파트너십을 확장합니다.",
-      "OpenAI 모델과 에이전트가 ServiceNow로 통합됩니다.",
-      "ServiceNow 워크플로우가 ChatGPT 및 Codex로 확장됩니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "The future of the firm",
-    "translated_title": "기업의 미래: AI의 조직 내 침투 방식",
-    "link": "https://openai.com/index/the-future-of-the-firm",
-    "date": "2026-10-28",
-    "summary": [
-      "AI가 조직 구조의 하단, 중간, 측면에 위치하며 인간과 협업할 가능성을 제시합니다.",
-      "AI가 기존 인력 및 직무와 함께 공존하거나 대체하는 방안을 탐구합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   }
 ];
