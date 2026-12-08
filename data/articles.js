@@ -30,6 +30,85 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Egor Missed His Wife, So He Built Her a Viking Game With Unity Spark",
+    "translated_title": "아내가 그리웠던 Egor, Unity Spark로 그녀를 위한 바이킹 게임을 만들다",
+    "link": "https://unity.com/blog/egor-viking-game-unity-spark",
+    "date": "2026-12-08",
+    "summary": [
+      "Egor는 장기간 여행 중인 아내가 그리워 Unity Spark를 사용하여 아내를 주인공으로 하는 바이킹 게임을 만들었습니다.",
+      "이 글은 Egor가 게임을 제작한 이유와 방법을 설명합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "2D vs 3D? What each choice means when you build video games with AI",
+    "translated_title": "AI로 게임 개발할 때 2D와 3D, 각각의 의미는?",
+    "link": "https://unity.com/blog/2d-vs-3d-games",
+    "date": "2026-12-08",
+    "summary": [
+      "AI 게임 개발 시 2D와 3D 선택이 설명 방식에 미치는 영향",
+      "2D와 3D 선택이 검증 과정과 완성 가능성에 미치는 영향"
+    ],
+    "tags": [
+      "GameDev",
+      "AI",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Post-quantum SSH on the Hub",
+    "translated_title": "허브에서의 양자내성 SSH",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "date": "2026-12-08",
+    "summary": [
+      "허브에서 양자내성 SSH 구현에 대한 내용입니다.",
+      "양자 컴퓨터의 위협에 대비하기 위한 SSH 보안 강화 방안을 다룹니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Game audio for beginners: sound effects and music",
+    "translated_title": "초보자를 위한 게임 오디오: 사운드 효과와 음악",
+    "link": "https://unity.com/blog/game-audio-for-beginners",
+    "date": "2026-12-07",
+    "summary": [
+      "게임 사운드 효과와 음악이 게임의 느낌을 어떻게 형성하는지 알아봅니다.",
+      "Unity Spark 사용 전에 사운드 디자인 계획을 세우는 방법을 배웁니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Harness Adapters for All, Now!",
+    "translated_title": "만능 하네스 어댑터, 지금 바로 사용하세요!",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "date": "2026-12-07",
+    "summary": [
+      "모든 용도를 위한 하네스 어댑터를 제공합니다.",
+      "어댑터의 편리함과 범용성을 강조합니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "Can I Build an MMO in One Day With AI?",
     "translated_title": "AI로 하루 만에 MMORPG를 만들 수 있을까?",
     "link": "https://www.youtube.com/watch?v=gT7ngiQfvZk",
@@ -206,56 +285,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
-    "translated_title": "유니티와 구글 플레이, 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 출시",
-    "link": "https://unity.com/blog/google-play-unity-program",
-    "date": "2026-12-03",
-    "summary": [
-      "유니티와 구글 플레이가 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 프로그램을 제공합니다.",
-      "해당 교육은 유니티 인증 연수생(Unity Certified Associate) 과정을 지원합니다.",
-      "지원 마감일은 2026년 12월 13일입니다."
-    ],
-    "tags": [
-      "Unity",
-      "News",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "What happens when AI can test your machine software?",
-    "translated_title": "AI가 기계 소프트웨어를 테스트할 수 있다면 어떻게 될까요?",
-    "link": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
-    "date": "2026-12-03",
-    "summary": [
-      "AI가 PLC 코드를 수정합니다.",
-      "Unity 기반 디지털 트윈이 실제 기계 없이 모델링된 물리 법칙에 대해 코드를 테스트합니다.",
-      "neexo가 이 두 가지를 결합하는 방법을 보여줍니다."
-    ],
-    "tags": [
-      "Unity",
-      "Research",
-      "AI"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
-    "translated_title": "그릭 2: 스톰 연합 - 솔로, 로컬, 온라인 협동 플레이 디자인",
-    "link": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
-    "date": "2026-12-03",
-    "summary": [
-      "Navegante는 Unity와 Photon Fusion을 활용하여 게임을 개발했습니다.",
-      "솔로, 로컬, 온라인 협동 플레이를 지원합니다.",
-      "공유 시스템과 최적화된 성능에 중점을 두었습니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "Claude’s New Discovery Is Not What You Think",
     "translated_title": "클로드의 새로운 발견, 당신이 생각하는 것이 아닙니다",
     "link": "https://www.youtube.com/watch?v=rQktQuQajV0",
@@ -330,21 +359,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "translated_title": "VisionPsy2: 온디바이스 VLMs의 10억 미만 매개변수 영역 개척",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "date": "2026-12-03",
-    "summary": [
-      "VisionPsy2는 10억 미만 매개변수를 가진 온디바이스 VLM(시각-언어 모델) 연구를 진행합니다.",
-      "이는 소형화된 VLM의 성능 한계를 탐구하는 연구입니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
     "title": "How we measure alignment",
     "translated_title": "AI 정렬 측정 방법",
     "link": "https://openai.com/index/how-we-measure-alignment",
@@ -376,6 +390,71 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
+  },
+  {
+    "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
+    "translated_title": "유니티와 구글 플레이, 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 출시",
+    "link": "https://unity.com/blog/google-play-unity-program",
+    "date": "2026-12-03",
+    "summary": [
+      "유니티와 구글 플레이가 나이지리아, 남아프리카공화국, 케냐에서 무료 게임 개발자 교육 프로그램을 제공합니다.",
+      "해당 교육은 유니티 인증 연수생(Unity Certified Associate) 과정을 지원합니다.",
+      "지원 마감일은 2026년 12월 13일입니다."
+    ],
+    "tags": [
+      "Unity",
+      "News",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "What happens when AI can test your machine software?",
+    "translated_title": "AI가 기계 소프트웨어를 테스트할 수 있다면 어떻게 될까요?",
+    "link": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
+    "date": "2026-12-03",
+    "summary": [
+      "AI가 PLC 코드를 수정합니다.",
+      "Unity 기반 디지털 트윈이 실제 기계 없이 모델링된 물리 법칙에 대해 코드를 테스트합니다.",
+      "neexo가 이 두 가지를 결합하는 방법을 보여줍니다."
+    ],
+    "tags": [
+      "Unity",
+      "Research",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
+    "translated_title": "그릭 2: 스톰 연합 - 솔로, 로컬, 온라인 협동 플레이 디자인",
+    "link": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+    "date": "2026-12-03",
+    "summary": [
+      "Navegante는 Unity와 Photon Fusion을 활용하여 게임을 개발했습니다.",
+      "솔로, 로컬, 온라인 협동 플레이를 지원합니다.",
+      "공유 시스템과 최적화된 성능에 중점을 두었습니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "translated_title": "VisionPsy2: 온디바이스 VLMs의 10억 미만 매개변수 영역 개척",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-03",
+    "summary": [
+      "VisionPsy2는 10억 미만 매개변수를 가진 온디바이스 VLM(시각-언어 모델) 연구를 진행합니다.",
+      "이는 소형화된 VLM의 성능 한계를 탐구하는 연구입니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
   },
   {
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -4568,86 +4647,5 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Google DeepMind News"
-  },
-  {
-    "title": "Google Play Indie Games Fund in Africa 2026 - Games Made with Unity",
-    "translated_title": "구글 플레이 인디 게임 펀드 아프리카 2026 - 유니티로 제작된 게임",
-    "link": "https://unity.com/blog/google-play-indie-games-fund-2026",
-    "date": "2026-10-28",
-    "summary": [
-      "구글 플레이는 2026년 아프리카 인디 게임 개발을 지원합니다.",
-      "이 펀드는 유니티 엔진으로 제작된 게임에 초점을 맞춥니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev",
-      "News"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "XREAL AURA Is Here: Meet Seven Made With Unity Titles",
-    "translated_title": "XREAL AURA 출시: Unity로 제작된 7가지 타이틀을 만나보세요",
-    "link": "https://unity.com/blog/xreal-aura-games-made-with-unity",
-    "date": "2026-10-28",
-    "summary": [
-      "XREAL AURA 글래스에서 출시될 Unity 게임 목록을 확인하세요.",
-      "게임 개발 스튜디오들의 이야기를 들어보세요.",
-      "Android XR 개발 시작 방법을 알아보세요."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev",
-      "News"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Epic VP says AI code tools have stomped out decade-old 'non-deterministic cooking bugs' in Unreal Engine",
-    "translated_title": "에픽 VP: AI 코드 도구, 언리얼 엔진의 10년 묵은 '비결정적 버그' 제거",
-    "link": "https://www.gamedeveloper.com/programming/unreal-engine-will-be-developed-with-ai-code-confirms-epic",
-    "date": "2026-10-28",
-    "summary": [
-      "에픽은 AI 우선 전략으로 전환 후, AI가 언리얼 엔진의 미래를 형성할 것이라고 확인했습니다.",
-      "AI 코드 도구가 언리얼 엔진에서 10년 된 '비결정적 버그'를 해결하는 데 성공했습니다."
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Roblox confirms no adult content used in AI training after scraping Open3DLab data",
-    "translated_title": "Roblox, Open3DLab 데이터 스크래핑 관련 AI 성인 콘텐츠 미사용 확인",
-    "link": "https://www.gamedeveloper.com/business/roblox-confirms-no-adult-content-used-in-ai-training-after-scraping-open3dlab-data",
-    "date": "2026-10-28",
-    "summary": [
-      "Roblox AI 에이전트가 Open3DLab, Smutlab, SFMLab에서 성인 콘텐츠를 대량 다운로드하는 오류 발생",
-      "Roblox 측은 해당 AI가 의도대로 작동하지 않았으며, 성인 콘텐츠를 AI 훈련에 사용하지 않았다고 해명"
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Valve weighs in on Next Fest AI cloning phenomenon",
-    "translated_title": "밸브, 넥스트 페스트 AI 복제 현상에 대한 입장 발표",
-    "link": "https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem",
-    "date": "2026-10-28",
-    "summary": [
-      "밸브는 스팀 스토어에서 게임들이 빠르게 복제되는 현상을 인지하고 있습니다.",
-      "문제 해결의 책임은 개발자에게 있다고 밝혔습니다."
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
   }
 ];
