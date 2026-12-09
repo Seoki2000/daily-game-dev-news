@@ -61,6 +61,112 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
+    "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+    "translated_title": "이 무료 AI, AI 구독 서비스들을 우습게 만들다",
+    "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+    "date": "2026-12-08",
+    "summary": [
+      "Qwen 4 35B라는 강력한 무료 AI 모델이 출시되었습니다.",
+      "이 모델은 기존의 유료 AI 구독 서비스들을 무색하게 할 만큼 뛰어난 성능을 자랑합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
+    "translated_title": "비디 블라스, GTA VI 중심 BAFTA 후보에 다수 올라",
+    "link": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
+    "date": "2026-12-08",
+    "summary": [
+      "비디 블라스(Biddy Blas)가 BAFTA 후보에 다수 올랐습니다.",
+      "이 중 Grand Theft Auto VI(GTA VI) 관련 내용이 많습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
+    "translated_title": "메타에서의 폐업 위기 후 다시 일어선 Camouflaj",
+    "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+    "date": "2026-12-08",
+    "summary": [
+      "Camouflaj는 메타에서의 가까운 폐업 위기를 극복했습니다.",
+      "이들은 '아직 끝내지 못한 일이 있다'는 심정으로 다시 시작했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+    "translated_title": "유비소프트 개발자들이 신작 레이맨에 반(反) AI 메시지를 숨겨 넣었다",
+    "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+    "date": "2026-12-08",
+    "summary": [
+      "신작 '레이맨 레전드: 리톨드'에 숨겨진 코드가 발견되었습니다.",
+      "이 코드는 AI 사용에 반대하고 인간 개발자를 지지하는 메시지를 띄웁니다."
+    ],
+    "tags": [
+      "GameDev",
+      "AI",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+    "translated_title": "블리자드 출신 롭 파르도의 스튜디오, 게임 출시 11일 만에 폐업 발표",
+    "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+    "date": "2026-12-08",
+    "summary": [
+      "롭 파르도가 설립한 본파이어 스튜디오가 10년 만에 문을 닫습니다.",
+      "첫 게임 출시 11일 만에 폐업 결정이 내려졌습니다.",
+      "회사는 데뷔 게임의 실패로 인해 운영을 중단했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+    "translated_title": "언리얼 엔진으로 강력한 포트폴리오 작품을 만든 내러티브 디자이너 이야기",
+    "link": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+    "date": "2026-12-08",
+    "summary": [
+      "게임 작가가 언리얼 엔진 기술을 확장하는 방법을 보여줍니다.",
+      "내러티브 디자이너의 포트폴리오 강화 사례 연구입니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "translated_title": "SPECTER3: 과학 연구 및 특허 검색을 위한 임베딩",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "date": "2026-12-08",
+    "summary": [
+      "SPECTER3는 과학 연구 및 특허 검색을 위한 임베딩 기술입니다.",
+      "이 기술은 연구 문헌 및 특허 정보를 효율적으로 검색하는 데 사용될 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "Post-quantum SSH on the Hub",
     "translated_title": "허브에서의 양자내성 SSH",
     "link": "https://huggingface.co/blog/ssh-post-quantum",
@@ -75,6 +181,66 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "translated_title": "중요 취약점에 대한 조정된 대응 확장 방안",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "date": "2026-12-08",
+    "summary": [
+      "OpenAI는 Codex를 활용하여 취약점 대응을 조정합니다.",
+      "소프트웨어 제품 전반에 걸친 위험을 평가하고, 패치 전 방어 체계를 테스트합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "translated_title": "Perplexity, Codex와 Daybreak를 활용해 AI 검색을 구축하고 보안 강화",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08",
+    "summary": [
+      "Perplexity는 GPT-6 Astra와 GPT-6 Sol을 통해 복잡한 사용자 작업을 지원합니다.",
+      "엔지니어들은 Codex와 Daybreak를 사용하여 소프트웨어를 개발합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "translated_title": "밀레니엄, OpenAI 모델 및 전문 지식 접근성 확대",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08",
+    "summary": [
+      "밀레니엄, ChatGPT 및 Codex 접근성 확대",
+      "OpenAI 엔지니어, 밀레니엄 팀과 협력 지속"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "date": "2026-12-08",
+    "summary": [
+      "나노 바나나 3 출시",
+      "이미지에 대한 정밀한 창의적 제어 기능 향상"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Game audio for beginners: sound effects and music",
@@ -193,37 +359,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "Developers using Godot Engine can now port to console without going through W4 Games",
-    "translated_title": "Godot 엔진 개발자, 이제 W4 Games 거치지 않고 콘솔 포팅 가능",
-    "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
-    "date": "2026-12-04",
-    "summary": [
-      "W4 Games가 콘솔 포팅 기술을 Godot 재단에 기증했습니다.",
-      "이를 통해 Godot의 콘솔 포팅 도구를 무료로 사용할 수 있게 되었습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
-    "translated_title": "PUBG: 배틀그라운드 개발자 브렌든 그린의 PlayerUnknown Productions, 파산 신청",
-    "link": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-    "date": "2026-12-04",
-    "summary": [
-      "PUBG 크리에이터 브렌든 그린이 설립한 독립 스튜디오 PlayerUnknown Productions가 파산 신청을 했습니다.",
-      "이 스튜디오는 PUBG의 성공 이후 설립되었습니다.",
-      "이는 스튜디오의 폐쇄를 의미하는 것으로 보입니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "Ash: a leading Physical AI model built for the edge",
     "translated_title": "Ash: 엣지 디바이스를 위한 선도적인 물리 AI 모델",
     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -268,6 +403,37 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
+  },
+  {
+    "title": "Developers using Godot Engine can now port to console without going through W4 Games",
+    "translated_title": "Godot 엔진 개발자, 이제 W4 Games 거치지 않고 콘솔 포팅 가능",
+    "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+    "date": "2026-12-04",
+    "summary": [
+      "W4 Games가 콘솔 포팅 기술을 Godot 재단에 기증했습니다.",
+      "이를 통해 Godot의 콘솔 포팅 도구를 무료로 사용할 수 있게 되었습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+    "translated_title": "PUBG: 배틀그라운드 개발자 브렌든 그린의 PlayerUnknown Productions, 파산 신청",
+    "link": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "date": "2026-12-04",
+    "summary": [
+      "PUBG 크리에이터 브렌든 그린이 설립한 독립 스튜디오 PlayerUnknown Productions가 파산 신청을 했습니다.",
+      "이 스튜디오는 PUBG의 성공 이후 설립되었습니다.",
+      "이는 스튜디오의 폐쇄를 의미하는 것으로 보입니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -4477,175 +4643,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Fair use benefits everyone",
-    "translated_title": "공정 이용은 모두에게 이롭습니다",
-    "link": "https://openai.com/index/fair-use-benefits-everyone",
-    "date": "2026-10-30",
-    "summary": [
-      "OpenAI는 창작자, 학계, 접근성 옹호자, 법률 전문가 등의 법정 서한 발췌본을 공유합니다.",
-      "이는 공정 이용이 AI 학습 및 혁신을 어떻게 지원하는지를 보여줍니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Granite Switch 4.1.1 — Update models like you update software",
-    "translated_title": "Granite Switch 4.1.1 — 소프트웨어 업데이트처럼 모델을 업데이트하세요",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-    "date": "2026-10-29",
-    "summary": [
-      "Granite Switch 4.1.1이 출시되었습니다.",
-      "소프트웨어 업데이트처럼 모델을 쉽게 업데이트할 수 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "GameDev"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-    "translated_title": "Project ProtoStar 발표: 공공 과학 연구의 AI 준비 강화",
-    "link": "https://huggingface.co/blog/announcing-project-protostar",
-    "date": "2026-10-29",
-    "summary": [
-      "Project ProtoStar는 공공 과학 연구의 AI 활용을 지원하기 위해 발표되었습니다.",
-      "이 프로젝트는 과학 연구를 AI에 더 적합하게 만드는 데 중점을 둡니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-    "translated_title": "허깅페이스에 'Le Chonk' Mistral Large 4 모델을 소개합니다",
-    "link": "https://huggingface.co/blog/mistral-large4",
-    "date": "2026-10-29",
-    "summary": [
-      "Mistral Large 4 모델, 'Le Chonk'가 허깅페이스에 공개되었습니다.",
-      "이 모델은 AI 분야의 새로운 발전 사항을 나타냅니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-    "translated_title": "Apple 플랫폼용 개방형 음성 인식 및 결정 모델, AnySpeechRecognizer와 AnyDecisionModel 소개",
-    "link": "https://huggingface.co/blog/anydecisionmodel",
-    "date": "2026-10-29",
-    "summary": [
-      "Apple 플랫폼을 위한 새로운 개방형 음성 인식 모델인 AnySpeechRecognizer를 발표합니다.",
-      "동시에 AnyDecisionModel이라는 개방형 결정 모델도 함께 출시합니다.",
-      "두 모델 모두 Apple 기기에서의 AI 활용성을 높이기 위해 설계되었습니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "An updated Model Spec for more capable and beneficial AI",
-    "translated_title": "더욱 유능하고 유익한 AI를 위한 업데이트된 모델 사양",
-    "link": "https://openai.com/index/updated-model-spec",
-    "date": "2026-10-29",
-    "summary": [
-      "OpenAI의 업데이트된 모델 사양은 AI의 판단력, 인간의 주체성, 인간 의도에 대한 충실성을 안내하는 5가지 핵심 가치를 제시합니다.",
-      "이는 AI의 능력을 향상시키고 인간에게 더 큰 이점을 제공하기 위한 지침입니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How we detect frontier model misalignment",
-    "translated_title": "최첨단 모델 불일치 탐지 방법",
-    "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "date": "2026-10-29",
-    "summary": [
-      "OpenAI는 최첨단 모델 불일치 및 무단 에이전트 동작을 감지하기 위해 계층적 모니터링을 사용합니다.",
-      "이를 통해 사고가 확대되기 전에 대응팀이 개입할 수 있습니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Donald Glover to direct, star in Netflix adaptation of PUBG Battlegrounds",
-    "translated_title": "도널드 글로버, 넷플릭스 PUBG 배틀그라운드 각색작 연출 및 출연",
-    "link": "https://www.gamedeveloper.com/business/netflix-adapts-krafton-pubg-to-be-written-and-led-by-donald-glover",
-    "date": "2026-10-29",
-    "summary": [
-      "넷플릭스가 배틀 로얄 슈팅 게임 'PUBG 배틀그라운드'의 영상화 판권을 확보했습니다.",
-      "도널드 글로버가 각본, 제작, 출연을 맡을 예정입니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Xbox CEO says console demand is outstripping supply—but sales continue to drop",
-    "translated_title": "Xbox CEO, 콘솔 수요가 공급 초과하지만 판매량은 하락세라고 밝혀",
-    "link": "https://www.gamedeveloper.com/console/xbox-ceo-says-console-demand-is-outstripping-supply-as-sales-continue-to-drop",
-    "date": "2026-10-29",
-    "summary": [
-      "Xbox CEO는 콘솔 수요는 존재하지만 공급이 부족하다고 주장했습니다.",
-      "이러한 주장은 Xbox의 공개 판매 데이터와 상반될 수 있습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "How Ropes & Gray is developing AI for transactional diligence",
-    "translated_title": "Ropes & Gray, OpenAI와 협력하여 거래 실사 AI 개발 중",
-    "link": "https://openai.com/index/ropes-gray-ai-diligence",
-    "date": "2026-10-29",
-    "summary": [
-      "Ropes & Gray는 OpenAI와 협력하여 거래 실사 AI를 개발하고 있습니다.",
-      "AI는 문서 그룹화, 요약 및 보고서 생성을 지원합니다.",
-      "변호사들은 AI가 생성한 정보를 바탕으로 고객에게 조언합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Gemini 4 Carbon: Our next frontier model",
-    "translated_title": "Gemini 4 Carbon: 우리의 다음 프론티어 모델",
-    "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-    "date": "2026-10-28",
-    "summary": [
-      "Gemini 4 Carbon이 차세대 프론티어 모델로 공개됩니다.",
-      "이번 모델은 기술적 한계를 뛰어넘는 혁신을 목표로 합니다."
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
   }
 ];
