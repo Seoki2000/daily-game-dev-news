@@ -30,6 +30,244 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+    "translated_title": "NVIDIA AI, 게임 물리 엔진을 엄청나게 빠르게 만들다",
+    "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+    "date": "2026-12-10",
+    "summary": [
+      "NeDO라는 AI 기술을 통해 게임 물리 시뮬레이션 속도가 획기적으로 향상되었습니다.",
+      "이 기술은 WebGPU 및 Blender 애드온으로도 구현되어 접근성이 높습니다.",
+      "Lambda GPU Cloud와 연계하여 연구 및 개발을 지원합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "Unity's New Editor: I Was Wrong",
+    "translated_title": "유니티의 새 에디터: 제가 틀렸습니다",
+    "link": "https://www.youtube.com/watch?v=hzHUM-H874I",
+    "date": "2026-12-10",
+    "summary": [
+      "유니티 스파크(Unity Spark)를 사용해 23개의 프롬프트와 약간의 수동 편집으로 Sci-Fi FPS 게임을 만들었습니다.",
+      "유니티 스파크는 브라우저에서 실행되는 유니티의 새로운 게임 제작 툴이며, 현재 비공개 베타 중입니다.",
+      "이 영상은 유니티 스파크를 활용한 게임 제작 경험을 공유하며, 프로토타이핑과 아이디어 구현에 대한 내용을 다룹니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "translated_title": "QVAC TranscribePsy2: 전화부터 GPU까지, 더 정확해진 다국어 음성 인식",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "date": "2026-12-10",
+    "summary": [
+      "QVAC TranscribePsy2는 전화 통화부터 GPU 기반 시스템까지, 다양한 환경에서 향상된 다국어 음성 인식 성능을 제공합니다.",
+      "이 기술은 이전 버전에 비해 정확도가 높아져 더욱 신뢰할 수 있는 음성 인식이 가능합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "translated_title": "EU AI 사무국의 유해 조작 평가를 위한 개방적이고 표준화된 보고",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "date": "2026-12-10",
+    "summary": [
+      "EU AI 사무국이 유해 조작 평가 결과를 공개하고 표준화된 방식으로 보고할 예정입니다.",
+      "이는 투명성을 높이고 AI 규제에 대한 이해를 돕기 위한 조치입니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
+    "translated_title": "Unity 6.7 LTS: 역대 최고의 Unity, Unity 7으로 가는 다리",
+    "link": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+    "date": "2026-12-09",
+    "summary": [
+      "Unity 6.7 LTS 출시, Project Auditor, Surface Cache GI, Neural Texture Compression, Unity CLI 등 신기능 포함",
+      "Unity 7을 위한 준비 방법 소개"
+    ],
+    "tags": [
+      "News",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Reaching the goal: When is your game ready to publish?",
+    "translated_title": "최종 목표 달성: 게임 출시는 언제 준비될까요?",
+    "link": "https://unity.com/blog/when-is-your-video-game-ready-to-publish",
+    "date": "2026-12-09",
+    "summary": [
+      "'완료'의 기준을 명확히 정의합니다.",
+      "필요 없는 기능을 과감히 제거합니다.",
+      "중요한 버그를 수정하고 출시 전 최종 점검을 수행합니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
+    "translated_title": "Hell Maiden, 유니티 타임라인을 활용한 로그라이크 레벨 제작 방식",
+    "link": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
+    "date": "2026-12-09",
+    "summary": [
+      "AstralShift는 유니티 커스텀 타임라인 트랙과 클립을 사용하여 로그라이크 게임 'Hell Maiden'의 12분 플레이마다 적 웨이브, 퀘스트, 보스 전투를 스케줄링했습니다.",
+      "이를 통해 각 플레이를 동적으로 제어하고 예측 가능한 흐름을 만들어냈습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+    "translated_title": "보도: 사우디 국부 펀드, EA와 Savvy Games Group 합병 추진",
+    "link": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+    "date": "2026-12-09",
+    "summary": [
+      "사우디 국부 펀드가 Electronic Arts(EA)와 Savvy Games Group 합병을 추진하고 있다고 알려졌습니다.",
+      "합병 시 두 회사는 단일 법인 하에 운영될 것으로 예상됩니다.",
+      "기존 경영진이 계속해서 회사를 이끌 가능성이 높습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
+    "translated_title": "루카스아츠의 베테랑 할 바우드, 86세로 별세",
+    "link": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+    "date": "2026-12-09",
+    "summary": [
+      "루카스아츠의 전설적인 개발자 할 바우드가 86세로 세상을 떠났습니다.",
+      "그는 영화 제작자로서의 경험을 바탕으로 루카스아츠에서 불멸의 게임 클래식들을 만드는 데 기여했습니다.",
+      "게임 개발 업계의 귀중한 자산이었던 그의 부고를 전합니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "translated_title": "Lenovo ThinkStation PGX (NVIDIA GB10)로 24시간 안에 구축할 수 있는 것: 소형 언어 모델 활용",
+    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "date": "2026-12-09",
+    "summary": [
+      "Lenovo ThinkStation PGX (NVIDIA GB10)의 성능을 활용합니다.",
+      "소형 언어 모델(SLM)을 사용하여 24시간 내에 다양한 결과물을 만들 수 있습니다.",
+      "구체적인 구축 가능한 프로젝트에 대한 내용을 다룹니다."
+    ],
+    "tags": [
+      "AI",
+      "Tutorial"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "translated_title": "깨어나는 에이전트: CUGA의 경청, 행동 및 보고 방식",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "date": "2026-12-09",
+    "summary": [
+      "CUGA는 에이전트가 '깨어나' 능동적으로 상호작용하도록 합니다.",
+      "에이전트는 주변 환경을 경청하고, 이에 기반하여 행동하며, 결과를 보고합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "translated_title": "에이전트의 기억으로 답을 찾을 수 있을까요? Recall-Eval 소개",
+    "link": "https://huggingface.co/blog/recall-eval",
+    "date": "2026-12-09",
+    "summary": [
+      "Recall-Eval은 에이전트의 기억 능력을 평가하는 새로운 도구입니다.",
+      "에이전트가 정보를 얼마나 잘 기억하고 검색하는지 측정합니다.",
+      "AI 모델의 기억력 성능 향상에 기여할 수 있습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "translated_title": "OpenAI와 Moonshot, 폭력 관련 피해 예방을 위한 조기 개입 도입 협력",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09",
+    "summary": [
+      "OpenAI와 Moonshot이 협력하여 ChatGPT 안전 기능을 강화합니다.",
+      "챗봇 내 경고 및 임시 계정 중단 조치를 도입합니다.",
+      "폭력 관련 피해를 예방하는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "translated_title": "마쓰다와 OpenAI, Astra로 자동차 디자인을 재해석하다",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-09",
+    "summary": [
+      "마쓰다와 OpenAI가 AI 에이전트를 활용해 자동차 디자인 혁신을 모색합니다.",
+      "시뮬레이션을 통해 충돌 부품 테스트, 공기역학 개선, 미래 연구 방향을 설정합니다."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "translated_title": "AI, 물과 전기를 얼마나 사용할까?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "date": "2026-12-09",
+    "summary": [
+      "새로운 연구에서 ChatGPT 및 Codex 쿼리 답변에 사용되는 에너지, 물, 배출량 추정.",
+      "연구 결과, 방법론, 한계점 탐구."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "Egor Missed His Wife, So He Built Her a Viking Game With Unity Spark",
     "translated_title": "아내가 그리웠던 Egor, Unity Spark로 그녀를 위한 바이킹 게임을 만들다",
     "link": "https://unity.com/blog/egor-viking-game-unity-spark",
@@ -121,6 +359,51 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "translated_title": "중요 취약점에 대한 조정된 대응 확장 방안",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "date": "2026-12-08",
+    "summary": [
+      "OpenAI는 Codex를 활용하여 취약점 대응을 조정합니다.",
+      "소프트웨어 제품 전반에 걸친 위험을 평가하고, 패치 전 방어 체계를 테스트합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "translated_title": "Perplexity, Codex와 Daybreak를 활용해 AI 검색을 구축하고 보안 강화",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08",
+    "summary": [
+      "Perplexity는 GPT-6 Astra와 GPT-6 Sol을 통해 복잡한 사용자 작업을 지원합니다.",
+      "엔지니어들은 Codex와 Daybreak를 사용하여 소프트웨어를 개발합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "date": "2026-12-08",
+    "summary": [
+      "나노 바나나 3 출시",
+      "이미지에 대한 정밀한 창의적 제어 기능 향상"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
     "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
     "translated_title": "블리자드 출신 롭 파르도의 스튜디오, 게임 출시 11일 만에 폐업 발표",
     "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
@@ -183,36 +466,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "translated_title": "중요 취약점에 대한 조정된 대응 확장 방안",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "date": "2026-12-08",
-    "summary": [
-      "OpenAI는 Codex를 활용하여 취약점 대응을 조정합니다.",
-      "소프트웨어 제품 전반에 걸친 위험을 평가하고, 패치 전 방어 체계를 테스트합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "translated_title": "Perplexity, Codex와 Daybreak를 활용해 AI 검색을 구축하고 보안 강화",
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "date": "2026-12-08",
-    "summary": [
-      "Perplexity는 GPT-6 Astra와 GPT-6 Sol을 통해 복잡한 사용자 작업을 지원합니다.",
-      "엔지니어들은 Codex와 Daybreak를 사용하여 소프트웨어를 개발합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "Millennium expands access to OpenAI models and expertise",
     "translated_title": "밀레니엄, OpenAI 모델 및 전문 지식 접근성 확대",
     "link": "https://openai.com/index/millennium-expands-openai-access",
@@ -226,21 +479,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "date": "2026-12-08",
-    "summary": [
-      "나노 바나나 3 출시",
-      "이미지에 대한 정밀한 창의적 제어 기능 향상"
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Game audio for beginners: sound effects and music",
@@ -4409,239 +4647,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Zelda producer: Ocarina of Time remake helps junior staff learn classic insights",
-    "translated_title": "젤다 프로듀서: '시간의 오카리나' 리메이크, 신입 개발진에게 고전 게임 통찰력 교육",
-    "link": "https://www.gamedeveloper.com/production/zelda-producer-ocarina-of-time-remake-helps-junior-staff-learn-classic-insights",
-    "date": "2026-11-02",
-    "summary": [
-      "'시간의 오카리나' 리메이크는 신입 개발진이 고전 게임의 인사이트를 배울 기회를 제공합니다.",
-      "프로듀서 에이지 아오누마는 신입 개발진이 현대 게임을 다르게 생각하도록 돕기 위해 리메이크를 결정했습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Introducing the Grid Protectors Program",
-    "translated_title": "그리드 보호 프로그램 소개",
-    "link": "https://openai.com/index/grid-protectors-program",
-    "date": "2026-11-02",
-    "summary": [
-      "OpenAI의 그리드 보호 프로그램이 유틸리티와 협력합니다.",
-      "미래 컴퓨팅 캠퍼스의 그리드 안정성을 지원합니다.",
-      "소비자 전기 요금을 보호합니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Rewarding defenders with bigger bug bounties",
-    "translated_title": "보안 취약점 발견자에게 더 큰 포상금 지급",
-    "link": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "date": "2026-11-02",
-    "summary": [
-      "OpenAI, 보안 버그 바운티 포상금 인상",
-      "보고서 품질, 참여도, 우선순위 캠페인 보너스 신설",
-      "독립적인 보안 연구자들에게 혜택 확대"
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "translated_title": "OpenAI, 다음 보안 스프린트를 통해 방어력 강화 준비",
-    "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "date": "2026-11-02",
-    "summary": [
-      "OpenAI는 내부 보안 스프린트를 진행합니다.",
-      "Cathedral Systems와 협력하여 AI를 활용합니다.",
-      "보안 방어 체계를 테스트하고 강화할 예정입니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "LifeVal",
-    "translated_title": "AI의 일상생활 지원 능력 평가: LifeVal",
-    "link": "https://openai.com/index/lifeval",
-    "date": "2026-11-02",
-    "summary": [
-      "LifeVal는 AI가 육아, 재정 관리, 공공 서류 처리 등 일상적인 작업을 얼마나 잘 돕는지 측정하는 벤치마크입니다.",
-      "AI의 실질적인 문제 해결 능력을 평가하는 데 중점을 둡니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Speeding up planning decisions with AI",
-    "translated_title": "AI로 건축 인허가 결정 시간 단축",
-    "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-    "date": "2026-10-30",
-    "summary": [
-      "구글 딥마인드와 영국 정부가 협력합니다.",
-      "건축 인허가 심사 시간을 줄이기 위해 AI를 활용합니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "2026 Industry releases and what’s coming in Q4",
-    "translated_title": "2026년 산업별 출시와 4분기 예정 소식",
-    "link": "https://unity.com/blog/unity-industry-product-releases-2026",
-    "date": "2026-10-30",
-    "summary": [
-      "Unity Industry 2026 주요 제품 출시 정보 (Unity Studio, Pipeline Automation, Simulation Pro, AI Workflows, SOC 2 Type 2, HMI)",
-      "4분기 로드맵 및 계획 공개"
-    ],
-    "tags": [
-      "News",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "nemotron-halloween",
-    "translated_title": "네모트론 할로윈",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-    "date": "2026-10-30",
-    "summary": [
-      "AI 모델 \"네모트론\"을 이용한 할로윈 관련 콘텐츠 제작",
-      "기존 모델의 한계 극복을 위한 새로운 접근 방식"
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Anthropic orders AI tool Claude to stop remaking video games",
-    "translated_title": "Anthropic, AI 도구 Claude에 게임 재창작 금지 지시",
-    "link": "https://www.gamedeveloper.com/programming/anthropic-appears-to-have-ordered-ai-tool-claude-to-stop-remaking-video-games",
-    "date": "2026-10-30",
-    "summary": [
-      "Anthropic이 AI 도구 Claude Code에 대해 특정 게임 재창작을 중단하도록 지시했습니다.",
-      "이는 Opus 5.5 업데이트를 통해 '다른 사람의 특정 게임을 재현'하지 않도록 '유도'하기 위함입니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev",
-      "AI"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Roblox growth slumps, but the company is betting big on AI to compensate",
-    "translated_title": "로블록스 성장 둔화, AI로 만회 노린다",
-    "link": "https://www.gamedeveloper.com/business/roblox-growth-slumps-but-the-company-is-betting-big-on-ai-to-compensate",
-    "date": "2026-10-30",
-    "summary": [
-      "로블록스의 분기별 활성 사용자 수 목표 미달",
-      "AI를 통해 실적 부진을 만회할 계획"
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "John Romero's canceled game finds a new publisher amidst an overall scope change",
-    "translated_title": "존 로메로의 취소된 게임, 전반적인 범위 변경 속 새 퍼블리셔 확보",
-    "link": "https://www.gamedeveloper.com/business/john-romero-canceled-game-finds-a-new-publisher-amidst-an-overall-scope-change",
-    "date": "2026-10-30",
-    "summary": [
-      "존 로메로의 게임이 Xbox에 의해 취소되었으나 새로운 퍼블리셔를 찾았습니다.",
-      "취소 위기에서 스튜디오와 팀 일부를 지켜냈습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Report: EA shut down BioWare in favor of Star Wars: Battlefront sequel after previously decrying licensed games",
-    "translated_title": "EA, 라이선스 게임 비판했으면서도 스타워즈: 배틀프론트 후속작 위해 바이오웨어 폐쇄 보도",
-    "link": "https://www.gamedeveloper.com/business/report-ea-shut-down-bioware-in-favor-of-star-wars-battlefront-sequel-after-previously-decrying-licensed-games",
-    "date": "2026-10-30",
-    "summary": [
-      "EA가 '스타워즈: 배틀프론트' 후속작에 집중하기 위해 RPG 명가 바이오웨어를 폐쇄했다는 보도가 나왔습니다.",
-      "이 결정으로 '매스 이펙트' 시리즈 등 기존 개발 자원이 '스타워즈: 배틀프론트'로 이동하게 되었습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "GDC Side Quest - An anti-cheat primer with Lucia Suarez",
-    "translated_title": "GDC 사이드 퀘스트 - Lucia Suarez와 함께하는 안티 치트 입문",
-    "link": "https://www.gamedeveloper.com/programming/gdc-side-quest-an-anti-cheat-primer-with-lucia-suarez",
-    "date": "2026-10-30",
-    "summary": [
-      "치터의 심리를 이해하는 방법",
-      "안티 치트 기술 소개"
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Making it easier for websites to express AI training preferences",
-    "translated_title": "AI 학습 선호도 표현을 웹사이트에서 더 쉽게",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "date": "2026-10-30",
-    "summary": [
-      "robots.txt를 통해 AI 학습 선호도 명시",
-      "OpenAI, 해당 신호 존중하여 참여 제공업체에 전달"
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Community safety report and new protections for teens",
-    "translated_title": "커뮤니티 안전 보고 및 10대 보호 강화",
-    "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "date": "2026-10-30",
-    "summary": [
-      "ChatGPT의 폭력 예방 기능 강화",
-      "조기 개입 및 공공 안전 보고 노력 확대"
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   }
 ];
