@@ -30,6 +30,51 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "How Vespertales uses custom flood fill lighting in Unity",
+    "translated_title": "Vespertales에서 커스텀 플러드 필 조명을 사용하는 방법",
+    "link": "https://unity.com/blog/vespertales-flood-fill-light",
+    "date": "2026-12-11",
+    "summary": [
+      "Nebli Games Studios가 Vespertales를 위해 커스텀 플러드 필 조명 시스템을 개발했습니다.",
+      "이 시스템은 절차적으로 생성된 월드에 동적인 조명과 부드러운 그림자를 구현합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "translated_title": "군집, 솔로, 메시지 보드, 아티팩토리: 군집이 소통할 때 효과적인 시점은 언제인가?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "date": "2026-12-11",
+    "summary": [
+      "다양한 상황에서 '군집'의 소통이 도움이 되는 시점을 분석합니다.",
+      "솔로, 메시지 보드, 아티팩토리 등의 예시를 통해 군집 소통의 효용성을 설명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "translated_title": "Amazon S3에서 Hugging Face 버킷으로 페타바이트 규모 스트리밍 복사",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "date": "2026-12-11",
+    "summary": [
+      "Amazon S3에서 Hugging Face 버킷으로 대규모 데이터(페타바이트)를 효율적으로 복사하는 방법 설명",
+      "스트리밍 방식을 활용하여 데이터 전송 속도 및 효율성 최적화"
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
     "translated_title": "NVIDIA AI, 게임 물리 엔진을 엄청나게 빠르게 만들다",
     "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
@@ -45,6 +90,35 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "The ESA calls for a US video game tax credit",
+    "translated_title": "ESA, 미국 비디오 게임 세금 공제 혜택 촉구",
+    "link": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+    "date": "2026-12-10",
+    "summary": [
+      "ESA는 의회에 게임 산업 세금 공제 혜택을 고려해달라는 공개 서한을 발표했습니다.",
+      "이는 할리우드를 위한 제안과 함께 논의될 예정입니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+    "translated_title": "텐센트, 유비소프트에 약 5억 달러 투자",
+    "link": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+    "date": "2026-12-10",
+    "summary": [
+      "텐센트가 유비소프트에 약 5억 달러를 투자했습니다.",
+      "이 투자는 유비소프트의 구조조정 과정에 큰 도움이 될 것입니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Unity's New Editor: I Was Wrong",
@@ -64,6 +138,36 @@ const allArticlesData = [
     "source": "Jason Weimann (GameDev)"
   },
   {
+    "title": "The Open Data Behind Nemotron Models",
+    "translated_title": "Nemotron 모델의 오픈 데이터",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "date": "2026-12-10",
+    "summary": [
+      "Nemotron 모델에 사용된 데이터를 공개합니다.",
+      "이는 모델의 투명성과 재현성을 높이기 위함입니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "translated_title": "Google Cloud TPU로 차세대 올모 훈련하기",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "date": "2026-12-10",
+    "summary": [
+      "Google Cloud TPU를 활용하여 차세대 올모(Olmo) 모델을 훈련하는 방법을 소개합니다.",
+      "이 훈련 과정은 AI 연구 및 개발 분야에 초점을 맞춥니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "translated_title": "QVAC TranscribePsy2: 전화부터 GPU까지, 더 정확해진 다국어 음성 인식",
     "link": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -77,6 +181,96 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "translated_title": "샌프란시스코 주택 시장 투자",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "date": "2026-12-10",
+    "summary": [
+      "OpenAI, 주택 가속화 기금에 최대 1억 달러 대출 지원",
+      "교착 상태에 빠진 샌프란시스코 주택 건설 프로젝트 지원 목표"
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "translated_title": "인권 옹호자를 위한 AI 자원 지원",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "date": "2026-12-10",
+    "summary": [
+      "인권의 날을 맞아 OpenAI가 인권 옹호자에게 AI 관련 자원을 제공합니다.",
+      "계정 보안, 데이터 관리, 우려 사항 신고 방법에 대한 정보를 제공합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "translated_title": "호주 사용자를 위한 추가 개인정보 보호 정보",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "date": "2026-12-10",
+    "summary": [
+      "OpenAI의 컴퓨터 프로그램이 호주 사용자의 개인정보를 어떻게 사용하는지 알아봅니다.",
+      "계정 관리 및 서비스 개인 맞춤 설정에 대한 정보입니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "translated_title": "AI를 이용한 분자 구조 재구성",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10",
+    "summary": [
+      "OpenAI와 Ligo Biosciences가 100가지 저온전자현미경(cryo-EM) 작업을 테스트하기 위해 CryoAnalysisBench를 개발했습니다.",
+      "GPT-6.2 Astra가 일부 간단한 분자 구조에서 전문가와 유사한 결과를 보였습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "translated_title": "실세계 오디오를 위한 정확하고 견고한 음성 인식",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-10",
+    "summary": [
+      "실세계 오디오 환경에서도 정확한 음성 인식이 가능합니다.",
+      "견고한 시스템을 통해 다양한 조건에서 안정적인 성능을 제공합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "translated_title": "알파폴드 키노메: 세포 내부 신호 전달망 지도 완성",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "date": "2026-12-10",
+    "summary": [
+      "알파폴드 키노메는 3D 단백질 구조를 활용합니다.",
+      "이를 통해 6개 종에 걸쳐 세포 신호 전달 방식을 분석합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -172,6 +366,22 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "translated_title": "OpenAI와 Moonshot, 폭력 관련 피해 예방을 위한 조기 개입 도입 협력",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09",
+    "summary": [
+      "OpenAI와 Moonshot이 협력하여 ChatGPT 안전 기능을 강화합니다.",
+      "챗봇 내 경고 및 임시 계정 중단 조치를 도입합니다.",
+      "폭력 관련 피해를 예방하는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "translated_title": "Lenovo ThinkStation PGX (NVIDIA GB10)로 24시간 안에 구축할 수 있는 것: 소형 언어 모델 활용",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -218,22 +428,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "translated_title": "OpenAI와 Moonshot, 폭력 관련 피해 예방을 위한 조기 개입 도입 협력",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-09",
-    "summary": [
-      "OpenAI와 Moonshot이 협력하여 ChatGPT 안전 기능을 강화합니다.",
-      "챗봇 내 경고 및 임시 계정 중단 조치를 도입합니다.",
-      "폭력 관련 피해를 예방하는 데 중점을 둡니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   },
   {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -283,22 +477,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "2D vs 3D? What each choice means when you build video games with AI",
-    "translated_title": "AI로 게임 개발할 때 2D와 3D, 각각의 의미는?",
-    "link": "https://unity.com/blog/2d-vs-3d-games",
-    "date": "2026-12-08",
-    "summary": [
-      "AI 게임 개발 시 2D와 3D 선택이 설명 방식에 미치는 영향",
-      "2D와 3D 선택이 검증 과정과 완성 가능성에 미치는 영향"
-    ],
-    "tags": [
-      "GameDev",
-      "AI",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
     "translated_title": "이 무료 AI, AI 구독 서비스들을 우습게 만들다",
     "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
@@ -326,6 +504,37 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "date": "2026-12-08",
+    "summary": [
+      "나노 바나나 3 출시",
+      "이미지에 대한 정밀한 창의적 제어 기능 향상"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "2D vs 3D? What each choice means when you build video games with AI",
+    "translated_title": "AI로 게임 개발할 때 2D와 3D, 각각의 의미는?",
+    "link": "https://unity.com/blog/2d-vs-3d-games",
+    "date": "2026-12-08",
+    "summary": [
+      "AI 게임 개발 시 2D와 3D 선택이 설명 방식에 미치는 영향",
+      "2D와 3D 선택이 검증 과정과 완성 가능성에 미치는 영향"
+    ],
+    "tags": [
+      "GameDev",
+      "AI",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
@@ -387,21 +596,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "date": "2026-12-08",
-    "summary": [
-      "나노 바나나 3 출시",
-      "이미지에 대한 정밀한 창의적 제어 기능 향상"
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
@@ -4450,202 +4644,5 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Former Xbox COO Helen Chiang pushes back on characterizations of her departure",
-    "translated_title": "전 엑스박스 COO 헬렌 장, 퇴사 관련 추측에 반박",
-    "link": "https://www.gamedeveloper.com/business/former-xbox-coo-helen-chiang-takes-umbrage-with-the-characterizations-of-her-departure",
-    "date": "2026-11-03",
-    "summary": [
-      "엑스박스의 전 COO 헬렌 장이 갑작스러운 퇴사에 대한 소문에 대해 반박했습니다.",
-      "그녀는 마이크로소프트 베테랑인 자신의 퇴사 이유에 대한 많은 추측을 부인했습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "CWE-bench v2: More coverage, quality, and transparency",
-    "translated_title": "CWE-bench v2: 더 넓은 커버리지, 높은 품질, 그리고 투명성",
-    "link": "https://huggingface.co/blog/cwe-bench",
-    "date": "2026-11-03",
-    "summary": [
-      "CWE-bench v2는 더 많은 취약점을 다룹니다.",
-      "개선된 품질과 투명성을 제공합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Transformers Model Integration Contracts",
-    "translated_title": "트랜스포머 모델 통합 계약",
-    "link": "https://huggingface.co/blog/transformers-mic",
-    "date": "2026-11-03",
-    "summary": [
-      "트랜스포머 모델 통합에 대한 계약",
-      "모델 통합 관련 계약 조건"
-    ],
-    "tags": [
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "What Rami Ismail learned with his return to game development",
-    "translated_title": "라미 이스마일, 게임 개발 복귀 후 얻은 교훈",
-    "link": "https://www.gamedeveloper.com/design/what-rami-ismail-learned-with-his-return-to-game-development",
-    "date": "2026-11-03",
-    "summary": [
-      "인디 개발 옹호자인 라미 이스마일이 6년 만에 게임 개발 현장에 복귀했습니다.",
-      "그가 복귀 후 얻은 주요 교훈들을 다룹니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "South of Midnight director was 'always worried' about 'Rome burning' at Xbox",
-    "translated_title": "사우스 오브 미드나잇 디렉터, '로마가 불타는' 엑스박스 상황에 '늘 걱정'",
-    "link": "https://www.gamedeveloper.com/business/south-of-midnight-director-was-always-worried-about-rome-burning-at-xbox",
-    "date": "2026-11-03",
-    "summary": [
-      "사우스 오브 미드나잇 전 디렉터는 자신이 연출한 게임에 대한 투자를 하지 않았을 것이라고 밝혔습니다.",
-      "그는 '로마가 불타는' 상황이 올 것이라는 우려를 계속 가지고 있었습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Accelerating engineering for the physical world",
-    "translated_title": "물리적 세계를 위한 엔지니어링 가속화",
-    "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-    "date": "2026-11-03",
-    "summary": [
-      "ChatGPT와 Codex를 활용하여 엔지니어링 워크플로우를 가속화합니다.",
-      "CAD, PCB 설계, 시뮬레이션 등 물리적 세계 전반의 생산성을 향상시킵니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Cisco defends at machine speed with OpenAI",
-    "translated_title": "Cisco, OpenAI와 협력하여 머신 스피드로 보안 방어 강화",
-    "link": "https://openai.com/index/cisco-cyber",
-    "date": "2026-11-03",
-    "summary": [
-      "Cisco는 네트워크 인텔리전스와 OpenAI 모델을 결합하여 엔터프라이즈 보안을 강화합니다.",
-      "보다 적응적인 방어 시스템을 구축하는 방법을 설명합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "translated_title": "하이메스타덴, AI로 주거용 부동산 관리를 혁신하다",
-    "link": "https://openai.com/index/heimstaden",
-    "date": "2026-11-03",
-    "summary": [
-      "하이메스타덴은 OpenAI의 ChatGPT Enterprise 및 Codex를 활용합니다.",
-      "이를 통해 유럽 전역의 부동산 관리 방식을 혁신하고 비용을 절감합니다.",
-      "직원들의 업무 역량 강화에도 기여합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-    "translated_title": "OpenAI, 질 헤이즈베이커를 최고 기업 커뮤니케이션 책임자로 임명",
-    "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "date": "2026-11-03",
-    "summary": [
-      "질 헤이즈베이커가 OpenAI의 최고 기업 커뮤니케이션 책임자로 합류합니다.",
-      "그녀는 회사의 글로벌 커뮤니케이션 및 기업 포지셔닝을 총괄할 예정입니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Games made with Unity: October 2026 in review",
-    "translated_title": "유니티로 만든 게임: 2026년 10월 리뷰",
-    "link": "https://unity.com/blog/games-made-with-unity-october-2026-releases",
-    "date": "2026-11-02",
-    "summary": [
-      "유니티 커뮤니티의 최신 게임 제작 현황을 확인하세요.",
-      "2026년 10월에 출시된 주목할 만한 유니티 게임 목록을 탐색할 수 있습니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev",
-      "News"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Toshihiro Nagoshi's post-Sega game studio, Nagoshi Studio, shuts down after NetEase funding cuts",
-    "translated_title": "세가 퇴사 후 토시히로 나고시가 설립한 나고시 스튜디오, 넷이즈 투자 중단으로 폐쇄",
-    "link": "https://www.gamedeveloper.com/business/nagoshi-studio-toshihiro-nagoshi-s-game-development-studio-after-leaving-sega-closes-as-netease-cuts-its-funding",
-    "date": "2026-11-02",
-    "summary": [
-      "나고시 스튜디오가 2021년 설립 이후 폐쇄되었습니다.",
-      "이 스튜디오는 넷이즈의 자금 지원을 받아 게임을 개발 중이었습니다.",
-      "넷이즈의 투자 중단이 폐쇄의 주요 원인으로 보도되었습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Scaling Git at OpenAI",
-    "translated_title": "OpenAI의 Git 확장 방법",
-    "link": "https://openai.com/index/scaling-git-at-openai",
-    "date": "2026-11-02",
-    "summary": [
-      "OpenAI는 Codex 개발 규모에 맞춰 Git 호환 백엔드인 Pando를 구축했습니다.",
-      "Pando는 대규모 개발 환경을 지원하도록 설계되었습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "The number of game pages doubles on Itch.io as AI games flood the store",
-    "translated_title": "Itch.io 게임 페이지 수 두 배 증가, AI 게임 범람",
-    "link": "https://www.gamedeveloper.com/pc/number-of-game-pages-doubles-on-itch-io-as-ai-clones-flood-the-store",
-    "date": "2026-11-02",
-    "summary": [
-      "Itch.io에 AI 게임이 대거 등록되어 게임 페이지 수가 두 배로 늘었습니다.",
-      "하지만 판매량은 이에 비례해 증가하지 않았습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News",
-      "AI"
-    ],
-    "source": "gamedeveloper"
   }
 ];
