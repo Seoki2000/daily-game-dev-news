@@ -30,6 +30,23 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+    "translated_title": "AI 에이전트와 파이프라인으로 3D 데이터 준비 자동화: Unity 전문가 4가지 워크플로우",
+    "link": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+    "date": "2026-12-11",
+    "summary": [
+      "Unity Asset Transformer, Asset Manager, Pipeline Automation을 활용한 3D 데이터 준비 자동화",
+      "AI 에이전트 기반의 4가지 워크플로우 제시",
+      "전문가 없이도 누구나 쉽게 사용 가능"
+    ],
+    "tags": [
+      "Unity",
+      "GameDev",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "How Vespertales uses custom flood fill lighting in Unity",
     "translated_title": "Vespertales에서 커스텀 플러드 필 조명을 사용하는 방법",
     "link": "https://unity.com/blog/vespertales-flood-fill-light",
@@ -43,6 +60,51 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+    "translated_title": "게임 어워드서 다수 개발자 '팔레스타인 자유' 외쳐… 수년간의 관례 깬 행보",
+    "link": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+    "date": "2026-12-11",
+    "summary": [
+      "게임 어워드 행사에서 여러 게임 개발자들이 '팔레스타인 자유'를 외치며 연대에 참여했습니다.",
+      "이는 수년간 지속된 게임 업계의 침묵 관례를 깬 이례적인 행동으로 평가됩니다.",
+      "빅워크 공동 디자이너 제이크 스트래서의 'BDS 운동' 참여 촉구에 Xbox가 대응하기도 했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+    "translated_title": "Grand Theft Auto VI, 2026년 게임 어워드를 휩쓸다",
+    "link": "https://www.gamedeveloper.com/console/untitled",
+    "date": "2026-12-11",
+    "summary": [
+      "GTA VI가 2026년 게임 어워드에서 압도적인 승리를 거두었습니다.",
+      "거의 모든 후보 부문에서 수상하며 업계의 주목을 받았습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
+    "translated_title": "마크 드로라와 함께하는 2026년 연말 회고",
+    "link": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+    "date": "2026-12-11",
+    "summary": [
+      "2026년의 주요 사건들을 되돌아봅니다.",
+      "마크 드로라와 함께하는 연말 회고 시간입니다."
+    ],
+    "tags": [
+      "Research",
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -73,6 +135,54 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "translated_title": "GPT-6.3 Astra 소개",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "summary": [
+      "새로운 플래그십 모델 GPT-6.3 Astra 공개",
+      "가장 어려운 작업을 위한 모델"
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "translated_title": "Mozilla, GPT-6 Cyber로 파이어폭스 버그 146건 발견",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-11",
+    "summary": [
+      "Mozilla는 GPT-6 Cyber를 사용해 3주 만에 파이어폭스 버그 146개를 발견했다고 보고했습니다.",
+      "브라우저 엔지니어들이 발견 내용을 평가하고 수정 사항을 검토합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Easing power grid congestion",
+    "translated_title": "전력망 혼잡 완화",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "date": "2026-12-11",
+    "summary": [
+      "CANOS-PST와 CANOS-Switch는 그리드 운영자가 전력망 혼잡을 밀리초 단위로 완화하도록 돕습니다.",
+      "첨단 기술로 전력망 효율성을 높여줍니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
@@ -228,21 +338,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Reconstructing molecular structures with AI",
-    "translated_title": "AI를 이용한 분자 구조 재구성",
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "date": "2026-12-10",
-    "summary": [
-      "OpenAI와 Ligo Biosciences가 100가지 저온전자현미경(cryo-EM) 작업을 테스트하기 위해 CryoAnalysisBench를 개발했습니다.",
-      "GPT-6.2 Astra가 일부 간단한 분자 구조에서 전문가와 유사한 결과를 보였습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "Accurate, robust transcription for real-world audio",
     "translated_title": "실세계 오디오를 위한 정확하고 견고한 음성 인식",
     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -271,6 +366,21 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "translated_title": "AI를 이용한 분자 구조 재구성",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10",
+    "summary": [
+      "OpenAI와 Ligo Biosciences가 100가지 저온전자현미경(cryo-EM) 작업을 테스트하기 위해 CryoAnalysisBench를 개발했습니다.",
+      "GPT-6.2 Astra가 일부 간단한 분자 구조에서 전문가와 유사한 결과를 보였습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
   },
   {
     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -462,21 +572,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Egor Missed His Wife, So He Built Her a Viking Game With Unity Spark",
-    "translated_title": "아내가 그리웠던 Egor, Unity Spark로 그녀를 위한 바이킹 게임을 만들다",
-    "link": "https://unity.com/blog/egor-viking-game-unity-spark",
-    "date": "2026-12-08",
-    "summary": [
-      "Egor는 장기간 여행 중인 아내가 그리워 Unity Spark를 사용하여 아내를 주인공으로 하는 바이킹 게임을 만들었습니다.",
-      "이 글은 Egor가 게임을 제작한 이유와 방법을 설명합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
     "translated_title": "이 무료 AI, AI 구독 서비스들을 우습게 만들다",
     "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
@@ -492,20 +587,6 @@ const allArticlesData = [
     "source": "Two Minute Papers"
   },
   {
-    "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
-    "translated_title": "비디 블라스, GTA VI 중심 BAFTA 후보에 다수 올라",
-    "link": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
-    "date": "2026-12-08",
-    "summary": [
-      "비디 블라스(Biddy Blas)가 BAFTA 후보에 다수 올랐습니다.",
-      "이 중 Grand Theft Auto VI(GTA VI) 관련 내용이 많습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "Nano Banana 3 brings precise creative control to your images",
     "translated_title": "나노 바나나 3, 이미지에 정밀한 창의적 제어 기능 제공",
     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -519,6 +600,35 @@ const allArticlesData = [
       "News"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "Egor Missed His Wife, So He Built Her a Viking Game With Unity Spark",
+    "translated_title": "아내가 그리웠던 Egor, Unity Spark로 그녀를 위한 바이킹 게임을 만들다",
+    "link": "https://unity.com/blog/egor-viking-game-unity-spark",
+    "date": "2026-12-08",
+    "summary": [
+      "Egor는 장기간 여행 중인 아내가 그리워 Unity Spark를 사용하여 아내를 주인공으로 하는 바이킹 게임을 만들었습니다.",
+      "이 글은 Egor가 게임을 제작한 이유와 방법을 설명합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
+    "translated_title": "비디 블라스, GTA VI 중심 BAFTA 후보에 다수 올라",
+    "link": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
+    "date": "2026-12-08",
+    "summary": [
+      "비디 블라스(Biddy Blas)가 BAFTA 후보에 다수 올랐습니다.",
+      "이 중 Grand Theft Auto VI(GTA VI) 관련 내용이 많습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "2D vs 3D? What each choice means when you build video games with AI",
@@ -4533,116 +4643,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "A thousand fewer paths to root",
-    "translated_title": "루트 접근 경로 948개 차단",
-    "link": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-    "date": "2026-11-04",
-    "summary": [
-      "OpenAI가 리눅스 커널에서 948개의 로컬 권한 상승 취약점을 발견했습니다.",
-      "이 취약점들은 자동화된 파이프라인을 통해 찾아내고 패치를 생성했습니다.",
-      "이를 통해 시스템 보안을 강화하고 루트 접근 경로를 대폭 줄였습니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Introducing Images 2.6",
-    "translated_title": "Images 2.6 출시",
-    "link": "https://openai.com/index/introducing-images-2-6",
-    "date": "2026-11-04",
-    "summary": [
-      "더욱 빨라진 이미지 생성 및 GIF 제작",
-      "정밀해진 편집 기능과 새로운 API 제어 기능 추가",
-      "ChatGPT, Codex, API 전반에 걸쳐 개선 적용"
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-    "translated_title": "DevRev, GPT-6.1 Sol로 자율 셀프 서비스 제공",
-    "link": "https://openai.com/index/devrev-enterprise-self-service",
-    "date": "2026-11-04",
-    "summary": [
-      "DevRev이 GPT-6.1 Sol을 활용하여 'Computer'와 'Operator' 기능을 지원합니다.",
-      "이 기술은 엔터프라이즈 서비스에서 추론, 속도, 비용 간의 균형을 맞춥니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Agentic cheminformatics with Google Antigravity",
-    "translated_title": "Google Antigravity를 활용한 에이전트 기반 화학정보학",
-    "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-    "date": "2026-11-03",
-    "summary": [
-      "Google Antigravity와 화학정보학 스킬로 신약 개발 워크플로우 가속화",
-      "화합물 검색 및 새로운 고리형 거대 분자 제안",
-      "AI를 활용한 약물 발견 연구"
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Half of Control Resonant's players were 'new' to the franchise",
-    "translated_title": "컨트롤 레조넌트, 신규 유저 절반이 시리즈 입문",
-    "link": "https://www.gamedeveloper.com/business/half-of-control-resonant-s-players-were-new-to-the-franchise",
-    "date": "2026-11-03",
-    "summary": [
-      "컨트롤 레조넌트, 3주 만에 100만 장 판매 돌파",
-      "신규 플레이어가 판매량 견인 주도",
-      "레메디의 '뉴웨얼드' 액션 시리즈의 인기 증명"
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "StateBench: Testing how language models track state changes over long documents",
-    "translated_title": "StateBench: 언어 모델이 장문에서 상태 변화를 추적하는 방법 테스트",
-    "link": "https://huggingface.co/blog/allenai/statebench",
-    "date": "2026-11-03",
-    "summary": [
-      "StateBench는 긴 문서에서 언어 모델의 상태 변화 추적 능력을 평가하는 벤치마크입니다.",
-      "모델이 문서의 맥락을 유지하며 시간에 따른 정보 변화를 얼마나 잘 파악하는지 측정합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Palette: teaching a small model to build decks in your design language",
-    "translated_title": "팔레트: 소규모 모델로 디자인 언어에 맞는 덱 구성 학습시키기",
-    "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-    "date": "2026-11-03",
-    "summary": [
-      "소규모 AI 모델을 훈련시켜 사용자의 디자인 언어에 맞는 덱(deck)을 자동으로 구축합니다.",
-      "팔레트는 디자인 시스템을 이해하고 이에 부합하는 요소를 생성하는 데 중점을 둡니다."
-    ],
-    "tags": [
-      "GameDev",
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
   }
 ];
