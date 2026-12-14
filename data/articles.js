@@ -30,6 +30,23 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+    "translated_title": "DeepMind의 AI가 제가 항상 AI에게 바라던 일을 해내고 있습니다",
+    "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+    "date": "2026-12-14",
+    "summary": [
+      "DeepMind가 개발한 AlphaFold Kinome이 세포 내부 배선을 밝히는 데 기여했습니다.",
+      "이 연구는 진화 과정에서 키나아제 신호 전달을 구조 기반으로 예측하는 내용을 담고 있습니다.",
+      "영상에는 AlphaFold Kinome 논문 링크와 DeepMind 연구원 인터뷰 영상 링크가 포함되어 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
     "translated_title": "AI 에이전트와 파이프라인으로 3D 데이터 준비 자동화: Unity 전문가 4가지 워크플로우",
     "link": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
@@ -4621,22 +4638,6 @@ const allArticlesData = [
     "summary": [
       "OpenAI가 피에르 컴퓨터 컴퍼니 인수를 통해 Codex의 코드 작성, 이해, 검토 도구를 확장합니다.",
       "이번 인수는 AI 기반 코드 개발 생태계 강화에 기여할 것으로 예상됩니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-    "translated_title": "Daybreak Red, AWS GovCloud(US-East)에서 사용 가능",
-    "link": "https://openai.com/index/daybreak-red-aws-govcloud",
-    "date": "2026-11-04",
-    "summary": [
-      "Daybreak Red가 AWS GovCloud(US-East)에 출시되었습니다.",
-      "Amazon Bedrock을 통해 승인된 고객에게 GPT-5.6 Cyber을 제공합니다.",
-      "승인된 사이버 보안 업무에 활용될 수 있습니다."
     ],
     "tags": [
       "News",
