@@ -30,6 +30,286 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
+    "translated_title": "2026년 가장 빛나는 별들: 최고의 산업 고객 성공 사례 조명",
+    "link": "https://unity.com/blog/best-of-2026-industry-customer-stories",
+    "date": "2026-12-15",
+    "summary": [
+      "BMW, 메르세데스-벤츠, 록히드 마틴, TIER IV의 2026년 주요 고객 성공 사례 소개",
+      "자동차, 물리적 AI, 국방, 데이터 분야에서의 혁신적인 활용 사례 공유"
+    ],
+    "tags": [
+      "AI",
+      "Unity",
+      "News"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
+    "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+    "date": "2026-12-15",
+    "summary": [
+      "OpenAI의 최신 모델인 GPT 6.3 Astra에 대한 시스템 카드가 공개되었습니다.",
+      "일부 소셜 미디어 반응은 이 모델의 통제 가능성에 대한 우려를 시사하고 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
+    "translated_title": "게임 접근성 옹호자 토마스 웨스틴 별세",
+    "link": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+    "date": "2026-12-15",
+    "summary": [
+      "게임 접근성 옹호자 토마스 웨스틴이 별세했습니다.",
+      "그는 IGDA 게임 접근성 SIG의 공동 설립자였습니다.",
+      "웨스틴은 게임 산업 내 접근성을 적극적으로 지지했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "007 First Light reaches over 5 million copies sold",
+    "translated_title": "007 첫 번째 빛, 500만 장 이상 판매 돌파",
+    "link": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+    "date": "2026-12-15",
+    "summary": [
+      "IO 인터랙티브의 제임스 본드 게임 '007 첫 번째 빛'이 연말을 앞두고 판매량 500만 장을 돌파했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+    "translated_title": "의견: GTA 6의 개발 예산을 추정하기 어려운 이유",
+    "link": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+    "date": "2026-12-15",
+    "summary": [
+      "Rockstar의 재무 보고서가 GTA 6의 실제 개발 비용을 숨기고 있습니다.",
+      "그럼에도 불구하고 우리는 숨겨진 정보를 통해 무엇을 배울 수 있을까요?"
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "translated_title": "NVIDIA Kumo-Labs, LLM에 표 형식 데이터 인컨텍스트 학습 기능 제공하는 예측 모델 출시",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "date": "2026-12-15",
+    "summary": [
+      "NVIDIA Kumo-Labs가 LLM을 위한 표 형식 데이터 인컨텍스트 학습 모델을 발표했습니다.",
+      "이 모델은 표 형태 데이터에 대한 LLM의 이해와 활용 능력을 향상시킵니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "translated_title": "Ash, 시뮬레이션에서 학습한 기술로 8GB Jetson에서 실제 로봇 팔 구동",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "date": "2026-12-15",
+    "summary": [
+      "Ash가 8GB Jetson에서 시뮬레이션으로 학습한 기술을 활용하여 실제 로봇 팔을 제어합니다.",
+      "시뮬레이션 학습을 통해 로봇 팔의 실제 작동을 성공적으로 이끌어냅니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "translated_title": "견고하고 도메인에 적응된 테이블 형식 기초 모델 구축",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "date": "2026-12-15",
+    "summary": [
+      "테이블 형식 데이터를 위한 기초 모델 구축 방법을 탐구합니다.",
+      "모델의 견고성과 특정 도메인에 대한 적응성을 높이는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "translated_title": "Diffusers.js 소개: 브라우저에서 로컬로 이미지, 비디오, 음악 생성",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "date": "2026-12-15",
+    "summary": [
+      "Diffusers.js는 웹 브라우저에서 직접 이미지, 비디오, 음악을 생성할 수 있는 라이브러리입니다.",
+      "로컬 환경에서 AI 기반 콘텐츠 생성을 가능하게 하여 접근성을 높입니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "translated_title": "Phonon, 12MB에서 22MB로 텍스트 음성 변환 모델 3개를 오픈소싱하여 크기 축소",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "date": "2026-12-15",
+    "summary": [
+      "Phonon은 텍스트 음성 변환(TTS) 모델 3개를 오픈소스로 공개했습니다.",
+      "이번 공개된 모델들은 크기가 12MB에서 22MB로 줄어들었습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "The judgement bubble",
+    "translated_title": "판단의 거품",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "summary": [
+      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
+      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "translated_title": "동적 위어드 머신 프로그래밍",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15",
+    "summary": [
+      "OpenAI가 GPT-6 Cyber와 동적 위어드 머신 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가했습니다.",
+      "일부 취약점은 예상보다 더 안정적으로 악용될 수 있음을 발견했습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "translated_title": "AI 활용 가속화, 기업 간 격차 심화",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "date": "2026-12-15",
+    "summary": [
+      "2026년 기업 AI 활용률 2배 이상 증가",
+      "AI 에이전트가 전 산업 분야로 확산",
+      "선도 기업의 AI 활용 사례 및 2027년 에이전트 기반 기업 대비 방안 소개"
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "translated_title": "Meesho, AI로 저위험 풀 리퀘스트(Pull Request) 검토하는 방법",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "2026-12-15",
+    "summary": [
+      "GPT‑6.1 Sol 및 Codex SDK를 사용하여 AI 기반 코드 검토 시스템 구축.",
+      "시스템은 검증된 버그를 확인하고.",
+      "위험도가 높은 변경 사항은 사람이 검토하도록 플래그 지정."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "translated_title": "Lyria 4: 음악 생성을 협업 프로덕션으로 발전시키다",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "date": "2026-12-15",
+    "summary": [
+      "Lyria 4는 AI 기반 음악 생성 기술을 소개합니다.",
+      "이는 음악가를 위한 협업적 프로덕션 도구로 발전했습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "translated_title": "Gemini 4, 과학 연구 가속화에 어떻게 기여하는가",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "date": "2026-12-15",
+    "summary": [
+      "Gemini 4가 과학 연구의 속도를 높이는 데 중요한 역할을 하고 있습니다.",
+      "Gemini 4의 기능이 연구자들이 더 효율적으로 탐구하고 발견할 수 있도록 지원합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
+    "translated_title": "스테파니, 유니티 스파크로 이탈리아계 미국인 가족을 게임으로 만들다",
+    "link": "https://unity.com/blog/stefanie-family-game-unity-spark",
+    "date": "2026-12-14",
+    "summary": [
+      "스테파니가 유니티 스파크를 활용했습니다.",
+      "그녀의 이탈리아계 미국인 가족과 전통적인 일요일 소스를 게임으로 만들었습니다.",
+      "사촌들이 함께 플레이하고 기여할 수 있는 게임을 제작했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Find your video game idea in 10 questions",
+    "translated_title": "10가지 질문으로 나만의 게임 아이디어 찾기",
+    "link": "https://unity.com/blog/game-idea-generator",
+    "date": "2026-12-14",
+    "summary": [
+      "아이디어가 떠오르지 않을 때 유용한 게임 아이디어 생성기입니다.",
+      "10가지 질문을 통해 한 문장으로 게임 아이디어를 구체화합니다.",
+      "Unity Spark를 활용해 아이디어를 구현하는 데 도움을 줍니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
     "translated_title": "DeepMind의 AI가 제가 항상 AI에게 바라던 일을 해내고 있습니다",
     "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
@@ -45,6 +325,52 @@ const allArticlesData = [
       "News"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+    "translated_title": "파워레인저: 배틀 포 더 그리드 개발사 nWay, 서비스 종료",
+    "link": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+    "date": "2026-12-14",
+    "summary": [
+      "nWay가 서비스 종료를 발표했습니다.",
+      "최근 파워레인저 두 타이틀의 서비스 중단을 알린 직후입니다.",
+      "회사가 완전히 문을 닫는다고 밝혔습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+    "translated_title": "닌텐도, 낮은 품질의 짝퉁 게임 eShop 가이드라인 업데이트로 차단 검토",
+    "link": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+    "date": "2026-12-14",
+    "summary": [
+      "닌텐도가 '충분한 검토 및 품질 관리 부족'으로 보이는 저품질 게임에 대한 단속에 나섰습니다.",
+      "eShop 가이드라인을 업데이트하여 이러한 게임들의 출시를 막으려는 것으로 보입니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "translated_title": "OpenAI와 NORAD, 'NORAD 산타 추적'에 더 많은 홀리데이 마법을 더하다",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "date": "2026-12-14",
+    "summary": [
+      "OpenAI와 NORAD가 홀리데이 워크숍에서 세 가지 활동을 선보입니다.",
+      "엘프 변신, 장난감 디자인, 동화 재해석 등의 체험을 할 수 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
   },
   {
     "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
@@ -77,6 +403,22 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Easing power grid congestion",
+    "translated_title": "전력망 혼잡 완화",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "date": "2026-12-11",
+    "summary": [
+      "CANOS-PST와 CANOS-Switch는 그리드 운영자가 전력망 혼잡을 밀리초 단위로 완화하도록 돕습니다.",
+      "첨단 기술로 전력망 효율성을 높여줍니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
@@ -186,22 +528,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Easing power grid congestion",
-    "translated_title": "전력망 혼잡 완화",
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "date": "2026-12-11",
-    "summary": [
-      "CANOS-PST와 CANOS-Switch는 그리드 운영자가 전력망 혼잡을 밀리초 단위로 완화하도록 돕습니다.",
-      "첨단 기술로 전력망 효율성을 높여줍니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
     "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
     "translated_title": "NVIDIA AI, 게임 물리 엔진을 엄청나게 빠르게 만들다",
     "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
@@ -217,6 +543,53 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "Unity's New Editor: I Was Wrong",
+    "translated_title": "유니티의 새 에디터: 제가 틀렸습니다",
+    "link": "https://www.youtube.com/watch?v=hzHUM-H874I",
+    "date": "2026-12-10",
+    "summary": [
+      "유니티 스파크(Unity Spark)를 사용해 23개의 프롬프트와 약간의 수동 편집으로 Sci-Fi FPS 게임을 만들었습니다.",
+      "유니티 스파크는 브라우저에서 실행되는 유니티의 새로운 게임 제작 툴이며, 현재 비공개 베타 중입니다.",
+      "이 영상은 유니티 스파크를 활용한 게임 제작 경험을 공유하며, 프로토타이핑과 아이디어 구현에 대한 내용을 다룹니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "translated_title": "실세계 오디오를 위한 정확하고 견고한 음성 인식",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-10",
+    "summary": [
+      "실세계 오디오 환경에서도 정확한 음성 인식이 가능합니다.",
+      "견고한 시스템을 통해 다양한 조건에서 안정적인 성능을 제공합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "translated_title": "알파폴드 키노메: 세포 내부 신호 전달망 지도 완성",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "date": "2026-12-10",
+    "summary": [
+      "알파폴드 키노메는 3D 단백질 구조를 활용합니다.",
+      "이를 통해 6개 종에 걸쳐 세포 신호 전달 방식을 분석합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "The ESA calls for a US video game tax credit",
@@ -246,23 +619,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Unity's New Editor: I Was Wrong",
-    "translated_title": "유니티의 새 에디터: 제가 틀렸습니다",
-    "link": "https://www.youtube.com/watch?v=hzHUM-H874I",
-    "date": "2026-12-10",
-    "summary": [
-      "유니티 스파크(Unity Spark)를 사용해 23개의 프롬프트와 약간의 수동 편집으로 Sci-Fi FPS 게임을 만들었습니다.",
-      "유니티 스파크는 브라우저에서 실행되는 유니티의 새로운 게임 제작 툴이며, 현재 비공개 베타 중입니다.",
-      "이 영상은 유니티 스파크를 활용한 게임 제작 경험을 공유하며, 프로토타이핑과 아이디어 구현에 대한 내용을 다룹니다."
-    ],
-    "tags": [
-      "AI",
-      "GameDev",
-      "Unity"
-    ],
-    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "The Open Data Behind Nemotron Models",
@@ -353,36 +709,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Accurate, robust transcription for real-world audio",
-    "translated_title": "실세계 오디오를 위한 정확하고 견고한 음성 인식",
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "date": "2026-12-10",
-    "summary": [
-      "실세계 오디오 환경에서도 정확한 음성 인식이 가능합니다.",
-      "견고한 시스템을 통해 다양한 조건에서 안정적인 성능을 제공합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "translated_title": "알파폴드 키노메: 세포 내부 신호 전달망 지도 완성",
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "date": "2026-12-10",
-    "summary": [
-      "알파폴드 키노메는 3D 단백질 구조를 활용합니다.",
-      "이를 통해 6개 종에 걸쳐 세포 신호 전달 방식을 분석합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Reconstructing molecular structures with AI",
@@ -4324,325 +4650,5 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Sony insists its next-generation console plans are still on schedule",
-    "translated_title": "소니, 차세대 콘솔 출시 계획 순조롭다고 밝혀",
-    "link": "https://www.gamedeveloper.com/console/sony-insists-next-generation-consoles-are-still-on-schedule-in-new-financial-report",
-    "date": "2026-11-06",
-    "summary": [
-      "소니가 분기별 재무 보고에서 차세대 콘솔 개발이 예정대로 진행 중이라고 밝혔습니다.",
-      "차세대 콘솔 관련 계획은 현재 일정에 맞춰 순조롭게 진행되고 있습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-    "translated_title": "토이 블록: 로봇 학습 및 평가를 위한 제어된 환경",
-    "link": "https://huggingface.co/blog/allenai/toyblocks",
-    "date": "2026-11-06",
-    "summary": [
-      "로봇 학습 및 평가를 위한 제어된 환경 '토이 블록' 소개",
-      "실제 로봇과 유사한 환경에서의 학습 및 테스트 지원"
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-    "translated_title": "이집트 및 나이지리아 영어, Open ASR 리더보드에 합류",
-    "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-    "date": "2026-11-06",
-    "summary": [
-      "이집트와 나이지리아에서 사용되는 영어 방언이 Open ASR(자동 음성 인식) 리더보드에 새롭게 추가되었습니다.",
-      "이는 다양한 언어 방언에 대한 ASR 기술의 포괄성을 넓히는 중요한 발전입니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "translated_title": "OpenAI 시스템 취약점 발견을 위한 Hacktron과의 협력",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "date": "2026-11-06",
-    "summary": [
-      "OpenAI가 Hacktron과 파트너십을 맺었습니다.",
-      "주요 목표는 시스템 취약점 발견, 제3자 서비스 연결 테스트, 최첨단 AI를 활용한 방어 강화입니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "translated_title": "AI 에이전트의 일상적인 습식 실험 과학 처리 능력 측정",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "date": "2026-11-06",
-    "summary": [
-      "OpenAI가 100개의 태스크로 구성된 BioBasicsBench를 출시했습니다.",
-      "이 벤치마크는 AI 에이전트가 원시 실험 데이터를 해석하고 습식 실험 과학을 처리하는 능력을 측정합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "translated_title": "Gemini Omni 1.2 플래시: 긴 클립으로 빠르고 비용 효율적으로",
-    "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-    "date": "2026-11-05",
-    "summary": [
-      "Gemini Omni 1.2는 긴 클립 처리에 최적화되었습니다.",
-      "더 빠른 처리 속도와 비용 효율성을 제공합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-    "translated_title": "온디바이스 고품질 음성 합성, 벤치마크를 능가하는 Phonon TTS 심층 분석",
-    "link": "https://huggingface.co/blog/phonon-tts",
-    "date": "2026-11-05",
-    "summary": [
-      "Phonon TTS는 벤치마크에서 최고 성능을 기록하는 고품질 온디바이스 음성 합성 기술입니다.",
-      "이 기술은 기기 자체에서 고품질 음성을 구현합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Nintendo confident in memory supply in new financial report",
-    "translated_title": "닌텐도, 신규 금융 보고서 통해 메모리 공급에 자신감 표명",
-    "link": "https://www.gamedeveloper.com/business/nintendo-confident-in-memory-supply-in-new-financial-report",
-    "date": "2026-11-05",
-    "summary": [
-      "닌텐도 사장, 분기별 금융 보고회에서 메모리 공급 부족 문제 없다고 밝힘",
-      "현재 메모리 위기에도 불구하고 충분한 공급량 확보에 자신감을 보임"
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-    "translated_title": "인터랙티브 월드 시뮬레이션을 위한 NVIDIA Cosmos 3 오픈 모델 출시",
-    "link": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-    "date": "2026-11-05",
-    "summary": [
-      "NVIDIA가 인터랙티브 월드 시뮬레이션용 Cosmos 3 오픈 모델을 공개했습니다.",
-      "이 모델은 실시간 시뮬레이션 및 개발을 지원합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "GameDev"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Australian universities are creating AI-native graduates",
-    "translated_title": "호주 대학, AI 시대에 걸맞은 인재 양성 나서",
-    "link": "https://openai.com/index/australian-universities-ai-native-graduates",
-    "date": "2026-11-05",
-    "summary": [
-      "호주 대학들이 ChatGPT 접근성을 확대하고 있습니다.",
-      "AI를 교육 및 학습 과정에 통합하여 준비된 인재를 배출하고 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Cult.fit builds operational muscle with Codex",
-    "translated_title": "Cult.fit, Codex로 운영 효율성을 강화하다",
-    "link": "https://openai.com/index/cultfit-builds-with-codex",
-    "date": "2026-11-05",
-    "summary": [
-      "Cult.fit은 Codex를 활용하여 팀들이 도구를 구축하고 더 빠르게 일하도록 지원합니다.",
-      "Codex를 통해 업무 방식을 혁신하고 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-    "translated_title": "GPT‑6 Cyber: 정렬된 사이버 보안 에이전트의 최전선 개척",
-    "link": "https://openai.com/index/introducing-gpt-6-cyber",
-    "date": "2026-11-05",
-    "summary": [
-      "GPT‑6 Cyber는 OpenAI의 새로운 사이버 보안 모델입니다.",
-      "취약점을 찾고 수정하는 데 특화되어 있으며, 권한 범위를 벗어나지 않도록 훈련되었습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Merge builds product and business tools with OpenAI technology",
-    "translated_title": "Merge, OpenAI 기술로 제품 및 비즈니스 도구 통합",
-    "link": "https://openai.com/index/merge-builds-with-openai",
-    "date": "2026-11-05",
-    "summary": [
-      "Merge는 GPT-6 Astra, ChatGPT, Codex를 활용하여 코드 검토 및 마케팅 지원에 AI를 사용합니다.",
-      "AI는 경영진 식사 계획 및 영업 업데이트 준비 등에도 활용됩니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "translated_title": "책임감 있는 AI 인프라를 위한 새로운 기준 제시",
-    "link": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "date": "2026-11-05",
-    "summary": [
-      "OpenAI, 지역 자원 보호 및 일자리 창출을 위한 National Community Compact와 Compute Campus Policy Blueprint 발표",
-      "책임감 있는 AI 인프라 개발 방향 제시"
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Ares Interactive runs live ops without waiting on client updates",
-    "translated_title": "Ares Interactive, 클라이언트 업데이트 없이 라이브 운영을 실행하는 방법",
-    "link": "https://unity.com/blog/ares-interactive-live-service-games",
-    "date": "2026-11-04",
-    "summary": [
-      "클라이언트 릴리스 없이 라이브 운영 변경 사항을 배포합니다.",
-      "원격 구성, 버전화된 번들 및 CI를 활용합니다.",
-      "'Baseball Hits 26'과 'The Walking Dead: Aftermath'의 사례를 소개합니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "The Immersive Edge: October 2026 industry content wrap-up",
-    "translated_title": "몰입형 엣지: 2026년 10월 산업 콘텐츠 총정리",
-    "link": "https://unity.com/blog/october-2026-industry-content-wrap-up",
-    "date": "2026-11-04",
-    "summary": [
-      "2026년 10월 '몰입형 엣지'에서 제공하는 Unity 산업 리소스 23개 소개",
-      "F1 아카데미 시뮬레이터부터 산업 서밋 5개 세션까지 포함"
-    ],
-    "tags": [
-      "Unity",
-      "News"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Tripwire Interactive expands publishing business to focus on smaller developers and games",
-    "translated_title": "트립와이어 인터랙티브, 중소 개발사 및 게임 퍼블리싱 사업 확장",
-    "link": "https://www.gamedeveloper.com/business/tripwire-interactive-expands-publishing-business-to-focus-on-smaller-developers-and-games",
-    "date": "2026-11-04",
-    "summary": [
-      "트립와이어 인터랙티브 퍼블리싱 부문이 사업 영역 확대에 나섭니다.",
-      "주요 초점은 규모가 작은 게임과 이에 맞는 지원입니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-    "translated_title": "Dharma Field Extractor: 어떤 문서든 입력하면 JSON 형식의 구조화된 필드로 출력",
-    "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-    "date": "2026-11-04",
-    "summary": [
-      "Dharma Field Extractor는 다양한 형식의 문서를 입력받습니다.",
-      "입력된 문서를 분석하여 구조화된 필드를 추출합니다.",
-      "추출된 결과는 JSON 형식으로 제공됩니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Ubisoft among the bidders for Arkane as Xbox looks to sell the studio",
-    "translated_title": "Xbox, 아케인 스튜디오 매각 검토 중... 유비소프트 등 인수 경쟁 참여",
-    "link": "https://www.gamedeveloper.com/business/ubisoft-among-the-bidders-for-arkane-as-xbox-looks-to-sell-the-studio",
-    "date": "2026-11-04",
-    "summary": [
-      "Xbox가 아케인 스튜디오 매각을 고려하고 있습니다.",
-      "유비소프트가 인수 후보 중 하나로 거론되고 있습니다.",
-      "아케인 스튜디오는 폐쇄를 피하기 위해 인수 옵션을 모색 중입니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Valve warns of slower Steam approvals, possibly due to AI game surge",
-    "translated_title": "밸브, AI 게임 급증으로 스팀 게임 심사 지연 가능성 경고",
-    "link": "https://www.gamedeveloper.com/business/valve-warns-of-slower-steam-approval-process-due-to-flood-of-new-games",
-    "date": "2026-11-04",
-    "summary": [
-      "스팀 신규 게임 등록 심사 기간이 길어지고 있습니다.",
-      "밸브는 특정 개발 트렌드 때문이라고 직접 언급하지 않았습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev",
-      "AI"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-    "translated_title": "OpenAI, 피에르 컴퓨터 컴퍼니 인수 발표",
-    "link": "https://openai.com/index/openai-to-acquire-pierre",
-    "date": "2026-11-04",
-    "summary": [
-      "OpenAI가 피에르 컴퓨터 컴퍼니 인수를 통해 Codex의 코드 작성, 이해, 검토 도구를 확장합니다.",
-      "이번 인수는 AI 기반 코드 개발 생태계 강화에 기여할 것으로 예상됩니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   }
 ];
