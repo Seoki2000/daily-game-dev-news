@@ -30,6 +30,71 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
+    "translated_title": "새로운 XR 전자책 출시: Unity로 XR 구축하기: Android XR XREAL AURA",
+    "link": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura",
+    "date": "2026-12-16",
+    "summary": [
+      "Unity를 사용하여 Android XR 안경을 위한 XR 구축 방법을 다루는 무료 전자책입니다.",
+      "눈 및 손 추적, 포비티드 렌더링, AI 기반 워크플로우를 배울 수 있습니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "Unity",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "translated_title": "DeepSeek의 새로운 AI: 정말 미쳤습니다",
+    "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+    "date": "2026-12-16",
+    "summary": [
+      "DeepSeek V4.1 Flash 1214 AI 모델이 공개되었습니다.",
+      "이 AI 모델의 성능이나 특징에 대한 자세한 내용이 '미쳤다'고 표현될 정도로 놀랍다는 것을 암시합니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "translated_title": "Deutsche Telekom, 대화를 연결로 바꾸는 방법",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16",
+    "summary": [
+      "Deutsche Telekom이 OpenAI 모델과 Codex를 활용합니다.",
+      "실시간 AI 통역 기능을 전화 통화에 통합합니다.",
+      "언어 장벽을 허물고 혁신을 가속화합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
+    "translated_title": "Unity Spark 내부 게임 잼: 5명의 우승자와 5개의 매우 다른 게임들",
+    "link": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+    "date": "2026-12-15",
+    "summary": [
+      "Unity Spark AI 게임 제작 도구를 활용한 내부 게임 잼이 열렸습니다.",
+      "Unity 직원 5명이 우승했으며, 각기 다른 5개의 게임을 선보였습니다.",
+      "우승작들과 게임 아이디어의 동기에 대해 소개합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
     "translated_title": "2026년 가장 빛나는 별들: 최고의 산업 고객 성공 사례 조명",
     "link": "https://unity.com/blog/best-of-2026-industry-customer-stories",
@@ -60,6 +125,21 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+    "translated_title": "소수자나 여성이라면 쇠사슬톱을 들이댈 것… '사로스' 주연 배우, 게임계 괴롭힘에 활동 중단 고려",
+    "link": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+    "date": "2026-12-15",
+    "summary": [
+      "배우 라훌 콜리가 '하우스마크' 신작 캐스팅 후 받은 커뮤니티 반응에 대해 언급했습니다.",
+      "그는 이러한 반응 때문에 향후 비디오 게임 배우 활동을 재고하게 되었다고 밝혔습니다.",
+      "특히 소수자나 여성 배우에 대한 가혹한 괴롭힘을 지적했습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
@@ -184,21 +264,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "The judgement bubble",
-    "translated_title": "판단의 거품",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "date": "2026-12-15",
-    "summary": [
-      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
-      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "Dynamic Weird Machine Programming",
     "translated_title": "동적 위어드 머신 프로그래밍",
     "link": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -210,6 +275,21 @@ const allArticlesData = [
     "tags": [
       "AI",
       "News",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "The judgement bubble",
+    "translated_title": "판단의 거품",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "summary": [
+      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
+      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
+    ],
+    "tags": [
+      "AI",
       "Research"
     ],
     "source": "OpenAI News"
@@ -273,6 +353,21 @@ const allArticlesData = [
     "tags": [
       "AI",
       "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "translated_title": "Gemini Decision 2: 최첨단 의사결정 모델",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-15",
+    "summary": [
+      "Gemini Decision 2는 새로운 의사결정 모델을 제시합니다.",
+      "이 모델은 최첨단 기술을 활용하여 의사결정 분야의 새로운 지평을 엽니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
     ],
     "source": "Google DeepMind News"
   },
@@ -373,6 +468,22 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
+    "title": "Easing power grid congestion",
+    "translated_title": "전력망 혼잡 완화",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "date": "2026-12-11",
+    "summary": [
+      "CANOS-PST와 CANOS-Switch는 그리드 운영자가 전력망 혼잡을 밀리초 단위로 완화하도록 돕습니다.",
+      "첨단 기술로 전력망 효율성을 높여줍니다."
+    ],
+    "tags": [
+      "Research",
+      "AI",
+      "News"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
     "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
     "translated_title": "AI 에이전트와 파이프라인으로 3D 데이터 준비 자동화: Unity 전문가 4가지 워크플로우",
     "link": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
@@ -403,22 +514,6 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Easing power grid congestion",
-    "translated_title": "전력망 혼잡 완화",
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "date": "2026-12-11",
-    "summary": [
-      "CANOS-PST와 CANOS-Switch는 그리드 운영자가 전력망 혼잡을 밀리초 단위로 완화하도록 돕습니다.",
-      "첨단 기술로 전력망 효율성을 높여줍니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
@@ -4555,100 +4650,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "OpenAI's Astra Just Opened The Black Box Of AI",
-    "translated_title": "OpenAI의 Astra, AI의 블랙박스를 열다",
-    "link": "https://www.youtube.com/watch?v=GJ6PMUm5oTA",
-    "date": "2026-11-07",
-    "summary": [
-      "OpenAI가 AI의 내부 작동 방식을 보여주는 Astra를 공개했습니다.",
-      "Weight Space Programming에 대한 연구 결과도 함께 소개되었습니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "Our new XR e-book is here: Build XR with Unity: Meta XR",
-    "translated_title": "새로운 XR 전자책 출시: Unity와 함께 XR 빌드하기: Meta XR",
-    "link": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-meta-xr",
-    "date": "2026-11-06",
-    "summary": [
-      "Unity와 Meta XR을 활용한 XR 구축 방법을 다루는 무료 전자책입니다.",
-      "눈/손 추적, 5K 디스플레이 최적화, AI 기반 워크플로우를 배울 수 있습니다.",
-      "Meta VR Glasses 개발에 유용합니다."
-    ],
-    "tags": [
-      "Tutorial",
-      "Unity",
-      "AI"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "How SEED renders a world players never stop building",
-    "translated_title": "SEED, 플레이어가 멈추지 않고 구축하는 월드의 렌더링 방식",
-    "link": "https://unity.com/blog/seed-unity-rendering-performance",
-    "date": "2026-11-06",
-    "summary": [
-      "Klang Games는 SEED에서 실제 플레이어가 구축한 사회를 분석했습니다.",
-      "PC와 모바일 환경에서 CPU 및 메모리 병목 현상을 파악하고 해결했습니다.",
-      "Unity 렌더링 성능 최적화에 초점을 맞췄습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "The Future of AI Is Absolutely Incredible (Spencer Huang)",
-    "translated_title": "AI의 미래는 정말 놀랍습니다 (Spencer Huang)",
-    "link": "https://www.youtube.com/watch?v=XgC1QTs6A2U",
-    "date": "2026-11-06",
-    "summary": [
-      "AI 발전의 미래와 로봇 공학의 어려움에 대해 논의합니다.",
-      "AI 학습을 위한 완벽한 데이터, 지능 밀도, AI 월드 구축 등을 다룹니다.",
-      "AI의 현실 괴리, 실패로부터의 학습, 그리고 AI의 최종 능력에 대한 질문을 탐구합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "SAG-AFTRA introduces new process for hiring union actors in game pitches",
-    "translated_title": "SAG-AFTRA, 게임 피치 시 배우 섭외 위한 새 프로세스 도입",
-    "link": "https://www.gamedeveloper.com/production/sag-aftra-introduces-new-process-for-using-actors-in-game-pitches",
-    "date": "2026-11-06",
-    "summary": [
-      "SAG-AFTRA 배우들을 게임 개발 초기 단계에 섭외할 수 있게 되었습니다.",
-      "수직 슬라이스, 데모 등 게임 피치에 필요한 콘텐츠 제작에 활용 가능합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Report: Silver Lake and the Saudi Arabia PIF hold talks with Unity to explore acquisition",
-    "translated_title": "보고서: 실버레이크와 사우디 PIF, 유니티 인수 논의 중",
-    "link": "https://www.gamedeveloper.com/business/silver-lake-and-the-saudi-arabia-pif-hold-talks-with-unity-to-explore-acquisition",
-    "date": "2026-11-06",
-    "summary": [
-      "실버레이크와 사우디 PIF가 소프트웨어 기업 유니티 인수를 논의 중인 것으로 알려졌습니다.",
-      "두 투자 파트너는 최근 일렉트로닉 아츠(EA)를 인수한 바 있습니다."
-    ],
-    "tags": [
-      "Unity",
-      "News"
-    ],
-    "source": "gamedeveloper"
   }
 ];
