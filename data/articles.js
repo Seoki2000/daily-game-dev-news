@@ -30,6 +30,37 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Difficulty and balancing in video games: What to change",
+    "translated_title": "게임의 난이도와 밸런스: 무엇을 바꿔야 할까",
+    "link": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+    "date": "2026-12-17",
+    "summary": [
+      "게임이 '너무 어렵다'거나 '너무 쉽다'는 단순한 피드백은 해결책이 아닙니다.",
+      "난이도와 밸런스를 결정하는 구체적인 요소를 파악하고, 개선점을 명확하게 설명하는 방법을 알아봅니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Our commitment to meeting you where you work",
+    "translated_title": "여러분의 업무 환경에 맞춰 나아갑니다",
+    "link": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
+    "date": "2026-12-17",
+    "summary": [
+      "Unity Pipeline은 Unity CLI, 플러그인, 에셋 라이브러리, AI 에셋 생성기와 연동됩니다.",
+      "Claude Code, Codex와 같은 AI 에이전트를 통해 게임 개발을 지원합니다."
+    ],
+    "tags": [
+      "AI",
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "How to design a recognizable character for your video game",
     "translated_title": "게임에서 눈에 띄는 캐릭터 디자인하는 법",
     "link": "https://unity.com/blog/design-recognizable-video-game-characters",
@@ -44,6 +75,173 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+    "translated_title": "헤일로 스튜디오 책임자 피에르 힌츠, 회사 떠난다",
+    "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+    "date": "2026-12-17",
+    "summary": [
+      "헤일로 스튜디오 책임자 피에르 힌츠가 회사를 떠나는 것으로 알려졌습니다.",
+      "후임으로는 스튜디오 총괄 프로듀서 데이먼 콘과 운영 디렉터 안젤라 헤션이 거론되고 있습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+    "translated_title": "미스트 개발사 Cyan Worlds, 랜드 밀러 은퇴 및 신임 CEO 선임",
+    "link": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+    "date": "2026-12-17",
+    "summary": [
+      "미스트 개발사 Cyan Worlds의 공동 창립자 랜드 밀러가 은퇴합니다.",
+      "랜드 밀러는 1987년 Cyan Worlds를 공동 설립하고 CEO를 역임해 왔습니다.",
+      "Cyan Worlds는 새로운 CEO를 임명했습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "GameMaker restructures, lays off undisclosed number of staff",
+    "translated_title": "GameMaker, 사업 모델 변경으로 직원 감축 단행",
+    "link": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+    "date": "2026-12-17",
+    "summary": [
+      "GameMaker가 사업 모델 변경을 위해 직원 감축을 결정했습니다.",
+      "이는 '필수적인 조치'라고 회사 측은 밝혔습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Blackbird Interactive unionizes with CWA Canada",
+    "translated_title": "블랙버드 인터랙티브, CWA 캐나다와 노조 결성",
+    "link": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+    "date": "2026-12-17",
+    "summary": [
+      "블랙버드 인터랙티브가 CWA 캐나다와 노조를 결성했습니다.",
+      "일부 지역에서는 90% 이상의 찬성표로 노조 결성이 결정되었습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "translated_title": "NVIDIA Nemotron 3.5 모델의 에이전트 내 핸드오프 결정 파인튜닝",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "date": "2026-12-17",
+    "summary": [
+      "Nemotron 3.5 모델을 사용하여 에이전트 간의 작업 핸드오프를 최적화합니다.",
+      "에이전트가 특정 결정을 내릴 때 모델을 파인튜닝하는 방법을 설명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "translated_title": "Molmo 3에 vLLM을 위한 세분화 및 텍스트 없는 포인트 기능 추가",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "date": "2026-12-17",
+    "summary": [
+      "Molmo 3에 vLLM 기반의 세분화 및 텍스트 없는 포인트 기능 추가.",
+      "텍스트 없이도 객체를 정확하게 지칭하는 기능 구현.",
+      "이전 버전의 vLLM에 새로운 기능들을 통합."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "translated_title": "Granite Switch 4.1.2: 프론티어 모델에 Granite Switch를 통한 기능 강화",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "date": "2026-12-17",
+    "summary": [
+      "Granite Switch 4.1.2는 기존 프론티어 모델의 성능을 향상시키는 기술입니다.",
+      "주요 내용은 Frontier 모델에 Granite Switch를 접목하여 기능을 확장하는 것입니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "translated_title": "AI 평가 생태계 분석: 전문성, 접근성, 개방성",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "date": "2026-12-17",
+    "summary": [
+      "AI 평가의 전문성, 접근성, 개방성에 대한 생태계를 분석합니다.",
+      "각 요소의 중요성과 상호 관계를 조명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "translated_title": "스몰스웜: 자체 증류를 통한 협업 학습",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "date": "2026-12-17",
+    "summary": [
+      "스몰스웜은 에이전트들이 서로 협력하는 방법을 배우도록 설계된 AI 모델입니다.",
+      "자체 증류(self-distillation) 기법을 사용하여 에이전트들이 스스로에게서 학습하며 협업 능력을 향상시킵니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Global post-election report",
+    "translated_title": "전 세계 선거 후 보고서",
+    "link": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17",
+    "summary": [
+      "ChatGPT가 2026년 유권자들의 신뢰할 수 있는 정보 탐색에 어떻게 기여했는지 OpenAI가 분석합니다.",
+      "AI 오용 방지 및 선거 시스템 보호를 위한 노력이 보고서에 포함됩니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "translated_title": "PerfectTed, AI로 모두의 경쟁력을 높이다",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "date": "2026-12-17",
+    "summary": [
+      "PerfectTed는 ChatGPT, Codex, OpenAI API를 활용합니다.",
+      "창의력 증진, 워크플로우 자동화, 글로벌 말차 브랜드 성장에 기여합니다.",
+      "팀의 역량 강화로 비즈니스 확장합니다."
+    ],
+    "tags": [
+      "AI"
+    ],
+    "source": "OpenAI News"
   },
   {
     "title": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
@@ -90,6 +288,67 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "translated_title": "Deutsche Telekom, 대화를 연결로 바꾸는 방법",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16",
+    "summary": [
+      "Deutsche Telekom이 OpenAI 모델과 Codex를 활용합니다.",
+      "실시간 AI 통역 기능을 전화 통화에 통합합니다.",
+      "언어 장벽을 허물고 혁신을 가속화합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "translated_title": "Brex, 보안 검토 속도 향상을 위해 Daybreak 테스트 중",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "date": "2026-12-16",
+    "summary": [
+      "Brex가 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.",
+      "조직의 신뢰 담당 책임자는 초기 검토에서 엔지니어들이 알림 우선순위 지정에 대해 배운 점을 공유했습니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
+      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
+      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
   },
   {
     "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
@@ -181,67 +440,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "translated_title": "Deutsche Telekom, 대화를 연결로 바꾸는 방법",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "date": "2026-12-16",
-    "summary": [
-      "Deutsche Telekom이 OpenAI 모델과 Codex를 활용합니다.",
-      "실시간 AI 통역 기능을 전화 통화에 통합합니다.",
-      "언어 장벽을 허물고 혁신을 가속화합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "translated_title": "Brex, 보안 검토 속도 향상을 위해 Daybreak 테스트 중",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "date": "2026-12-16",
-    "summary": [
-      "Brex가 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.",
-      "조직의 신뢰 담당 책임자는 초기 검토에서 엔지니어들이 알림 우선순위 지정에 대해 배운 점을 공유했습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
-      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
-    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
-      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
     "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
     "translated_title": "Unity Spark 내부 게임 잼: 5명의 우승자와 5개의 매우 다른 게임들",
     "link": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
@@ -255,22 +453,6 @@ const allArticlesData = [
       "GameDev",
       "Unity",
       "AI"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
-    "translated_title": "2026년 가장 빛나는 별들: 최고의 산업 고객 성공 사례 조명",
-    "link": "https://unity.com/blog/best-of-2026-industry-customer-stories",
-    "date": "2026-12-15",
-    "summary": [
-      "BMW, 메르세데스-벤츠, 록히드 마틴, TIER IV의 2026년 주요 고객 성공 사례 소개",
-      "자동차, 물리적 AI, 국방, 데이터 분야에서의 혁신적인 활용 사례 공유"
-    ],
-    "tags": [
-      "AI",
-      "Unity",
-      "News"
     ],
     "source": "Unity Blog RSS Feed"
   },
@@ -289,6 +471,82 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "The judgement bubble",
+    "translated_title": "판단의 거품",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "summary": [
+      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
+      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "translated_title": "Lyria 4: 음악 생성을 협업 프로덕션으로 발전시키다",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "date": "2026-12-15",
+    "summary": [
+      "Lyria 4는 AI 기반 음악 생성 기술을 소개합니다.",
+      "이는 음악가를 위한 협업적 프로덕션 도구로 발전했습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "translated_title": "Gemini 4, 과학 연구 가속화에 어떻게 기여하는가",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "date": "2026-12-15",
+    "summary": [
+      "Gemini 4가 과학 연구의 속도를 높이는 데 중요한 역할을 하고 있습니다.",
+      "Gemini 4의 기능이 연구자들이 더 효율적으로 탐구하고 발견할 수 있도록 지원합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "translated_title": "Gemini Decision 2: 최첨단 의사결정 모델",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-15",
+    "summary": [
+      "Gemini Decision 2는 새로운 의사결정 모델을 제시합니다.",
+      "이 모델은 최첨단 기술을 활용하여 의사결정 분야의 새로운 지평을 엽니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
+    "translated_title": "2026년 가장 빛나는 별들: 최고의 산업 고객 성공 사례 조명",
+    "link": "https://unity.com/blog/best-of-2026-industry-customer-stories",
+    "date": "2026-12-15",
+    "summary": [
+      "BMW, 메르세데스-벤츠, 록히드 마틴, TIER IV의 2026년 주요 고객 성공 사례 소개",
+      "자동차, 물리적 AI, 국방, 데이터 분야에서의 혁신적인 활용 사례 공유"
+    ],
+    "tags": [
+      "AI",
+      "Unity",
+      "News"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -353,21 +611,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "The judgement bubble",
-    "translated_title": "판단의 거품",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "date": "2026-12-15",
-    "summary": [
-      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
-      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "AI use is accelerating. So is the gap between companies.",
     "translated_title": "AI 활용 가속화, 기업 간 격차 심화",
     "link": "https://openai.com/index/enterprise-ai-in-2027",
@@ -382,51 +625,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "translated_title": "Lyria 4: 음악 생성을 협업 프로덕션으로 발전시키다",
-    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "date": "2026-12-15",
-    "summary": [
-      "Lyria 4는 AI 기반 음악 생성 기술을 소개합니다.",
-      "이는 음악가를 위한 협업적 프로덕션 도구로 발전했습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "translated_title": "Gemini 4, 과학 연구 가속화에 어떻게 기여하는가",
-    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "date": "2026-12-15",
-    "summary": [
-      "Gemini 4가 과학 연구의 속도를 높이는 데 중요한 역할을 하고 있습니다.",
-      "Gemini 4의 기능이 연구자들이 더 효율적으로 탐구하고 발견할 수 있도록 지원합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Gemini Decision 2: A frontier decision model",
-    "translated_title": "Gemini Decision 2: 최첨단 의사결정 모델",
-    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "date": "2026-12-15",
-    "summary": [
-      "Gemini Decision 2는 새로운 의사결정 모델을 제시합니다.",
-      "이 모델은 최첨단 기술을 활용하여 의사결정 분야의 새로운 지평을 엽니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
@@ -536,22 +734,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
-    "translated_title": "스테파니, 유니티 스파크로 이탈리아계 미국인 가족을 게임으로 만들다",
-    "link": "https://unity.com/blog/stefanie-family-game-unity-spark",
-    "date": "2026-12-14",
-    "summary": [
-      "스테파니가 유니티 스파크를 활용했습니다.",
-      "그녀의 이탈리아계 미국인 가족과 전통적인 일요일 소스를 게임으로 만들었습니다.",
-      "사촌들이 함께 플레이하고 기여할 수 있는 게임을 제작했습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
     "translated_title": "DeepMind의 AI가 제가 항상 AI에게 바라던 일을 해내고 있습니다",
     "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
@@ -567,6 +749,22 @@ const allArticlesData = [
       "News"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
+    "translated_title": "스테파니, 유니티 스파크로 이탈리아계 미국인 가족을 게임으로 만들다",
+    "link": "https://unity.com/blog/stefanie-family-game-unity-spark",
+    "date": "2026-12-14",
+    "summary": [
+      "스테파니가 유니티 스파크를 활용했습니다.",
+      "그녀의 이탈리아계 미국인 가족과 전통적인 일요일 소스를 게임으로 만들었습니다.",
+      "사촌들이 함께 플레이하고 기여할 수 있는 게임을 제작했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "Find your video game idea in 10 questions",
@@ -4441,206 +4639,6 @@ const allArticlesData = [
     ],
     "tags": [
       "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-    "translated_title": "JioStar 최고 아키텍트, 5억 사용자 규모 AI 발견에 대해 이야기하다",
-    "link": "https://openai.com/index/jiostar-vijay-seshadri",
-    "date": "2026-11-11",
-    "summary": [
-      "5억 사용자 규모에서의 AI 발견 경험 공유",
-      "AI 프로덕션 적용을 위한 평가, 안전장치에 대한 교훈"
-    ],
-    "tags": [
-      "News",
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Is Software Over?",
-    "translated_title": "소프트웨어 시대는 끝났는가?",
-    "link": "https://www.youtube.com/watch?v=vug73goPJaM",
-    "date": "2026-11-10",
-    "summary": [
-      "AI가 소프트웨어를 역공학하고 생성하는 능력에 대한 탐구.",
-      "AI 학습 및 소프트웨어 개발의 미래에 대한 논의."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "Gemini 4 Carbon is now available",
-    "translated_title": "Gemini 4 Carbon 출시",
-    "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "date": "2026-11-10",
-    "summary": [
-      "Gemini 4 Carbon이 출시되었습니다.",
-      "새로운 Gemini 4 Carbon을 지금 구매할 수 있습니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "translated_title": "AlphaProof Code 소개: 복잡한 소프트웨어의 심층 검증을 위한 획기적인 솔루션",
-    "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-    "date": "2026-11-10",
-    "summary": [
-      "AlphaProof Code는 Signal의 핵심 암호화 검증을 위해 Lean으로 3백만 줄의 증명을 작성했습니다.",
-      "이는 복잡한 소프트웨어의 깊이 있는 검증에 획기적인 발전을 가져왔습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Opening the datasets behind our AI weather models",
-    "translated_title": "AI 기상 모델의 기반이 되는 데이터셋 공개",
-    "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "date": "2026-11-10",
-    "summary": [
-      "지구를 명확하게 관측하기 위한 기초 강수량 및 정지궤도 위성 데이터셋을 공개합니다.",
-      "AI 기상 모델의 개발과 투명성을 위한 데이터셋 공개의 중요성을 강조합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "10 teams, 3 programs, and 7 years: Efficiently managing 3D assets in defense training",
-    "translated_title": "10개 팀, 3개 프로그램, 7년간: 방산 훈련용 3D 에셋의 효율적인 관리",
-    "link": "https://unity.com/blog/3d-asset-management-defense-training",
-    "date": "2026-11-10",
-    "summary": [
-      "i3 Corps는 군사 디지털 트윈을 수년간 유지 관리합니다.",
-      "10개의 아트 팀이 Unity Addressables와 Unity Asset Manager를 사용하여 3D 에셋을 관리하는 방법을 소개합니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "10 tips for organizing your first video game project with AI",
-    "translated_title": "AI로 첫 비디오 게임 프로젝트 구성하는 10가지 팁",
-    "link": "https://unity.com/blog/how-to-organize-a-game-project-with-ai",
-    "date": "2026-11-10",
-    "summary": [
-      "AI를 활용하여 게임 디자인 브리프, 네이밍, 체크포인트, 프롬프트 기록, 플레이 테스트 등 초보자를 위한 10가지 구성 팁을 제공합니다.",
-      "코딩 없이 AI를 통해 비디오 게임 프로젝트를 효율적으로 구성하는 방법을 배울 수 있습니다."
-    ],
-    "tags": [
-      "Unity",
-      "Tutorial",
-      "GameDev",
-      "AI"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-    "translated_title": "Google Cloud 계정으로 Hugging Face Hub 결제하기",
-    "link": "https://huggingface.co/blog/hub-gcp-marketplace",
-    "date": "2026-11-10",
-    "summary": [
-      "Hugging Face Hub에서 Google Cloud 계정으로 결제할 수 있습니다.",
-      "이를 통해 결제가 더욱 간편해집니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Take-Two CEO: Grand Theft Auto VI pre-orders are exceeding expectations",
-    "translated_title": "테이크투 CEO: GTA 6 사전 예약, 기대치 초과 달성",
-    "link": "https://www.gamedeveloper.com/business/take-two-financials-are-steady-while-the-ceo-claims-that-grand-theft-auto-vi-pre-orders-are-exceeding-expectations",
-    "date": "2026-11-10",
-    "summary": [
-      "테이크투 CEO 스트라우스 젤닉이 GTA 6 출시 임박 소식을 전했습니다.",
-      "게임의 사전 예약 판매량이 회사의 예상치를 뛰어넘고 있다고 밝혔습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Decision Models in Hugging Face",
-    "translated_title": "허깅페이스의 결정 모델",
-    "link": "https://huggingface.co/blog/decision",
-    "date": "2026-11-10",
-    "summary": [
-      "허깅페이스 라이브러리를 사용하여 결정 모델을 구현하는 방법을 설명합니다.",
-      "주요 개념과 실제 적용 사례를 다룹니다."
-    ],
-    "tags": [
-      "Tutorial",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Helping caregivers use AI in everyday life",
-    "translated_title": "돌봄 제공자를 위한 일상 속 AI 활용법",
-    "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "date": "2026-11-10",
-    "summary": [
-      "OpenAI Academy에서 무료 ChatGPT 워크숍을 개최합니다.",
-      "돌봄 제공자들은 실용적인 AI 기술을 배울 수 있습니다.",
-      "행사는 미국 5개 도시에서 진행됩니다."
-    ],
-    "tags": [
-      "Tutorial",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Introducing Businesses in ChatGPT",
-    "translated_title": "ChatGPT로 비즈니스 소개하기",
-    "link": "https://openai.com/index/introducing-businesses-chatgpt",
-    "date": "2026-11-10",
-    "summary": [
-      "ChatGPT에서 비즈니스 정보를 관리하세요.",
-      "내 비즈니스가 어떻게 표시되는지에 대한 인사이트를 얻으세요.",
-      "관심을 행동으로 전환하세요."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Closing the AI guidance gap in education",
-    "translated_title": "교육 분야 AI 지도 격차 해소",
-    "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-    "date": "2026-11-10",
-    "summary": [
-      "ThinkYoung의 새로운 연구와 OpenAI의 EMEA 교육 파트너십을 통해 교사 지원, AI 리터러시, 독립 학습 방안 모색",
-      "AI 지도 격차를 줄이기 위한 실질적인 연구 및 협력 사례 공유"
-    ],
-    "tags": [
-      "News",
-      "Research",
       "AI"
     ],
     "source": "OpenAI News"
