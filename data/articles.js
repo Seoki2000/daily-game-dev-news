@@ -30,6 +30,208 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+    "translated_title": "Elm Park Labs, AI로 전문가가 VR 교육을 직접 관리하도록 구현",
+    "link": "https://unity.com/blog/elm-park-labs-vr-training",
+    "date": "2026-12-18",
+    "summary": [
+      "Elm Park Labs는 Unity 에디터 도구를 AI로 개발하여 전문가가 VR 교육 콘텐츠를 직접 수정할 수 있게 했습니다.",
+      "이 워크플로우를 통해 Meta Quest 3용 AptiveXR 개발 속도를 향상시켰습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+    "translated_title": "007 퍼스트 라이트 속편, 아마존 MGM과 함께 발표",
+    "link": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+    "date": "2026-12-18",
+    "summary": [
+      "2026년 출시작 '007 퍼스트 라이트'의 속편이 발표되었습니다.",
+      "IO 인터랙티브와 아마존 MGM이 협력하여 개발합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Sony CEO says the company is not rushing its next-generation consoles",
+    "translated_title": "소니 CEO, 차세대 콘솔 출시 서두르지 않을 것 시사",
+    "link": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+    "date": "2026-12-18",
+    "summary": [
+      "소니 CEO는 플레이스테이션 6 출시가 임박했다는 관측에도 불구하고",
+      "차세대 콘솔 전환에 신중한 태도를 보이겠다고 밝혔다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
+    "translated_title": "'다 떠나도 괜찮다' RGG 스튜디오 대표, 여성 팬덤 증가에 대해 라이브 스트림서 발언",
+    "link": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+    "date": "2026-12-18",
+    "summary": [
+      "RGG 스튜디오 대표 요코야마 마사요시가 성별에 따른 팬덤을 의식하지 않겠다고 발언했습니다.",
+      "그는 특정 성별에 맞춰 개발하지 않겠다고 말했으나, 유독 여성 팬덤을 언급하며 논란이 되었습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Give yourself a game security primer with GDC's anti-cheat report",
+    "translated_title": "GDC의 안티 치트 보고서로 게임 보안 기초를 다지세요",
+    "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+    "date": "2026-12-18",
+    "summary": [
+      "GDC에서 새로운 보고서를 발행했습니다.",
+      "이 보고서는 해커 및 부정행위 방지 최전선에 있는 스튜디오와 퍼블리셔의 통찰력을 공유합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Research",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "My Secret AI Setup Fixes Viewer Bugs in Unity",
+    "translated_title": "제가 시청자 버그를 유니티에서 수정하는 비밀 AI 설정 공개",
+    "link": "https://www.youtube.com/watch?v=8hQowlL1Nnw",
+    "date": "2026-12-18",
+    "summary": [
+      "개발자가 실시간으로 시청자가 발견한 유니티 버그를 AI 설정을 이용해 수정하는 과정을 보여줍니다.",
+      "Vaultborn 프로젝트의 Claude를 공개하고, 시청자들이 버그를 찾아내는 것에 도전합니다.",
+      "Tripo Studio와 Unity Asset Store의 애셋들을 활용한 제작 환경을 소개합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "translated_title": "NVIDIA Nemotron 3.5를 사용한 아랍어 ASR: 프롬프트 언어의 중요성",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "date": "2026-12-18",
+    "summary": [
+      "NVIDIA Nemotron 3.5는 아랍어 음성을 텍스트로 변환하는 데 사용됩니다.",
+      "프롬프트 언어(Prompt Language)가 아랍어 ASR 성능에 영향을 미칩니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "translated_title": "가장 뛰어난 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-18",
+    "summary": [
+      "Qwen4 모델을 위한 최적의 하네스 어댑터를 소개합니다.",
+      "단일 LoRA 어댑터를 사용하여 효율적인 에이전트 코딩을 지원합니다.",
+      "다양한 추론 수준에서 성능을 향상시킵니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "translated_title": "AI 연구에서 인간의 감독 역할 측정",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-18",
+    "summary": [
+      "OpenAI는 AI 연구에서 인간의 감독을 측정합니다.",
+      "Codex가 실험 설계 시 내리는 결정을 추적합니다.",
+      "연구자들이 이러한 결정을 얼마나 자주 식별하는지 확인합니다."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "translated_title": "ChatGPT의 지능형 UI 구축 방식",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "date": "2026-12-18",
+    "summary": [
+      "새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 활용했습니다.",
+      "ChatGPT에서의 지능형 UI 구축 과정을 소개합니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "translated_title": "GPT-Live-1.2: 실시간 양방향 영상 지원 출시",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "2026-12-18",
+    "summary": [
+      "GPT-Live-1.2가 ChatGPT와 OpenAI API에 실시간 양방향 영상 기능을 도입합니다.",
+      "이 기능으로 AI는 사용자의 영상을 보면서 동시에 듣고 응답할 수 있습니다."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "translated_title": "소규모 자산 관리 회사가 ChatGPT, Codex, 점(.)을 활용하는 방법",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "date": "2026-12-18",
+    "summary": [
+      "AI를 활용하여 서류 작업을 자동화합니다.",
+      "맞춤형 도구를 구축하고 잠재적 문제를 사전에 감지합니다."
+    ],
+    "tags": [
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "translated_title": "Qodo, GPT-5.6으로 코드 리뷰 속도 1.5배, 토큰 사용량 50% 절감",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "date": "2026-12-18",
+    "summary": [
+      "GPT-5.6은 GPT-5.5 대비 코드 리뷰 속도를 1.5배 높이고 토큰 사용량을 50% 줄였습니다.",
+      "GPT-6는 사용자가 조치하는 버그 발견 비율을 20% 높였습니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "Difficulty and balancing in video games: What to change",
     "translated_title": "게임의 난이도와 밸런스: 무엇을 바꿔야 할까",
     "link": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
@@ -92,6 +294,52 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "translated_title": "Molmo 3에 vLLM을 위한 세분화 및 텍스트 없는 포인트 기능 추가",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "date": "2026-12-17",
+    "summary": [
+      "Molmo 3에 vLLM 기반의 세분화 및 텍스트 없는 포인트 기능 추가.",
+      "텍스트 없이도 객체를 정확하게 지칭하는 기능 구현.",
+      "이전 버전의 vLLM에 새로운 기능들을 통합."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "translated_title": "Granite Switch 4.1.2: 프론티어 모델에 Granite Switch를 통한 기능 강화",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "date": "2026-12-17",
+    "summary": [
+      "Granite Switch 4.1.2는 기존 프론티어 모델의 성능을 향상시키는 기술입니다.",
+      "주요 내용은 Frontier 모델에 Granite Switch를 접목하여 기능을 확장하는 것입니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "translated_title": "AI 평가 생태계 분석: 전문성, 접근성, 개방성",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "date": "2026-12-17",
+    "summary": [
+      "AI 평가의 전문성, 접근성, 개방성에 대한 생태계를 분석합니다.",
+      "각 요소의 중요성과 상호 관계를 조명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
     "translated_title": "미스트 개발사 Cyan Worlds, 랜드 밀러 은퇴 및 신임 CEO 선임",
     "link": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
@@ -144,52 +392,6 @@ const allArticlesData = [
     "summary": [
       "Nemotron 3.5 모델을 사용하여 에이전트 간의 작업 핸드오프를 최적화합니다.",
       "에이전트가 특정 결정을 내릴 때 모델을 파인튜닝하는 방법을 설명합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "translated_title": "Molmo 3에 vLLM을 위한 세분화 및 텍스트 없는 포인트 기능 추가",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "date": "2026-12-17",
-    "summary": [
-      "Molmo 3에 vLLM 기반의 세분화 및 텍스트 없는 포인트 기능 추가.",
-      "텍스트 없이도 객체를 정확하게 지칭하는 기능 구현.",
-      "이전 버전의 vLLM에 새로운 기능들을 통합."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "translated_title": "Granite Switch 4.1.2: 프론티어 모델에 Granite Switch를 통한 기능 강화",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "date": "2026-12-17",
-    "summary": [
-      "Granite Switch 4.1.2는 기존 프론티어 모델의 성능을 향상시키는 기술입니다.",
-      "주요 내용은 Frontier 모델에 Granite Switch를 접목하여 기능을 확장하는 것입니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "translated_title": "AI 평가 생태계 분석: 전문성, 접근성, 개방성",
-    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "date": "2026-12-17",
-    "summary": [
-      "AI 평가의 전문성, 접근성, 개방성에 대한 생태계를 분석합니다.",
-      "각 요소의 중요성과 상호 관계를 조명합니다."
     ],
     "tags": [
       "AI",
@@ -276,6 +478,36 @@ const allArticlesData = [
     "source": "Two Minute Papers"
   },
   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
+      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
+      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
     "title": "Panic lowers price of Playdate to $199",
     "translated_title": "플레이데이트, 가격 199달러로 인하",
     "link": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
@@ -319,36 +551,6 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
-      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
-    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
-      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
@@ -440,23 +642,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
-    "translated_title": "Unity Spark 내부 게임 잼: 5명의 우승자와 5개의 매우 다른 게임들",
-    "link": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
-    "date": "2026-12-15",
-    "summary": [
-      "Unity Spark AI 게임 제작 도구를 활용한 내부 게임 잼이 열렸습니다.",
-      "Unity 직원 5명이 우승했으며, 각기 다른 5개의 게임을 선보였습니다.",
-      "우승작들과 게임 아이디어의 동기에 대해 소개합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Unity",
-      "AI"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
     "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
     "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
@@ -471,21 +656,6 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Two Minute Papers"
-  },
-  {
-    "title": "The judgement bubble",
-    "translated_title": "판단의 거품",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "date": "2026-12-15",
-    "summary": [
-      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
-      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "OpenAI News"
   },
   {
     "title": "Lyria 4: Evolving music generation into co-production",
@@ -531,6 +701,38 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
+    "translated_title": "Unity Spark 내부 게임 잼: 5명의 우승자와 5개의 매우 다른 게임들",
+    "link": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+    "date": "2026-12-15",
+    "summary": [
+      "Unity Spark AI 게임 제작 도구를 활용한 내부 게임 잼이 열렸습니다.",
+      "Unity 직원 5명이 우승했으며, 각기 다른 5개의 게임을 선보였습니다.",
+      "우승작들과 게임 아이디어의 동기에 대해 소개합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity",
+      "AI"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "The judgement bubble",
+    "translated_title": "판단의 거품",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "summary": [
+      "인공지능이 아무리 뛰어나도 조언을 얻는 데 드는 비용 때문에 인간의 판단이 여전히 필요하다.",
+      "헤만스 아시르바탐과 엘리엇 목스키가 초지능 AI 시대에도 인간 판단의 중요성을 탐구한다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
   },
   {
     "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
@@ -4442,205 +4644,5 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Layoffs, AI, and next-gen: what 2,600+ game professionals told GDC this year",
-    "translated_title": "올해 GDC에 2,600명 이상의 게임 전문가가 말하는 해고, AI, 차세대 기술",
-    "link": "https://www.gamedeveloper.com/business/layoffs-ai-and-next-gen-what-2-600-game-professionals-told-gdc-this-year",
-    "date": "2026-11-12",
-    "summary": [
-      "GDC 게임 산업 현황 보고서가 돌아왔습니다.",
-      "2,600명 이상의 게임 전문가들의 최신 동향을 담고 있습니다.",
-      "해고, AI, 차세대 기술 등 주요 현안을 다룹니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Supporting research on AI and children’s safety",
-    "translated_title": "AI와 어린이 안전에 대한 연구 지원",
-    "link": "https://openai.com/index/children-first-declaration",
-    "date": "2026-11-12",
-    "summary": [
-      "OpenAI가 어린이 안전 연구에 200만 달러를 지원합니다.",
-      "이번 연구는 청소년의 위험과 기회를 측정하는 공유 도구를 지원합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "translated_title": "길버트 + 토빈, AI로 법률 비즈니스 재정의하다",
-    "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "date": "2026-11-12",
-    "summary": [
-      "길버트 + 토빈의 CEO 샘 닉리스와의 대화.",
-      "AI를 활용한 법률 비즈니스 혁신에 대해 논의합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Fable 5.2 AI Game Prototypes in Unity & Unreal 5.9 Preview",
-    "translated_title": "Fable 5.2 AI 게임 프로토타입: Unity 및 Unreal 5.9 미리보기",
-    "link": "https://www.youtube.com/watch?v=H-Yp9X-5RDo",
-    "date": "2026-11-11",
-    "summary": [
-      "Claude Fable 5.2가 Unity와 Unreal 엔진으로 드래곤 게임 프로토타입을 개발했습니다.",
-      "Magic Pig Games의 Andrew Slater와 함께 프로토타입 결과를 살펴보고 VR 드래곤 라이더 아이디어를 차세대 AI 에이전트 개발을 위한 빌드 계획으로 전환합니다.",
-      "영상에는 게임 플레이, 에셋, VR 조작, 주문 시전, 드래곤 자동 공격, PvP 등에 대한 설명이 포함됩니다. VR 디자인은 개발 계획이며 완성된 버전이 아닙니다."
-    ],
-    "tags": [
-      "AI",
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Jason Weimann (GameDev)"
-  },
-  {
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "translated_title": "알파지놈 2: 세포가 DNA를 읽는 방식 해독으로 질병 이해 개선",
-    "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "date": "2026-11-11",
-    "summary": [
-      "DNA 서열과 변이가 특정 세포 유형 및 질병에 미치는 영향 예측",
-      "질병 이해를 돕기 위해 세포의 DNA 판독 방식 연구"
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "The gods are dead. But not forever: Inside Azra Games’ UnGodly",
-    "translated_title": "신은 죽었지만, 영원하지는 않다: Azra Games의 'UnGodly' 내부 이야기",
-    "link": "https://unity.com/blog/ungodly-azra-games-mobile-rpg-unity",
-    "date": "2026-11-11",
-    "summary": [
-      "'UnGodly'는 Unity로 개발된 다크 판타지 액션 RPG입니다.",
-      "iPhone Duo, Android, Mac, PC, Apple Vision Pro 등 다양한 플랫폼에서 출시됩니다.",
-      "Azra Games는 콘솔 수준의 모바일 게임 경험을 목표로 합니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "translated_title": "BotPsy: 온디바이스 개인 비서와 10억 개 미만 파라미터의 에이전트 언어 모델",
-    "link": "https://huggingface.co/blog/qvac/botpsy",
-    "date": "2026-11-11",
-    "summary": [
-      "BotPsy는 온디바이스에서 작동하는 개인 비서입니다.",
-      "10억 개 미만의 파라미터를 가진 에이전트 언어 모델을 사용합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "translated_title": "다중 벡터 임베딩 모델을 위한 토큰 풀링 인식 학습",
-    "link": "https://huggingface.co/blog/token-pooling",
-    "date": "2026-11-11",
-    "summary": [
-      "다중 벡터 임베딩 모델의 학습 성능을 개선하는 새로운 방법.",
-      "토큰 풀링 전략을 학습 과정에 통합하여 효율성을 높임."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "PlayStation 5 crosses 100 million consoles sold",
-    "translated_title": "플레이스테이션 5, 1억 대 판매 돌파",
-    "link": "https://www.gamedeveloper.com/console/playstation-5-ships-100-million-consoles",
-    "date": "2026-11-11",
-    "summary": [
-      "2020년 출시된 플레이스테이션 5가 1억 대 이상 출하되었습니다.",
-      "이는 플레이스테이션 콘솔 라인의 다른 제품들과 비슷한 수치입니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Tekken creator says he wishes hardware like the Xbox Series S 'wouldn’t be released'",
-    "translated_title": "철권 개발자가 Xbox Series S 하드웨어 출시를 바라지 않았다고 발언",
-    "link": "https://www.gamedeveloper.com/console/katsuhiro-harada-i-wish-hardware-like-the-xbox-series-s-wouldnt-be-released",
-    "date": "2026-11-11",
-    "summary": [
-      "반다이 남코 전 총괄 매니저가 엑스박스 보급형 콘솔에 대한 불만을 표출했습니다.",
-      "그는 개발자 컨퍼런스에서 다른 리더들과 함께 이 의견을 공유했습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "The Legend of Zelda: Ocarina of Time exceeds 5 million copies sold in first week",
-    "translated_title": "젤다의 전설: 시간의 오카리나, 출시 첫 주 500만 장 돌파",
-    "link": "https://www.gamedeveloper.com/business/the-legend-of-zelda-ocarina-of-time-exceeds-5-million-copies-solid-in-first-week",
-    "date": "2026-11-11",
-    "summary": [
-      "시간의 오카리나 리메이크, 출시 4일 만에 500만 장 판매",
-      "닌텐도 스위치 2 타이틀 중 두 번째 높은 판매량 기록"
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Report: PlayStation's Fairgames cancelled, no devs to be laid off",
-    "translated_title": "소식: 플레이스테이션 '페어게임즈' 취소, 개발자 해고는 없을 것",
-    "link": "https://www.gamedeveloper.com/console/report-playstation-s-fairgame-cancelled-but-haven-studios-remains",
-    "date": "2026-11-11",
-    "summary": [
-      "2023년 발표되었던 온라인 멀티플레이어 슈터 '페어게임즈'가 개발 취소되었습니다.",
-      "이번 취소로 인해 개발자 해고는 없을 것으로 알려졌습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "translated_title": "재향 군인 및 현역 군인을 위한 ChatGPT Plus",
-    "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "date": "2026-11-11",
-    "summary": [
-      "2만 명 이상의 재향 군인 및 전역 예정 군인이 ChatGPT Plus 1년 무료 혜택을 받았습니다.",
-      "이들이 민간 경력 준비에 ChatGPT Plus를 어떻게 활용하는지 알아보세요."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   }
 ];
