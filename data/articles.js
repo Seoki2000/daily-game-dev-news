@@ -30,6 +30,73 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "I Rebuilt My MMO’s Mining With AI. Can We Fix Combat Live in Unreal?",
+    "translated_title": "AI로 MMO 채광 시스템을 재구축했습니다. 언리얼 엔진에서 실시간 전투도 고칠 수 있을까요?",
+    "link": "https://www.youtube.com/watch?v=W_ZdQXmNt0E",
+    "date": "2026-12-20",
+    "summary": [
+      "UE 업데이트 전후의 게임 'Vaultborn' 채광 장면 비교.",
+      "AI를 활용하여 언리얼 엔진 5에서 게임 전투 시스템의 문제점을 개선하는 과정 시연.",
+      "브라우저 및 데스크톱 빌드 체험 기회 제공."
+    ],
+    "tags": [
+      "Unity",
+      "UnrealEngine",
+      "GameDev",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "How Two Devs Build Games with AI",
+    "translated_title": "두 명의 개발자가 AI로 게임을 만드는 방법",
+    "link": "https://www.youtube.com/watch?v=x9p6EYuH9-w",
+    "date": "2026-12-20",
+    "summary": [
+      "두 명의 게임 개발자가 Vaultborn과 Highland Panic 게임을 AI를 활용해 만드는 과정을 비교합니다.",
+      "Tripo Studio, Unity Asset Store 등 AI 기반 도구와 에셋을 활용하여 게임 캐릭터 및 요소를 제작했습니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "MLB Sent Me a Cease and Desist Over My First VR Game",
+    "translated_title": "MLB가 제 첫 VR 게임에 중단 및 금지 명령을 보냈습니다",
+    "link": "https://www.youtube.com/watch?v=ovnoceOJOGE",
+    "date": "2026-12-20",
+    "summary": [
+      "10년 전, 제작자가 출시한 첫 VR 게임에 MLB에서 중단 및 금지 명령이 내려졌습니다.",
+      "제작자는 이제 AI 3D 모델링 도구인 Tripo를 사용하여 VR 야구 게임의 경기장과 투수들을 재구축하고 있습니다.",
+      "이 영상은 Tripo의 후원을 받았으며, Tripo 사용법과 AI 모델링 과정을 다룹니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev",
+      "AI"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Win a free ticket to the AI Gamechangers Summit in London",
+    "translated_title": "AI Gamechangers Summit 런던 무료 티켓 증정 이벤트",
+    "link": "https://aigamechangers.substack.com/p/win-a-free-ticket-to-the-ai-gamechangers",
+    "date": "2026-12-19",
+    "summary": [
+      "AI Gamechangers Summit 런던 무료 티켓 10매 증정합니다.",
+      "이벤트는 Substack 구독자 전용이며, 2027년 1월 18일에 바비칸 센터에서 개최됩니다.",
+      "AI Gamechangers는 게임 산업 리더들과 생성형 AI의 영향에 대해 인터뷰합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "AI"
+    ],
+    "source": "AI Gamechangers"
+  },
+  {
     "title": "How Elm Park Labs used AI to put experts in charge of VR training",
     "translated_title": "Elm Park Labs, AI로 전문가가 VR 교육을 직접 관리하도록 구현",
     "link": "https://unity.com/blog/elm-park-labs-vr-training",
@@ -462,22 +529,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-    "translated_title": "DeepSeek의 새로운 AI: 정말 미쳤습니다",
-    "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-    "date": "2026-12-16",
-    "summary": [
-      "DeepSeek V4.1 Flash 1214 AI 모델이 공개되었습니다.",
-      "이 AI 모델의 성능이나 특징에 대한 자세한 내용이 '미쳤다'고 표현될 정도로 놀랍다는 것을 암시합니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -506,6 +557,22 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "translated_title": "DeepSeek의 새로운 AI: 정말 미쳤습니다",
+    "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+    "date": "2026-12-16",
+    "summary": [
+      "DeepSeek V4.1 Flash 1214 AI 모델이 공개되었습니다.",
+      "이 AI 모델의 성능이나 특징에 대한 자세한 내용이 '미쳤다'고 표현될 정도로 놀랍다는 것을 암시합니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
   },
   {
     "title": "Panic lowers price of Playdate to $199",
@@ -642,22 +709,6 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
-    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-    "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
-    "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-    "date": "2026-12-15",
-    "summary": [
-      "OpenAI의 최신 모델인 GPT 6.3 Astra에 대한 시스템 카드가 공개되었습니다.",
-      "일부 소셜 미디어 반응은 이 모델의 통제 가능성에 대한 우려를 시사하고 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "Research"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
     "title": "Lyria 4: Evolving music generation into co-production",
     "translated_title": "Lyria 4: 음악 생성을 협업 프로덕션으로 발전시키다",
     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -701,6 +752,22 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Google DeepMind News"
+  },
+  {
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
+    "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+    "date": "2026-12-15",
+    "summary": [
+      "OpenAI의 최신 모델인 GPT 6.3 Astra에 대한 시스템 카드가 공개되었습니다.",
+      "일부 소셜 미디어 반응은 이 모델의 통제 가능성에 대한 우려를 시사하고 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "Two Minute Papers"
   },
   {
     "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
@@ -934,6 +1001,22 @@ const allArticlesData = [
       "News"
     ],
     "source": "OpenAI News"
+  },
+  {
+    "title": "\"Without AI I would never be able to do a thing that I believed in\"",
+    "translated_title": "AI 없이는 꿈꿔왔던 일을 전혀 할 수 없었을 거예요",
+    "link": "https://aigamechangers.substack.com/p/without-ai-i-would-never-be-able",
+    "date": "2026-12-14",
+    "summary": [
+      "AI 없이 코딩이나 아트 경험이 없던 사람이 \"Escape From Chronos\"라는 게임을 개발한 사례 소개.",
+      "Claude와 Hugging Face를 활용하여 게임의 코드와 아트를 생성하고, 개발자는 디렉팅, 큐레이션, 편집에 집중.",
+      "AI 아트의 상업적 활용에 대한 현실적인 조언과 성공 및 한계점 공유."
+    ],
+    "tags": [
+      "GameDev",
+      "AI"
+    ],
+    "source": "AI Gamechangers"
   },
   {
     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
@@ -4566,83 +4649,5 @@ const allArticlesData = [
       "Tutorial"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "translated_title": "Amplitude, OpenAI로 1~2일 만에 제품 개선을 배포하는 방법",
-    "link": "https://openai.com/business/customer-stories/amplitude",
-    "date": "2026-11-12",
-    "summary": [
-      "Amplitude의 AI 에이전트 Wave는 OpenAI 모델 기반으로 제품 개선 사항을 식별합니다.",
-      "Wave는 코딩 에이전트를 통해 변경 사항 배포를 지원합니다.",
-      "제품 개선의 영향을 측정하는 기능도 제공합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "translated_title": "Codex 활용으로 개발팀 역량 강화, Gondola 매출 2배 달성",
-    "link": "https://openai.com/business/customer-stories/gondola",
-    "date": "2026-11-12",
-    "summary": [
-      "Codex 도입으로 리드 엔지니어 생산성 50% 향상",
-      "ChatGPT를 활용해 일상 업무 간소화",
-      "Gondola, 팀 역량 강화로 매출 2배 성장"
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "translated_title": "Holiday Extras, Codex로 구축할 수 있는 새로운 가능성을 모색하다",
-    "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "date": "2026-11-12",
-    "summary": [
-      "Holiday Extras는 Codex를 활용하여 고객 경험을 개선하고 있습니다.",
-      "이를 통해 앱 품질 향상, 예약 전환율 증대, 새로운 성장 기회를 창출하고 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "One in three developers say they've been laid off within the last two years",
-    "translated_title": "개발자 3명 중 1명, 지난 2년간 해고 경험",
-    "link": "https://www.gamedeveloper.com/business/one-in-three-developers-have-been-laid-off-within-the-last-two-years",
-    "date": "2026-11-12",
-    "summary": [
-      "최근 2년간 개발자의 34%가 해고를 경험했다고 응답했습니다.",
-      "이는 'State of the Industry' 설문 조사 결과입니다."
-    ],
-    "tags": [
-      "Research",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin &amp; Imran Khan",
-    "translated_title": "2026년 게임 산업 현황 설문조사, 두 번째도 가능하다! (feat. Beth Elderkin & Imran Khan)",
-    "link": "https://www.gamedeveloper.com/business/a-second-2026-state-of-the-game-industry-survey-it-can-happen-ft-beth-elderkin-imran-khan",
-    "date": "2026-11-12",
-    "summary": [
-      "GameDeveloper.com 팟캐스트 보너스 에피소드에서 GDC 페스티벌 오브 게이밍의 두 번째 '게임 산업 현황' 보고서를 다룹니다.",
-      "새로운 데이터와 함께 게임 개발 세계에 대한 심층적인 내용을 살펴봅니다."
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
   }
 ];
