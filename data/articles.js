@@ -30,6 +30,117 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "translated_title": "DFlash2 드래프터로 노트북 및 휴대폰에서 LFM3 속도 최대 4.5배 향상",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "date": "2026-12-21",
+    "summary": [
+      "DFlash2 드래프터가 LFM3 성능을 최대 4.5배 향상시킵니다.",
+      "이 기술은 노트북과 휴대폰 기기에서 LFM3 속도를 개선하는 데 사용됩니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "translated_title": "프롬프트에서 행동으로: Isaac Sim 및 Jetson Orin Nano에서 Microduck의 에이전트 제어",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-21",
+    "summary": [
+      "Isaac Sim 및 Jetson Orin Nano 환경에서 \"Microduck\"을 에이전트 방식으로 제어합니다.",
+      "텍스트 프롬프트(명령)를 입력받아 Microduck의 실제 행동으로 구현하는 기술을 다룹니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "translated_title": "OpenAI Voyager 소개",
+    "link": "https://openai.com/index/voyager",
+    "date": "2026-12-21",
+    "summary": [
+      "OpenAI Voyager는 AI 역량의 다음 도약을 기업 및 연구자에게 제공하는 프로그램입니다.",
+      "오래된 문제를 해결하고 이전에는 불가능했던 결과를 달성하도록 돕습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "translated_title": "GPT-Ada, 물리학자들이 수십 년 된 난제 해결에 기여",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21",
+    "summary": [
+      "GPT-Ada를 활용하여 가속 우주를 모델링하는 데 진전을 이루었습니다.",
+      "표준 모델 실시간 시뮬레이션에 한 걸음 더 다가섰습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "The next generation of game development",
+    "translated_title": "차세대 게임 개발의 미래",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21",
+    "summary": [
+      "OpenAI는 GPT-Ada를 활용해 2주 만에 두 개의 게임을 개발했습니다.",
+      "CRITTERZ는 영화 제작자와 협력하여 개발되었으며, Bite Size Town은 처음부터 구축되었습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "translated_title": "Hebbia, GPT-6.3로 40% 더 적은 단계로 올바른 답을 찾다",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "2026-12-21",
+    "summary": [
+      "Hebbia는 GPT-6.3 Astra를 사용하여 업무 효율성을 높입니다.",
+      "데이터 분석에 소요되는 시간을 줄이고 결과 해석에 집중할 수 있게 합니다.",
+      "40% 더 적은 단계로 정확한 결과를 도출합니다."
+    ],
+    "tags": [
+      "AI",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "translated_title": "Daybreak에서 GPT-6.2 Cyber 및 사이버 보안 모델 공개",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "2026-12-21",
+    "summary": [
+      "OpenAI의 새로운 사이버 보안 모델 GPT-6.2 Cyber 소개",
+      "취약점 연구 및 바이너리 역공학에 특화",
+      "Daybreak Red를 통해 조기 액세스 제공"
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "I Rebuilt My MMO’s Mining With AI. Can We Fix Combat Live in Unreal?",
     "translated_title": "AI로 MMO 채광 시스템을 재구축했습니다. 언리얼 엔진에서 실시간 전투도 고칠 수 있을까요?",
     "link": "https://www.youtube.com/watch?v=W_ZdQXmNt0E",
@@ -174,6 +285,22 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "translated_title": "가장 뛰어난 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-18",
+    "summary": [
+      "Qwen4 모델을 위한 최적의 하네스 어댑터를 소개합니다.",
+      "단일 LoRA 어댑터를 사용하여 효율적인 에이전트 코딩을 지원합니다.",
+      "다양한 추론 수준에서 성능을 향상시킵니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
     "title": "My Secret AI Setup Fixes Viewer Bugs in Unity",
     "translated_title": "제가 시청자 버그를 유니티에서 수정하는 비밀 AI 설정 공개",
     "link": "https://www.youtube.com/watch?v=8hQowlL1Nnw",
@@ -198,22 +325,6 @@ const allArticlesData = [
     "summary": [
       "NVIDIA Nemotron 3.5는 아랍어 음성을 텍스트로 변환하는 데 사용됩니다.",
       "프롬프트 언어(Prompt Language)가 아랍어 ASR 성능에 영향을 미칩니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "translated_title": "가장 뛰어난 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "date": "2026-12-18",
-    "summary": [
-      "Qwen4 모델을 위한 최적의 하네스 어댑터를 소개합니다.",
-      "단일 LoRA 어댑터를 사용하여 효율적인 에이전트 코딩을 지원합니다.",
-      "다양한 추론 수준에서 성능을 향상시킵니다."
     ],
     "tags": [
       "Research",
@@ -529,6 +640,22 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "translated_title": "DeepSeek의 새로운 AI: 정말 미쳤습니다",
+    "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+    "date": "2026-12-16",
+    "summary": [
+      "DeepSeek V4.1 Flash 1214 AI 모델이 공개되었습니다.",
+      "이 AI 모델의 성능이나 특징에 대한 자세한 내용이 '미쳤다'고 표현될 정도로 놀랍다는 것을 암시합니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -557,22 +684,6 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Google DeepMind News"
-  },
-  {
-    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-    "translated_title": "DeepSeek의 새로운 AI: 정말 미쳤습니다",
-    "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-    "date": "2026-12-16",
-    "summary": [
-      "DeepSeek V4.1 Flash 1214 AI 모델이 공개되었습니다.",
-      "이 AI 모델의 성능이나 특징에 대한 자세한 내용이 '미쳤다'고 표현될 정도로 놀랍다는 것을 암시합니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
   },
   {
     "title": "Panic lowers price of Playdate to $199",
@@ -709,6 +820,22 @@ const allArticlesData = [
     "source": "Hugging Face - Blog"
   },
   {
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
+    "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+    "date": "2026-12-15",
+    "summary": [
+      "OpenAI의 최신 모델인 GPT 6.3 Astra에 대한 시스템 카드가 공개되었습니다.",
+      "일부 소셜 미디어 반응은 이 모델의 통제 가능성에 대한 우려를 시사하고 있습니다."
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Research"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Lyria 4: Evolving music generation into co-production",
     "translated_title": "Lyria 4: 음악 생성을 협업 프로덕션으로 발전시키다",
     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -752,22 +879,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Google DeepMind News"
-  },
-  {
-    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-    "translated_title": "OpenAI의 GPT 6.3 Astra, 통제하기 더 어려워지나?",
-    "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-    "date": "2026-12-15",
-    "summary": [
-      "OpenAI의 최신 모델인 GPT 6.3 Astra에 대한 시스템 카드가 공개되었습니다.",
-      "일부 소셜 미디어 반응은 이 모델의 통제 가능성에 대한 우려를 시사하고 있습니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "Research"
-    ],
-    "source": "Two Minute Papers"
   },
   {
     "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
@@ -4539,115 +4650,5 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "DeepMind’s AI Just Did The Impossible",
-    "translated_title": "딥마인드의 AI, 불가능을 해내다",
-    "link": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-    "date": "2026-11-12",
-    "summary": [
-      "딥마인드, AI 모델 AlphaProof Code 발표",
-      "AI가 코드의 형식 검증을 수행하는 혁신적인 연구"
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "Introducing Gemini 4 Hydrogen",
-    "translated_title": "Gemini 4 Hydrogen 소개",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "date": "2026-11-12",
-    "summary": [
-      "Gemini 4 Hydrogen이 공개되었습니다.",
-      "기술적인 혁신에 대한 내용이 담겨 있습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Rules, states, and win conditions in video games: a guide",
-    "translated_title": "비디오 게임의 규칙, 상태, 승리 조건: 가이드",
-    "link": "https://unity.com/blog/video-game-rules-states-win-conditions",
-    "date": "2026-11-12",
-    "summary": [
-      "게임 규칙, 상태, 승패 조건을 이해합니다.",
-      "간단한 예시와 5단계 정의 방법을 제공합니다.",
-      "게임 개발 전 자신만의 규칙을 정의하는 방법을 배웁니다."
-    ],
-    "tags": [
-      "Unity",
-      "Tutorial",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "translated_title": "LLMON: LLM 네이티브 마크업 언어, 이제 Granite 4.1 3B 및 8B에서 지원",
-    "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "date": "2026-11-12",
-    "summary": [
-      "LLMON은 LLM을 위한 새로운 마크업 언어입니다.",
-      "LLMON이 Granite 4.1 모델(3B 및 8B)에 통합되었습니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Tripwire Interactive lays off workers after announcing new publishing initiative",
-    "translated_title": "Tripwire Interactive, 신규 퍼블리싱 사업 발표 후 직원 해고",
-    "link": "https://www.gamedeveloper.com/business/tripwire-interactive-layoffs-come-after-announcing-new-publishing-initiative",
-    "date": "2026-11-12",
-    "summary": [
-      "Killing Floor 개발사인 Tripwire Interactive가 36명의 직원을 해고했습니다.",
-      "해고는 몇 년 전 공동 창업자가 '좌파 세력'에 의해 축출된 것에 대한 보복이라는 주장이 나왔습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "GenAI-using developers say they mostly employ it for 'research and brainstorming'",
-    "translated_title": "GenAI 활용 개발자들, 주로 '리서치 및 브레인스토밍'에 사용한다고 밝혀",
-    "link": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-",
-    "date": "2026-11-12",
-    "summary": [
-      "최근 설문 조사 결과, 개발자들은 생성형 AI를 주로 리서치 및 브레인스토밍에 활용하는 것으로 나타났습니다.",
-      "AI로 생성된 코드는 업계 전문가들이 생성형 AI를 사용하는 세 번째로 일반적인 사례로 집계되었습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "translated_title": "3D 생성 모델을 위한 궁극의 파인튜닝 가이드",
-    "link": "https://huggingface.co/blog/3d-lora-finetuning",
-    "date": "2026-11-12",
-    "summary": [
-      "3D 생성 모델 파인튜닝의 핵심 개념 및 절차 설명",
-      "효과적인 파인튜닝을 위한 실질적인 팁과 권장 사항 제공",
-      "결과물 개선을 위한 고급 기술 및 고려 사항 소개"
-    ],
-    "tags": [
-      "AI",
-      "Tutorial"
-    ],
-    "source": "Hugging Face - Blog"
   }
 ];
