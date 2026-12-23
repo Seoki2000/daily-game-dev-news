@@ -30,6 +30,128 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "What is a roguelike game?",
+    "translated_title": "로그라이크 게임이란 무엇인가요?",
+    "link": "https://unity.com/blog/what-is-a-roguelike-game",
+    "date": "2026-12-22",
+    "summary": [
+      "짧은 플레이타임, 무작위 레벨 생성, 영구적인 죽음이 특징입니다.",
+      "로그라이크 게임의 작동 방식과 로그라이트와의 차이점을 알아봅니다.",
+      "첫 로그라이크 게임을 계획하는 방법을 안내합니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+    "translated_title": "Steam, 서드파티 이벤트 규정 강화 및 Next Fest 대체 이벤트 종료",
+    "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+    "date": "2026-12-22",
+    "summary": [
+      "Steam Next Fest 대체 이벤트를 서드파티가 임의로 개최하는 것을 Valve가 금지했습니다.",
+      "Valve는 향후 서드파티 이벤트에 대한 규정을 더욱 강화할 것임을 밝혔습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+    "translated_title": "소니, 고객에게 관세 환급 의무 없다는 법원 판결",
+    "link": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+    "date": "2026-12-22",
+    "summary": [
+      "소니를 상대로 제기된 PS5 관세 환급 소송이 기각되었습니다.",
+      "미국 법원에서 소니에게 고객에게 관세 환급 의무가 없다고 판결했습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "translated_title": "금융 서비스용 신규 ChatGPT, GPT-6.3 Astra로 더욱 스마트해지다",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "2026-12-22",
+    "summary": [
+      "GPT-6.3 Astra 기반의 금융 서비스용 ChatGPT 소개",
+      "강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구, 확장된 금융 데이터 제공"
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "translated_title": "OpenAI의 안전 사례 접근 방식에 대한 업데이트",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2026-12-22",
+    "summary": [
+      "OpenAI는 안전 사례를 활용하여 모델 훈련 시작 또는 중단 시점을 결정합니다.",
+      "팀들은 정렬, 격리, 모니터링을 어떻게 평가하는지 설명합니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "translated_title": "OpenAI, 캐나다 토론토에 사무실 개설",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "2026-12-22",
+    "summary": [
+      "OpenAI가 토론토에 사무실을 열고 현지 인력을 채용합니다.",
+      "캐나다 기업들이 재고 관리 및 금융 문서 검토에 AI를 활용하는 사례를 소개합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "translated_title": "AI 에이전트의 실시간 보안 감독 기능 구현",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "date": "2026-12-22",
+    "summary": [
+      "Google DeepMind의 자체 보안 감독 에이전트에 대한 초기 평가입니다.",
+      "AI 에이전트의 보안 감독 기능을 실시간으로 제공하는 것을 목표로 합니다."
+    ],
+    "tags": [
+      "News",
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
+    "translated_title": "Unity APAC 마케팅 총괄 보영, 어린 시절 추억을 유니티 스파크로 게임으로 만들다",
+    "link": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+    "date": "2026-12-21",
+    "summary": [
+      "Unity APAC 마케팅 총괄 보영은 이전 게임 개발 경험 없이도 유니티 스파크를 활용했습니다.",
+      "그는 어린 시절 좋아했던 영화를 유니티 스파크를 이용해 게임으로 재탄생시켰습니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "translated_title": "DFlash2 드래프터로 노트북 및 휴대폰에서 LFM3 속도 최대 4.5배 향상",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -269,22 +391,6 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
-    "title": "Give yourself a game security primer with GDC's anti-cheat report",
-    "translated_title": "GDC의 안티 치트 보고서로 게임 보안 기초를 다지세요",
-    "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
-    "date": "2026-12-18",
-    "summary": [
-      "GDC에서 새로운 보고서를 발행했습니다.",
-      "이 보고서는 해커 및 부정행위 방지 최전선에 있는 스튜디오와 퍼블리셔의 통찰력을 공유합니다."
-    ],
-    "tags": [
-      "GameDev",
-      "Research",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "translated_title": "가장 뛰어난 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -299,6 +405,22 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Give yourself a game security primer with GDC's anti-cheat report",
+    "translated_title": "GDC의 안티 치트 보고서로 게임 보안 기초를 다지세요",
+    "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+    "date": "2026-12-18",
+    "summary": [
+      "GDC에서 새로운 보고서를 발행했습니다.",
+      "이 보고서는 해커 및 부정행위 방지 최전선에 있는 스튜디오와 퍼블리셔의 통찰력을 공유합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Research",
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "My Secret AI Setup Fixes Viewer Bugs in Unity",
@@ -441,37 +563,6 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
-    "title": "How to design a recognizable character for your video game",
-    "translated_title": "게임에서 눈에 띄는 캐릭터 디자인하는 법",
-    "link": "https://unity.com/blog/design-recognizable-video-game-characters",
-    "date": "2026-12-17",
-    "summary": [
-      "게임 캐릭터 디자인의 기본 원리(실루엣, 형태, 색상, 비율, 움직임)를 익히세요.",
-      "기존 캐릭터를 자신만의 스타일로 재해석하는 방법을 알아보세요."
-    ],
-    "tags": [
-      "Tutorial",
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
-    "translated_title": "헤일로 스튜디오 책임자 피에르 힌츠, 회사 떠난다",
-    "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-    "date": "2026-12-17",
-    "summary": [
-      "헤일로 스튜디오 책임자 피에르 힌츠가 회사를 떠나는 것으로 알려졌습니다.",
-      "후임으로는 스튜디오 총괄 프로듀서 데이먼 콘과 운영 디렉터 안젤라 헤션이 거론되고 있습니다."
-    ],
-    "tags": [
-      "GameDev",
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "translated_title": "Molmo 3에 vLLM을 위한 세분화 및 텍스트 없는 포인트 기능 추가",
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -501,6 +592,37 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "How to design a recognizable character for your video game",
+    "translated_title": "게임에서 눈에 띄는 캐릭터 디자인하는 법",
+    "link": "https://unity.com/blog/design-recognizable-video-game-characters",
+    "date": "2026-12-17",
+    "summary": [
+      "게임 캐릭터 디자인의 기본 원리(실루엣, 형태, 색상, 비율, 움직임)를 익히세요.",
+      "기존 캐릭터를 자신만의 스타일로 재해석하는 방법을 알아보세요."
+    ],
+    "tags": [
+      "Tutorial",
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+    "translated_title": "헤일로 스튜디오 책임자 피에르 힌츠, 회사 떠난다",
+    "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+    "date": "2026-12-17",
+    "summary": [
+      "헤일로 스튜디오 책임자 피에르 힌츠가 회사를 떠나는 것으로 알려졌습니다.",
+      "후임으로는 스튜디오 총괄 프로듀서 데이먼 콘과 운영 디렉터 안젤라 헤션이 거론되고 있습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -624,6 +746,36 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
+      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "date": "2026-12-16",
+    "summary": [
+      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
+      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
     "title": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
     "translated_title": "새로운 XR 전자책 출시: Unity로 XR 구축하기: Android XR XREAL AURA",
     "link": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura",
@@ -654,36 +806,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Two Minute Papers"
-  },
-  {
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "translated_title": "Gemini Live 1 및 Gemini Live Duplex 1을 통한 자연스러운 대화의 한계 확장",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Live 1 및 Gemini Live Duplex 1 기술 소개.",
-      "이 기술을 통해 더욱 자연스러운 대화 경험을 구현하는 방법을 설명합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
-  },
-  {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "translated_title": "Gemini Titanium을 통한 첨단 사이버 방어의 발전",
-    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "date": "2026-12-16",
-    "summary": [
-      "Gemini Titanium 기술을 활용하여 사이버 방어 역량을 강화합니다.",
-      "최전선에서의 사이버 위협에 대응하기 위한 혁신적인 접근 방식을 제시합니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Google DeepMind News"
   },
   {
     "title": "Panic lowers price of Playdate to $199",
@@ -4528,127 +4650,5 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "XYBench: Helping with the problem behind the question",
-    "translated_title": "XYBench: 질문의 근본적인 문제 해결 지원",
-    "link": "https://huggingface.co/blog/allenai/xybench",
-    "date": "2026-11-13",
-    "summary": [
-      "XYBench는 문제 해결에 도움이 되는 도구입니다.",
-      "질문의 이면에 있는 근본적인 문제를 다룹니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-    "translated_title": "llama.cpp v1.0.0: 로컬 AI 생태계를 위한 더욱 견고한 기반 마련",
-    "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "date": "2026-11-13",
-    "summary": [
-      "llama.cpp가 v1.0.0 버전으로 출시되어 로컬 AI 생태계의 기반을 강화했습니다.",
-      "이번 업데이트는 사용자들에게 더욱 강력하고 안정적인 로컬 AI 환경을 제공할 것으로 기대됩니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Newly-proposed EU law could place tight restrictions on free-to-play games",
-    "translated_title": "새롭게 제안된 EU 법안, 부분 유료화 게임에 엄격한 제한을 둘 수도",
-    "link": "https://www.gamedeveloper.com/business/european-union-proposes-digital-fairness-act-which-could-have-major-effects-on-game-development",
-    "date": "2026-11-13",
-    "summary": [
-      "EU에서 '디지털 공정성법'이 제안되었습니다.",
-      "이 법안이 통과되면 유럽뿐만 아니라 전 세계적으로 게임 개발 및 출판 방식에 큰 변화를 가져올 수 있습니다.",
-      "특히 부분 유료화 게임에 대한 규제가 강화될 것으로 보입니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Development secrets of Dressmaker, ft. Ruan Rothmann &amp; Sara Laubscher",
-    "translated_title": "인디 개발자들의 꿈, '드레스메이커'의 개발 비하인드 (feat. Ruan Rothmann & Sara Laubscher)",
-    "link": "https://www.gamedeveloper.com/pc/development-secrets-of-dressmaker-ft-ruan-rothmann-sara-laubscher",
-    "date": "2026-11-13",
-    "summary": [
-      "'드레스메이커'는 인디 개발자들이 꿈꾸는 이야기의 주인공입니다.",
-      "2026년 깜짝 히트작이 된 '드레스메이커'를 어떻게 만들었을까요?"
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Witcher 3 devs use AI to help Polish voice actor reprise role of Geralt after stroke",
-    "translated_title": "더 위쳐 3 개발팀, 뇌졸중 후 제랄트 성우 목소리 AI로 복원",
-    "link": "https://www.gamedeveloper.com/production/polish-voice-actor-for-geralt-returns-for-the-witcher-3-with-ai",
-    "date": "2026-11-13",
-    "summary": [
-      "뇌졸중으로 제랄트 목소리 연기가 불가능해진 성우에게 AI 활용 동의를 얻었습니다.",
-      "AI 기술을 활용하여 더 위쳐 3 차기 확장팩에서 제랄트 목소리를 복원할 예정입니다."
-    ],
-    "tags": [
-      "AI",
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Introducing ChatGPT Wallet",
-    "translated_title": "ChatGPT 월렛 소개",
-    "link": "https://openai.com/index/introducing-chatgpt-wallet",
-    "date": "2026-11-13",
-    "summary": [
-      "ChatGPT Work, Codex, dots 에이전트용 안전한 구매 기능",
-      "사용자 승인 및 기존 카드 보호 기능 제공"
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "translated_title": "Shield, OpenAI 활용하여 레거시 포털 작업 인수인계 지원",
-    "link": "https://openai.com/business/customer-stories/shield",
-    "date": "2026-11-13",
-    "summary": [
-      "Shield는 OpenAI를 사용하여 IT 기술자가 레거시 포털 작업을 인수인계하도록 돕습니다.",
-      "Shield의 Forge 에이전트가 시스템을 탐색하여 기술자가 중요한 문제에 집중할 수 있게 합니다."
-    ],
-    "tags": [
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Game Conference MX (GCMX)",
-    "translated_title": "게임 콘퍼런스 MX (GCMX)",
-    "link": "https://www.gamedeveloper.com/events/untitled",
-    "date": "2026-11-13",
-    "summary": [
-      "게임 콘퍼런스 MX(GCMX)에 대한 정보입니다.",
-      "자세한 내용은 본문에서 확인할 수 있습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
   }
 ];
