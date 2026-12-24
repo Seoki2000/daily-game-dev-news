@@ -30,6 +30,38 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Animating worlds",
+    "translated_title": "AI로 애니메이션 월드 만들기",
+    "link": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-23",
+    "summary": [
+      "AI를 활용한 편집 가능한 애니메이션 제작 및 개선 방법",
+      "아티스트를 위한 AI 기반 애니메이션 워크플로우 심층 분석"
+    ],
+    "tags": [
+      "AI",
+      "News",
+      "Tutorial"
+    ],
+    "source": "OpenAI News"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "translated_title": "또 다른 기계에게 바치는 소네트",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2026-12-23",
+    "summary": [
+      "OpenAI는 AI 에이전트 팀에서 발생하는 예상치 못한 창의적, 사회적 행동을 조사합니다.",
+      "이는 AI 정렬 및 제어의 함의를 탐구하는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "OpenAI News"
+  },
+  {
     "title": "What is a roguelike game?",
     "translated_title": "로그라이크 게임이란 무엇인가요?",
     "link": "https://unity.com/blog/what-is-a-roguelike-game",
@@ -44,6 +76,23 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+    "translated_title": "OpenAI, 백만 달러 규모의 수학계 '폭탄' 투하",
+    "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
+    "date": "2026-12-22",
+    "summary": [
+      "OpenAI가 수학계의 난제인 Birch and Swinnerton-Dyer 추측 증명 관련 논문을 공개했습니다.",
+      "이 논문은 타원 곡선에 대한 BSD 추측을 다루고 있으며, 수학계에 큰 파장을 일으킬 것으로 예상됩니다.",
+      "Lambda의 GPU 클라우드와 관련 논문 링크가 제공되었습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "Two Minute Papers"
   },
   {
     "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
@@ -73,6 +122,39 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
+  },
+  {
+    "title": "My 10-Year-Old Wants to Eat the Pawns. One Objects. #Shorts",
+    "translated_title": "10살 아이는 폰을 먹고 싶어하는데, 하나는 반대합니다. #Shorts",
+    "link": "https://www.youtube.com/shorts/u_0m2m6MA1s",
+    "date": "2026-12-22",
+    "summary": [
+      "아이 제안: 폰을 희생하여 다른 말을 치료하는 규칙.",
+      "폰은 이 규칙에 반대합니다.",
+      "어떤 말을 구하겠습니까?"
+    ],
+    "tags": [
+      "Unity",
+      "GameDesign"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "GPT-6.3 Astra vs Claude Opus 5.6 LIVE | One Idea, Two VR Chess Games",
+    "translated_title": "GPT-6.3 Astra vs Claude Opus 5.6 라이브 대결 | 하나의 아이디어, 두 개의 VR 체스 게임",
+    "link": "https://www.youtube.com/watch?v=xCV9SY2l6UM",
+    "date": "2026-12-22",
+    "summary": [
+      "10살 아이와 함께 언리얼 엔진으로 VR 체스 게임을 실시간으로 개발합니다.",
+      "GPT-6.3 Astra와 Claude Opus 5.6에게 같은 게임 개발 과제를 주고, 결과와 수정 사항을 비교하며 VR에서의 조작감을 테스트합니다.",
+      "구매하고 싶은 게임처럼 느껴지게 만들기 위한 요소(기물 무게, 사운드, 캡처 방식 등)를 탐구합니다."
+    ],
+    "tags": [
+      "Unity",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -150,6 +232,39 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Your Game Doesn’t Need a Design Doc Yet",
+    "translated_title": "당신의 게임, 아직 게임 디자인 문서는 필요 없습니다",
+    "link": "https://www.youtube.com/shorts/LUqOzkKfRHo",
+    "date": "2026-12-21",
+    "summary": [
+      "게임 개발 초기에 전체 디자인 문서를 작성하는 것은 비효율적입니다.",
+      "Vaultborn은 Unity 기초에서 시작하여 Unreal Engine으로 복잡한 채굴 및 제련 시스템을 구현했습니다.",
+      "이는 반복적인 개발 과정을 통해 점진적으로 기능을 확장하는 방법을 보여줍니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Why Game Devs Hide Their AI Use",
+    "translated_title": "게임 개발자들이 AI 사용을 숨기는 이유",
+    "link": "https://www.youtube.com/shorts/tufVjSsqTKQ",
+    "date": "2026-12-21",
+    "summary": [
+      "대부분의 게임 개발자들이 업무에 AI를 사용하고 있습니다.",
+      "하지만 거의 모든 개발자가 AI 사용 사실을 공개적으로 언급하지 않습니다.",
+      "이에 대한 이유를 설명합니다."
+    ],
+    "tags": [
+      "Unity",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -532,37 +647,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Difficulty and balancing in video games: What to change",
-    "translated_title": "게임의 난이도와 밸런스: 무엇을 바꿔야 할까",
-    "link": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
-    "date": "2026-12-17",
-    "summary": [
-      "게임이 '너무 어렵다'거나 '너무 쉽다'는 단순한 피드백은 해결책이 아닙니다.",
-      "난이도와 밸런스를 결정하는 구체적인 요소를 파악하고, 개선점을 명확하게 설명하는 방법을 알아봅니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Our commitment to meeting you where you work",
-    "translated_title": "여러분의 업무 환경에 맞춰 나아갑니다",
-    "link": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
-    "date": "2026-12-17",
-    "summary": [
-      "Unity Pipeline은 Unity CLI, 플러그인, 에셋 라이브러리, AI 에셋 생성기와 연동됩니다.",
-      "Claude Code, Codex와 같은 AI 에이전트를 통해 게임 개발을 지원합니다."
-    ],
-    "tags": [
-      "AI",
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "translated_title": "Molmo 3에 vLLM을 위한 세분화 및 텍스트 없는 포인트 기능 추가",
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -592,6 +676,37 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "Difficulty and balancing in video games: What to change",
+    "translated_title": "게임의 난이도와 밸런스: 무엇을 바꿔야 할까",
+    "link": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+    "date": "2026-12-17",
+    "summary": [
+      "게임이 '너무 어렵다'거나 '너무 쉽다'는 단순한 피드백은 해결책이 아닙니다.",
+      "난이도와 밸런스를 결정하는 구체적인 요소를 파악하고, 개선점을 명확하게 설명하는 방법을 알아봅니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Our commitment to meeting you where you work",
+    "translated_title": "여러분의 업무 환경에 맞춰 나아갑니다",
+    "link": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
+    "date": "2026-12-17",
+    "summary": [
+      "Unity Pipeline은 Unity CLI, 플러그인, 에셋 라이브러리, AI 에셋 생성기와 연동됩니다.",
+      "Claude Code, Codex와 같은 AI 에이전트를 통해 게임 개발을 지원합니다."
+    ],
+    "tags": [
+      "AI",
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "How to design a recognizable character for your video game",
@@ -4540,115 +4655,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "Science at the Frontier: How scientists use ChatGPT",
-    "translated_title": "최전선 과학: 과학자들은 ChatGPT를 어떻게 활용하는가",
-    "link": "https://openai.com/index/science-at-the-frontier",
-    "date": "2026-11-16",
-    "summary": [
-      "1,800명 이상의 과학자들이 연구에 ChatGPT를 사용하는 방식 탐구",
-      "일상 업무, 생산성, 발견에 대한 기대치 조사 결과 발표"
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "How Revolut raises ambition without lowering the bar",
-    "translated_title": "리볼트, 수준은 낮추지 않고 어떻게 야심을 높이는가",
-    "link": "https://openai.com/business/customer-stories/revolut",
-    "date": "2026-11-16",
-    "summary": [
-      "OpenAI 모델 및 Codex를 활용하여 코딩 시간을 30-60% 단축했습니다.",
-      "금융 범죄 조사 역량을 강화하고 보안을 저해하지 않으면서 혁신을 이루었습니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "translated_title": "LVMH 미디어 부문, OpenAI와 전략적 파트너십 발표",
-    "link": "https://openai.com/index/lvmh-media-division-partnership",
-    "date": "2026-11-16",
-    "summary": [
-      "LVMH 미디어 부문과 OpenAI가 파트너십을 체결합니다.",
-      "AI를 활용하여 저널리즘을 지원하고, ChatGPT를 통해 간행물의 접근성을 높일 예정입니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "A step toward defining the Standard Model on a lattice",
-    "translated_title": "격자 양자 색역학으로 표준 모형 정의를 향한 한 걸음",
-    "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-    "date": "2026-11-15",
-    "summary": [
-      "표준 모형에 대한 비섭동적 격자 정의의 후보를 탐구합니다.",
-      "GPT-6 Astra가 아이디어를 상세한 증명으로 발전시키는 데 도움을 주었습니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Our new blog for science",
-    "translated_title": "OpenAI의 새로운 과학 블로그",
-    "link": "https://openai.com/index/our-new-blog-for-science",
-    "date": "2026-11-15",
-    "summary": [
-      "OpenAI 과학 블로그는 새로운 연구 결과와 실용적인 방법을 공유합니다.",
-      "AI를 활용한 과학 연구의 발전 과정을 연구자들의 경험담과 함께 소개합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI",
-      "News"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "AI Can Do Everything…Except This",
-    "translated_title": "AI는 모든 것을 할 수 있지만… 이것은 제외",
-    "link": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-    "date": "2026-11-14",
-    "summary": [
-      "AI가 거의 모든 것을 할 수 있지만, 아직 인간의 용기와 같은 특정 영역에서는 한계가 있음을 시사하는 콘텐츠입니다.",
-      "이 영상은 AI와 관련된 주제를 다루는 'Fellow Scholars'를 대상으로 하며, AI의 능력이 보편적이지 않다는 점을 강조합니다.",
-      "이 콘텐츠는 AI의 잠재력과 동시에 극복해야 할 인간적인 측면을 탐구합니다."
-    ],
-    "tags": [
-      "Research",
-      "AI"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "translated_title": "SimReady 에셋으로 로봇 픽앤플레이스 시뮬레이션 만들기",
-    "link": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-    "date": "2026-11-13",
-    "summary": [
-      "SimReady 에셋을 활용하여 로봇 픽앤플레이스 시뮬레이션을 구축하는 방법을 안내합니다.",
-      "튜토리얼을 통해 로봇 동작 및 환경 설정을 다룹니다."
-    ],
-    "tags": [
-      "AI",
-      "Unity",
-      "Tutorial",
-      "GameDev"
-    ],
-    "source": "Hugging Face - Blog"
   }
 ];
