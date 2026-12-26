@@ -30,6 +30,37 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "translated_title": "딥씨크의 새로운 AI: 정말 미쳤습니다",
+    "link": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+    "date": "2026-12-24",
+    "summary": [
+      "딥씨크가 새로운 AI 모델을 출시했습니다.",
+      "해당 AI의 성능이 매우 뛰어나 \"미쳤다\"고 표현될 정도입니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+    "translated_title": "OpenAI의 AI, 백만 달러짜리 수학 문제에 도전하다",
+    "link": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+    "date": "2026-12-24",
+    "summary": [
+      "OpenAI의 AI가 백만 달러 상금의 수학 문제 해결에 나섰습니다.",
+      "AI는 복잡한 수학적 난제 해결 능력을 시험받았습니다."
+    ],
+    "tags": [
+      "Research",
+      "News",
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
     "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
     "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
@@ -93,6 +124,23 @@ const allArticlesData = [
     "source": "Unity Blog RSS Feed"
   },
   {
+    "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+    "translated_title": "OpenAI, 백만 달러 규모의 수학계 '폭탄' 투하",
+    "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
+    "date": "2026-12-22",
+    "summary": [
+      "OpenAI가 수학계의 난제인 Birch and Swinnerton-Dyer 추측 증명 관련 논문을 공개했습니다.",
+      "이 논문은 타원 곡선에 대한 BSD 추측을 다루고 있으며, 수학계에 큰 파장을 일으킬 것으로 예상됩니다.",
+      "Lambda의 GPU 클라우드와 관련 논문 링크가 제공되었습니다."
+    ],
+    "tags": [
+      "AI",
+      "Research",
+      "News"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
     "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
     "translated_title": "Steam, 서드파티 이벤트 규정 강화 및 Next Fest 대체 이벤트 종료",
     "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
@@ -120,6 +168,39 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
+  },
+  {
+    "title": "My 10-Year-Old Wants to Eat the Pawns. One Objects. #Shorts",
+    "translated_title": "10살 아이는 폰을 먹고 싶어하는데, 하나는 반대합니다. #Shorts",
+    "link": "https://www.youtube.com/shorts/u_0m2m6MA1s",
+    "date": "2026-12-22",
+    "summary": [
+      "아이 제안: 폰을 희생하여 다른 말을 치료하는 규칙.",
+      "폰은 이 규칙에 반대합니다.",
+      "어떤 말을 구하겠습니까?"
+    ],
+    "tags": [
+      "Unity",
+      "GameDesign"
+    ],
+    "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "GPT-6.3 Astra vs Claude Opus 5.6 LIVE | One Idea, Two VR Chess Games",
+    "translated_title": "GPT-6.3 Astra vs Claude Opus 5.6 라이브 대결 | 하나의 아이디어, 두 개의 VR 체스 게임",
+    "link": "https://www.youtube.com/watch?v=xCV9SY2l6UM",
+    "date": "2026-12-22",
+    "summary": [
+      "10살 아이와 함께 언리얼 엔진으로 VR 체스 게임을 실시간으로 개발합니다.",
+      "GPT-6.3 Astra와 Claude Opus 5.6에게 같은 게임 개발 과제를 주고, 결과와 수정 사항을 비교하며 VR에서의 조작감을 테스트합니다.",
+      "구매하고 싶은 게임처럼 느껴지게 만들기 위한 요소(기물 무게, 사운드, 캡처 방식 등)를 탐구합니다."
+    ],
+    "tags": [
+      "Unity",
+      "AI",
+      "GameDev"
+    ],
+    "source": "Jason Weimann (GameDev)"
   },
   {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -184,56 +265,6 @@ const allArticlesData = [
     "source": "Google DeepMind News"
   },
   {
-    "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-    "translated_title": "OpenAI, 백만 달러 규모의 수학계 '폭탄' 투하",
-    "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
-    "date": "2026-12-22",
-    "summary": [
-      "OpenAI가 수학계의 난제인 Birch and Swinnerton-Dyer 추측 증명 관련 논문을 공개했습니다.",
-      "이 논문은 타원 곡선에 대한 BSD 추측을 다루고 있으며, 수학계에 큰 파장을 일으킬 것으로 예상됩니다.",
-      "Lambda의 GPU 클라우드와 관련 논문 링크가 제공되었습니다."
-    ],
-    "tags": [
-      "AI",
-      "Research",
-      "News"
-    ],
-    "source": "Two Minute Papers"
-  },
-  {
-    "title": "My 10-Year-Old Wants to Eat the Pawns. One Objects. #Shorts",
-    "translated_title": "10살 아이는 폰을 먹고 싶어하는데, 하나는 반대합니다. #Shorts",
-    "link": "https://www.youtube.com/shorts/u_0m2m6MA1s",
-    "date": "2026-12-22",
-    "summary": [
-      "아이 제안: 폰을 희생하여 다른 말을 치료하는 규칙.",
-      "폰은 이 규칙에 반대합니다.",
-      "어떤 말을 구하겠습니까?"
-    ],
-    "tags": [
-      "Unity",
-      "GameDesign"
-    ],
-    "source": "Jason Weimann (GameDev)"
-  },
-  {
-    "title": "GPT-6.3 Astra vs Claude Opus 5.6 LIVE | One Idea, Two VR Chess Games",
-    "translated_title": "GPT-6.3 Astra vs Claude Opus 5.6 라이브 대결 | 하나의 아이디어, 두 개의 VR 체스 게임",
-    "link": "https://www.youtube.com/watch?v=xCV9SY2l6UM",
-    "date": "2026-12-22",
-    "summary": [
-      "10살 아이와 함께 언리얼 엔진으로 VR 체스 게임을 실시간으로 개발합니다.",
-      "GPT-6.3 Astra와 Claude Opus 5.6에게 같은 게임 개발 과제를 주고, 결과와 수정 사항을 비교하며 VR에서의 조작감을 테스트합니다.",
-      "구매하고 싶은 게임처럼 느껴지게 만들기 위한 요소(기물 무게, 사운드, 캡처 방식 등)를 탐구합니다."
-    ],
-    "tags": [
-      "Unity",
-      "AI",
-      "GameDev"
-    ],
-    "source": "Jason Weimann (GameDev)"
-  },
-  {
     "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
     "translated_title": "Unity APAC 마케팅 총괄 보영, 어린 시절 추억을 유니티 스파크로 게임으로 만들다",
     "link": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
@@ -247,37 +278,6 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "translated_title": "DFlash2 드래프터로 노트북 및 휴대폰에서 LFM3 속도 최대 4.5배 향상",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "date": "2026-12-21",
-    "summary": [
-      "DFlash2 드래프터가 LFM3 성능을 최대 4.5배 향상시킵니다.",
-      "이 기술은 노트북과 휴대폰 기기에서 LFM3 속도를 개선하는 데 사용됩니다."
-    ],
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "translated_title": "프롬프트에서 행동으로: Isaac Sim 및 Jetson Orin Nano에서 Microduck의 에이전트 제어",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "date": "2026-12-21",
-    "summary": [
-      "Isaac Sim 및 Jetson Orin Nano 환경에서 \"Microduck\"을 에이전트 방식으로 제어합니다.",
-      "텍스트 프롬프트(명령)를 입력받아 Microduck의 실제 행동으로 구현하는 기술을 다룹니다."
-    ],
-    "tags": [
-      "Tutorial",
-      "AI",
-      "Research"
-    ],
-    "source": "Hugging Face - Blog"
   },
   {
     "title": "Your Game Doesn’t Need a Design Doc Yet",
@@ -311,6 +311,37 @@ const allArticlesData = [
       "GameDev"
     ],
     "source": "Jason Weimann (GameDev)"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "translated_title": "DFlash2 드래프터로 노트북 및 휴대폰에서 LFM3 속도 최대 4.5배 향상",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "date": "2026-12-21",
+    "summary": [
+      "DFlash2 드래프터가 LFM3 성능을 최대 4.5배 향상시킵니다.",
+      "이 기술은 노트북과 휴대폰 기기에서 LFM3 속도를 개선하는 데 사용됩니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "translated_title": "프롬프트에서 행동으로: Isaac Sim 및 Jetson Orin Nano에서 Microduck의 에이전트 제어",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-21",
+    "summary": [
+      "Isaac Sim 및 Jetson Orin Nano 환경에서 \"Microduck\"을 에이전트 방식으로 제어합니다.",
+      "텍스트 프롬프트(명령)를 입력받아 Microduck의 실제 행동으로 구현하는 기술을 다룹니다."
+    ],
+    "tags": [
+      "Tutorial",
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
   },
   {
     "title": "Introducing OpenAI Voyager",
@@ -4623,37 +4654,5 @@ const allArticlesData = [
       "News"
     ],
     "source": "gamedeveloper"
-  },
-  {
-    "title": "Xbox teases Project Helix as 'a console that is also capable of playing games from your PC'",
-    "translated_title": "Xbox, PC 게임도 플레이 가능한 콘솔 '프로젝트 헬릭스' 공개",
-    "link": "https://www.gamedeveloper.com/console/new-xbox-codenamed-helix-gets-a-few-new-details",
-    "date": "2026-11-16",
-    "summary": [
-      "Xbox가 차세대 콘솔 '프로젝트 헬릭스'에 대한 정보를 일부 공개했습니다.",
-      "이 콘솔은 PC 게임 플레이 기능도 갖출 것으로 예상됩니다.",
-      "하지만 구체적인 설명이나 정보는 아직 부족한 상황입니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Broadening access to AI for scientists",
-    "translated_title": "AI 접근성 확대: 전 세계 과학자들을 위한 지원 강화",
-    "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "date": "2026-11-16",
-    "summary": [
-      "ChatGPT for Academic Researchers 프로그램 확대",
-      "전 세계 20만 명 연구원에게 무료 접근권 제공",
-      "최첨단 AI 모델 이용 기회 확대"
-    ],
-    "tags": [
-      "Research",
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
   }
 ];
