@@ -30,6 +30,21 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "translated_title": "Gemini를 위한 전용 암호 분석 보호 기능",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27",
+    "summary": [
+      "Gemini 시스템을 위한 특화된 암호 분석 보호 기능을 설명합니다.",
+      "이 보호 기능은 Gemini의 보안을 강화하는 데 중점을 둡니다."
+    ],
+    "tags": [
+      "Research",
+      "AI"
+    ],
+    "source": "Google DeepMind News"
+  },
+  {
     "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
     "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
     "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
@@ -265,21 +280,6 @@ const allArticlesData = [
     "source": "Jason Weimann (GameDev)"
   },
   {
-    "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
-    "translated_title": "Unity APAC 마케팅 총괄 보영, 어린 시절 추억을 유니티 스파크로 게임으로 만들다",
-    "link": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
-    "date": "2026-12-21",
-    "summary": [
-      "Unity APAC 마케팅 총괄 보영은 이전 게임 개발 경험 없이도 유니티 스파크를 활용했습니다.",
-      "그는 어린 시절 좋아했던 영화를 유니티 스파크를 이용해 게임으로 재탄생시켰습니다."
-    ],
-    "tags": [
-      "Unity",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "translated_title": "DFlash2 드래프터로 노트북 및 휴대폰에서 LFM3 속도 최대 4.5배 향상",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -309,6 +309,21 @@ const allArticlesData = [
       "Research"
     ],
     "source": "Hugging Face - Blog"
+  },
+  {
+    "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
+    "translated_title": "Unity APAC 마케팅 총괄 보영, 어린 시절 추억을 유니티 스파크로 게임으로 만들다",
+    "link": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+    "date": "2026-12-21",
+    "summary": [
+      "Unity APAC 마케팅 총괄 보영은 이전 게임 개발 경험 없이도 유니티 스파크를 활용했습니다.",
+      "그는 어린 시절 좋아했던 영화를 유니티 스파크를 이용해 게임으로 재탄생시켰습니다."
+    ],
+    "tags": [
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
   },
   {
     "title": "Your Game Doesn’t Need a Design Doc Yet",
@@ -4638,20 +4653,6 @@ const allArticlesData = [
     "tags": [
       "News",
       "Unity"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Paradox Interactive names new CEO",
-    "translated_title": "패러독스 인터랙티브, 신임 CEO 임명",
-    "link": "https://www.gamedeveloper.com/business/paradox-interactive-names-a-new-ceo",
-    "date": "2026-11-16",
-    "summary": [
-      "현 CEO 프레드릭 웨스터, 임기 복귀 후 은퇴",
-      "부 CEO 마티아스 릴라가 직책 승계"
-    ],
-    "tags": [
-      "News"
     ],
     "source": "gamedeveloper"
   }
