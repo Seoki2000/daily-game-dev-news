@@ -30,6 +30,22 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "How to publish your Unity Spark game to Google Playground and Unity Play",
+    "translated_title": "Unity Spark 게임을 Google Playground 및 Unity Play에 게시하는 방법",
+    "link": "https://unity.com/blog/publish-unity-spark-game",
+    "date": "2026-12-28",
+    "summary": [
+      "각 플랫폼의 요구사항 및 게시 절차 설명",
+      "게임 플레이어 및 업데이트 방법 안내"
+    ],
+    "tags": [
+      "Tutorial",
+      "Unity",
+      "GameDev"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "Dedicated cryptanalysis safeguards for Gemini",
     "translated_title": "Gemini를 위한 전용 암호 분석 보호 기능",
     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -45,19 +61,34 @@ const allArticlesData = [
     "source": "Google DeepMind News"
   },
   {
-    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-    "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
-    "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-    "date": "2026-12-24",
+    "title": "This is what AI should be doing",
+    "translated_title": "AI는 이렇게 사용되어야 합니다",
+    "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
+    "date": "2026-12-26",
     "summary": [
-      "뉴욕 타임스는 워들, 커넥션 등 두뇌 게임을 미디어 사업의 일부로 활용하고 있습니다.",
-      "이 게임들은 크로스플레이 구현에 대한 인사이트를 제공했습니다."
+      "AI의 바람직한 활용 방안을 제시합니다.",
+      "AI의 잠재력을 최대한 활용하는 방법을 탐구합니다."
+    ],
+    "tags": [
+      "AI"
+    ],
+    "source": "Two Minute Papers"
+  },
+  {
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "translated_title": "OpenAI의 GPT 6.3 Astra, 제어하기 더욱 어려워져",
+    "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
+    "date": "2026-12-26",
+    "summary": [
+      "OpenAI의 GPT 6.3 Astra 모델이 더욱 복잡해지고 제어하기 어려워지고 있습니다.",
+      "기술적 난이도 상승 및 제어 문제에 대한 우려가 제기되고 있습니다."
     ],
     "tags": [
       "News",
-      "GameDev"
+      "Research",
+      "AI"
     ],
-    "source": "gamedeveloper"
+    "source": "Two Minute Papers"
   },
   {
     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
@@ -89,6 +120,21 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Two Minute Papers"
+  },
+  {
+    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+    "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
+    "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+    "date": "2026-12-24",
+    "summary": [
+      "뉴욕 타임스는 워들, 커넥션 등 두뇌 게임을 미디어 사업의 일부로 활용하고 있습니다.",
+      "이 게임들은 크로스플레이 구현에 대한 인사이트를 제공했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
   },
   {
     "title": "Animating worlds",
@@ -123,20 +169,21 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "What is a roguelike game?",
-    "translated_title": "로그라이크 게임이란 무엇인가요?",
-    "link": "https://unity.com/blog/what-is-a-roguelike-game",
+    "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+    "translated_title": "OpenAI, 백만 달러 규모의 수학계 '폭탄' 투하",
+    "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
     "date": "2026-12-22",
     "summary": [
-      "짧은 플레이타임, 무작위 레벨 생성, 영구적인 죽음이 특징입니다.",
-      "로그라이크 게임의 작동 방식과 로그라이트와의 차이점을 알아봅니다.",
-      "첫 로그라이크 게임을 계획하는 방법을 안내합니다."
+      "OpenAI가 수학계의 난제인 Birch and Swinnerton-Dyer 추측 증명 관련 논문을 공개했습니다.",
+      "이 논문은 타원 곡선에 대한 BSD 추측을 다루고 있으며, 수학계에 큰 파장을 일으킬 것으로 예상됩니다.",
+      "Lambda의 GPU 클라우드와 관련 논문 링크가 제공되었습니다."
     ],
     "tags": [
-      "Unity",
-      "GameDev"
+      "AI",
+      "Research",
+      "News"
     ],
-    "source": "Unity Blog RSS Feed"
+    "source": "Two Minute Papers"
   },
   {
     "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
@@ -199,21 +246,6 @@ const allArticlesData = [
     "source": "OpenAI News"
   },
   {
-    "title": "Opening an OpenAI Office in Canada",
-    "translated_title": "OpenAI, 캐나다 토론토에 사무실 개설",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "date": "2026-12-22",
-    "summary": [
-      "OpenAI가 토론토에 사무실을 열고 현지 인력을 채용합니다.",
-      "캐나다 기업들이 재고 관리 및 금융 문서 검토에 AI를 활용하는 사례를 소개합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
     "title": "Bringing real-time security oversight to AI agents",
     "translated_title": "AI 에이전트의 실시간 보안 감독 기능 구현",
     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -230,21 +262,35 @@ const allArticlesData = [
     "source": "Google DeepMind News"
   },
   {
-    "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-    "translated_title": "OpenAI, 백만 달러 규모의 수학계 '폭탄' 투하",
-    "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
+    "title": "What is a roguelike game?",
+    "translated_title": "로그라이크 게임이란 무엇인가요?",
+    "link": "https://unity.com/blog/what-is-a-roguelike-game",
     "date": "2026-12-22",
     "summary": [
-      "OpenAI가 수학계의 난제인 Birch and Swinnerton-Dyer 추측 증명 관련 논문을 공개했습니다.",
-      "이 논문은 타원 곡선에 대한 BSD 추측을 다루고 있으며, 수학계에 큰 파장을 일으킬 것으로 예상됩니다.",
-      "Lambda의 GPU 클라우드와 관련 논문 링크가 제공되었습니다."
+      "짧은 플레이타임, 무작위 레벨 생성, 영구적인 죽음이 특징입니다.",
+      "로그라이크 게임의 작동 방식과 로그라이트와의 차이점을 알아봅니다.",
+      "첫 로그라이크 게임을 계획하는 방법을 안내합니다."
     ],
     "tags": [
-      "AI",
-      "Research",
-      "News"
+      "Unity",
+      "GameDev"
     ],
-    "source": "Two Minute Papers"
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "translated_title": "OpenAI, 캐나다 토론토에 사무실 개설",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "2026-12-22",
+    "summary": [
+      "OpenAI가 토론토에 사무실을 열고 현지 인력을 채용합니다.",
+      "캐나다 기업들이 재고 관리 및 금융 문서 검토에 AI를 활용하는 사례를 소개합니다."
+    ],
+    "tags": [
+      "News",
+      "AI"
+    ],
+    "source": "OpenAI News"
   },
   {
     "title": "My 10-Year-Old Wants to Eat the Pawns. One Objects. #Shorts",
@@ -4608,51 +4654,6 @@ const allArticlesData = [
     ],
     "tags": [
       "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-    "translated_title": "허깅페이스와 오픈라우터, 오픈 가중치 모델 실행을 쉽게 만들기 위해 협력",
-    "link": "https://huggingface.co/blog/openrouter",
-    "date": "2026-11-16",
-    "summary": [
-      "허깅페이스와 오픈라우터가 오픈 가중치 모델 실행을 간소화하기 위해 파트너십을 맺었습니다.",
-      "이번 협력을 통해 사용자는 이전보다 쉽게 오픈 소스 AI 모델에 접근하고 실행할 수 있게 됩니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "Hugging Face - Blog"
-  },
-  {
-    "title": "Riot unveils New Dawn, a major overhaul for League of Legends",
-    "translated_title": "라이엇, 리그 오브 레전드 대규모 개편 '뉴던' 공개",
-    "link": "https://www.gamedeveloper.com/pc/riot-unveils-new-dawn-the-next-evolution-of-league-of-legends",
-    "date": "2026-11-16",
-    "summary": [
-      "2026 리그 오브 레전드 챔피언십에서 라이엇이 새로운 시대 개막을 알렸습니다.",
-      "시네마틱 영상을 통해 대규모 개편 '뉴던'을 공개했습니다.",
-      "영상은 세부 정보가 부족한 편이었습니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
-  },
-  {
-    "title": "'It's common for there to be speculation and headlines:' Unity exec addresses acquisition rumors",
-    "translated_title": "'인수 루머에 대한 추측과 헤드라인은 흔하게 나옵니다': Unity 임원, 인수 루머에 대해 입을 열다",
-    "link": "https://www.gamedeveloper.com/business/-it-s-common-for-there-to-be-speculation-and-headlines-unity-exec-addresses-acquisition-rumors",
-    "date": "2026-11-16",
-    "summary": [
-      "Unity 임원이 인수합병(M&A)에 대한 추측은 강력한 분기 실적 발표 이후 흔하게 나온다고 언급했습니다.",
-      "회사의 긍정적인 실적 발표가 인수 루머를 촉발하는 경향이 있음을 시사합니다."
-    ],
-    "tags": [
-      "News",
-      "Unity"
     ],
     "source": "gamedeveloper"
   }
