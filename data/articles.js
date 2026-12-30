@@ -30,6 +30,55 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
+    "translated_title": "픽션 작가 제시, 유니티 스파크로 게임을 만든 비결",
+    "link": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
+    "date": "2026-12-29",
+    "summary": [
+      "픽션 작가이자 유니티 시니어 테크니컬 프로덕트 매니저인 제시가 \"Mourning Light\"를 개발했습니다.",
+      "바쁜 와중에도 주차장, 등하교길 등 짜투리 시간을 활용해 게임을 만들었습니다.",
+      "유니티 스파크 기술을 사용하여 게임을 제작했습니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "The five major events that shaped the game industry in 2026",
+    "translated_title": "게임 산업을 뒤흔든 2026년 5대 주요 사건",
+    "link": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+    "date": "2026-12-29",
+    "summary": [
+      "AI의 영향력이 확대된 한 해였습니다.",
+      "지속적인 대규모 감원이 이어졌습니다.",
+      "뛰어난 게임 출시 시즌을 기록했습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
+    "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+    "translated_title": "패러독스 인터랙티브, 게임 개발에 생성형 AI 사용 의무화 보도",
+    "link": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+    "date": "2026-12-29",
+    "summary": [
+      "패러독스 인터랙티브가 직원들에게 AI 사용을 의무화했습니다.",
+      "거부 시 불이익이 있을 수 있다고 전해졌습니다."
+    ],
+    "tags": [
+      "AI",
+      "GameDev",
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
     "title": "How to publish your Unity Spark game to Google Playground and Unity Play",
     "translated_title": "Unity Spark 게임을 Google Playground 및 Unity Play에 게시하는 방법",
     "link": "https://unity.com/blog/publish-unity-spark-game",
@@ -91,6 +140,21 @@ const allArticlesData = [
     "source": "Two Minute Papers"
   },
   {
+    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+    "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
+    "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+    "date": "2026-12-24",
+    "summary": [
+      "뉴욕 타임스는 워들, 커넥션 등 두뇌 게임을 미디어 사업의 일부로 활용하고 있습니다.",
+      "이 게임들은 크로스플레이 구현에 대한 인사이트를 제공했습니다."
+    ],
+    "tags": [
+      "News",
+      "GameDev"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
     "translated_title": "딥씨크의 새로운 AI: 정말 미쳤습니다",
     "link": "https://www.youtube.com/shorts/0m_ksWy_J9c",
@@ -120,21 +184,6 @@ const allArticlesData = [
       "AI"
     ],
     "source": "Two Minute Papers"
-  },
-  {
-    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-    "translated_title": "GDC 사이드 퀘스트 - 워들, 커넥션이 뉴욕 타임스의 크로스플레이 제작에 준 교훈",
-    "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-    "date": "2026-12-24",
-    "summary": [
-      "뉴욕 타임스는 워들, 커넥션 등 두뇌 게임을 미디어 사업의 일부로 활용하고 있습니다.",
-      "이 게임들은 크로스플레이 구현에 대한 인사이트를 제공했습니다."
-    ],
-    "tags": [
-      "News",
-      "GameDev"
-    ],
-    "source": "gamedeveloper"
   },
   {
     "title": "Animating worlds",
@@ -4608,53 +4657,5 @@ const allArticlesData = [
       "AI"
     ],
     "source": "OpenAI News"
-  },
-  {
-    "title": "$50K for Indie Devs",
-    "translated_title": "인디 개발자를 위한 5만 달러 지원",
-    "link": "https://www.youtube.com/shorts/XxXHuHExzyw",
-    "date": "2026-11-16",
-    "summary": [
-      "Unity Fellowship에서 10개 팀에게 각 5만 달러 지원 (상환, 로열티, 지분 없음)",
-      "자격 요건 및 프로그램 조건 적용",
-      "신청 마감: 12월 18일 오후 5시 ET"
-    ],
-    "tags": [
-      "Unity",
-      "News",
-      "GameDev"
-    ],
-    "source": "Jason Weimann (GameDev)"
-  },
-  {
-    "title": "Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark",
-    "translated_title": "Synty Studios, Unity에 합류하여 아티스트 제작 에셋을 Unity Spark로 제공",
-    "link": "https://unity.com/blog/synty-studios-acquisition",
-    "date": "2026-11-16",
-    "summary": [
-      "Unity가 POLYGON 3D 에셋 팩 제작사 Synty Studios를 인수했습니다.",
-      "Synty의 에셋 라이브러리는 Unity Spark로 통합됩니다.",
-      "기존 Synty 에셋 팩 및 라이선스는 그대로 유지됩니다."
-    ],
-    "tags": [
-      "Unity",
-      "News",
-      "GameDev"
-    ],
-    "source": "Unity Blog RSS Feed"
-  },
-  {
-    "title": "Shigeru Miyamoto selected as inaugural Legend Award inductee at DICE Awards",
-    "translated_title": "닌텐도 미야모토 시게루, D.I.C.E. 어워드 초대 '전설상' 수상자로 선정",
-    "link": "https://www.gamedeveloper.com/console/shigeru-miyamoto-selected-as-inaugural-legend-award-inductee-at-d-i-c-e-awards",
-    "date": "2026-11-16",
-    "summary": [
-      "닌텐도의 초기 게임 디렉터이자 크리에이티브 펠로우인 미야모토 시게루가 D.I.C.E. 어워드에서 첫 '전설상' 수상자로 선정되었습니다.",
-      "이는 제30회 D.I.C.E. 어워드에서 수여하는 초대 '전설상'입니다."
-    ],
-    "tags": [
-      "News"
-    ],
-    "source": "gamedeveloper"
   }
 ];
