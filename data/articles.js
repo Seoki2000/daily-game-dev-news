@@ -30,6 +30,22 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "50 video game ideas to start from, by genre",
+    "translated_title": "장르별 게임 아이디어 50가지",
+    "link": "https://unity.com/blog/50-video-game-ideas",
+    "date": "2026-12-30",
+    "summary": [
+      "10가지 장르별 게임 아이디어 50개를 제공합니다.",
+      "각 아이디어는 독창적인 개발을 위한 아이디어 구체화 방법을 포함합니다.",
+      "Unity Spark를 사용하여 아이디어를 개발하는 시작 방법을 안내합니다."
+    ],
+    "tags": [
+      "GameDev",
+      "Unity"
+    ],
+    "source": "Unity Blog RSS Feed"
+  },
+  {
     "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
     "translated_title": "픽션 작가 제시, 유니티 스파크로 게임을 만든 비결",
     "link": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
@@ -4639,21 +4655,6 @@ const allArticlesData = [
     "tags": [
       "News",
       "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Introducing OpenAI for Chile",
-    "translated_title": "OpenAI, 칠레와의 협력 발표",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
-    "date": "2026-11-17",
-    "summary": [
-      "OpenAI와 칠레 정부가 협력합니다.",
-      "책임감 있는 AI 도입, 공공 부문 역량 강화, 지역 스타트업 지원을 목표로 합니다."
-    ],
-    "tags": [
-      "News",
       "AI"
     ],
     "source": "OpenAI News"
