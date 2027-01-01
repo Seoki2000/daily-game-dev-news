@@ -30,6 +30,20 @@ const allArticlesData = [
     "source": "gamedeveloper"
   },
   {
+    "title": "Bryant Francis' top 10 games of 2026",
+    "translated_title": "브라이언트 프랜시스의 2026년 최고의 게임 10선",
+    "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+    "date": "2026-12-31",
+    "summary": [
+      "시니어 에디터 브라이언트 프랜시스가 선정한 2026년 최고의 게임 목록입니다.",
+      "성숙한 주인공과 놀라운 시스템들이 특징인 게임들이 소개되었습니다."
+    ],
+    "tags": [
+      "News"
+    ],
+    "source": "gamedeveloper"
+  },
+  {
     "title": "50 video game ideas to start from, by genre",
     "translated_title": "장르별 게임 아이디어 50가지",
     "link": "https://unity.com/blog/50-video-game-ideas",
@@ -44,6 +58,21 @@ const allArticlesData = [
       "Unity"
     ],
     "source": "Unity Blog RSS Feed"
+  },
+  {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "translated_title": "Agentic Resource Discovery 1.0와 Banyan: 에이전트를 세계의 오픈 데이터에 연결하다",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "date": "2026-12-30",
+    "summary": [
+      "Agentic Resource Discovery 1.0 및 Banyan은 에이전트가 전 세계의 오픈 데이터에 접근하고 활용할 수 있도록 지원하는 시스템입니다.",
+      "이는 AI 에이전트가 외부 세계의 정보에 더 쉽게 접근하고 상호작용할 수 있도록 하는 것을 목표로 합니다."
+    ],
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "source": "Hugging Face - Blog"
   },
   {
     "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
@@ -4620,37 +4649,6 @@ const allArticlesData = [
     "summary": [
       "OpenAI는 NATO 및 동맹국 사이버 기관과 협력하고 있습니다.",
       "신뢰할 수 있는 방어자가 취약점을 찾고, 수정 사항을 테스트하며, 핵심 시스템을 보호하도록 지원합니다."
-    ],
-    "tags": [
-      "News",
-      "Research",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Introducing ChatGPT for Sales",
-    "translated_title": "영업을 위한 ChatGPT 소개",
-    "link": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "date": "2026-11-17",
-    "summary": [
-      "ChatGPT의 새로운 영업 플러그인을 소개합니다.",
-      "30개 이상의 파트너 플러그인을 통해 잠재 고객 조사, 제안 준비, CRM 업데이트, 거래 성사 촉진이 가능합니다."
-    ],
-    "tags": [
-      "News",
-      "AI"
-    ],
-    "source": "OpenAI News"
-  },
-  {
-    "title": "Astra for Law leads in legal intelligence",
-    "translated_title": "Astra for Law, 법률 인텔리전스 분야 선두 차지",
-    "link": "https://openai.com/index/astra-law-6-2",
-    "date": "2026-11-17",
-    "summary": [
-      "Astra for Law, 24개 법률 분야 론칭 평가에서 1위 달성.",
-      "모든 ChatGPT Enterprise 고객은 이제 Astra for Law 접근 요청 가능."
     ],
     "tags": [
       "News",
